@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-28 05:30:32",
+  "updated_at": "2026-11-30 05:30:33",
   "tf_rights": [
     {
       "account": "F0200006398037",
       "account_balance": "1236664",
       "floating_pl": "0",
-      "futures_close_pl": "-22610",
+      "futures_close_pl": "0",
       "intraday_unrealized": "0",
       "equity": "1236664",
       "excess_margin": "1236664",
@@ -13,8 +13,8 @@
       "maintenance_margin": "0",
       "risk_indicator": "100",
       "yesterday_balance": "1259562",
-      "realized_fee": "160",
-      "transaction_tax": "128",
+      "realized_fee": "0",
+      "transaction_tax": "0",
       "available_balance": "1236664",
       "deposit_withdrawal": "0"
     }
@@ -26,20 +26,20 @@
       "account_equity": "354883",
       "account_balance": "354883",
       "futures_floating_pl": "0",
-      "futures_close_pl_today": "41530",
+      "futures_close_pl_today": "0",
       "intraday_unrealized": "0",
       "initial_margin": "0",
       "maintenance_margin": "0",
       "risk_indicator": "",
       "withdrawable_margin": "354883",
-      "realized_fee": "49",
-      "previous_day_balance": "313403",
+      "realized_fee": "0",
+      "previous_day_balance": "354883",
       "reference_rate": "1",
       "deposit_withdrawal": "0"
     }
   ],
   "tf_positions": [],
   "of_positions": [],
-  "tf_daily_pl_equity": -9460.0,
-  "of_daily_pl_equity": -41067.0
+  "tf_daily_pl_equity": 0.0,
+  "of_daily_pl_equity": 0.0
 }
