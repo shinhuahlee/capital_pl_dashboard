@@ -155,14 +155,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 21310.0,
-    "tf_fee": 360.0,
-    "tf_tax": 288.0,
+    "tf_close_gross": -7570.0,
+    "tf_fee": 460.0,
+    "tf_tax": 366.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 20662.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -8396.0,
+    "tf_cum_close": -23720.0,
+    "tf_cum_cost": 1384.0,
+    "tf_cum_pl": -25104.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -171,8 +171,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 20662.0,
-    "cum_pl": 3954.0
+    "daily_pl": -8396.0,
+    "cum_pl": -25104.0
   },
   {
     "date": "2026-04-27",
@@ -180,14 +180,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 20060.0,
+    "tf_fee": 40.0,
+    "tf_tax": 32.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 19988.0,
+    "tf_cum_close": -3660.0,
+    "tf_cum_cost": 1456.0,
+    "tf_cum_pl": -5116.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -196,8 +196,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": 19988.0,
+    "cum_pl": -5116.0
   },
   {
     "date": "2026-04-29",
@@ -205,14 +205,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 3450.0,
+    "tf_fee": 180.0,
+    "tf_tax": 144.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 3126.0,
+    "tf_cum_close": -210.0,
+    "tf_cum_cost": 1780.0,
+    "tf_cum_pl": -1990.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -221,8 +221,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": 3126.0,
+    "cum_pl": -1990.0
   },
   {
     "date": "2026-05-05",
@@ -230,14 +230,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 20050.0,
+    "tf_fee": 40.0,
+    "tf_tax": 32.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 19978.0,
+    "tf_cum_close": 19840.0,
+    "tf_cum_cost": 1852.0,
+    "tf_cum_pl": 17988.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -246,8 +246,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": 19978.0,
+    "cum_pl": 17988.0
   },
   {
     "date": "2026-05-06",
@@ -255,14 +255,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 31820.0,
+    "tf_fee": 220.0,
+    "tf_tax": 176.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 31424.0,
+    "tf_cum_close": 51660.0,
+    "tf_cum_cost": 2248.0,
+    "tf_cum_pl": 49412.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -271,8 +271,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": 31424.0,
+    "cum_pl": 49412.0
   },
   {
     "date": "2026-05-07",
@@ -280,14 +280,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 86730.0,
+    "tf_fee": 200.0,
+    "tf_tax": 160.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 86370.0,
+    "tf_cum_close": 138390.0,
+    "tf_cum_cost": 2608.0,
+    "tf_cum_pl": 135782.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -296,8 +296,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": 86370.0,
+    "cum_pl": 135782.0
   },
   {
     "date": "2026-05-08",
@@ -305,14 +305,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": -1240.0,
+    "tf_fee": 200.0,
+    "tf_tax": 160.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -1600.0,
+    "tf_cum_close": 137150.0,
+    "tf_cum_cost": 2968.0,
+    "tf_cum_pl": 134182.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -321,8 +321,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": -1600.0,
+    "cum_pl": 134182.0
   },
   {
     "date": "2026-05-11",
@@ -330,14 +330,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": -20960.0,
+    "tf_fee": 120.0,
+    "tf_tax": 96.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -21176.0,
+    "tf_cum_close": 116190.0,
+    "tf_cum_cost": 3184.0,
+    "tf_cum_pl": 113006.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -346,8 +346,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": -21176.0,
+    "cum_pl": 113006.0
   },
   {
     "date": "2026-05-12",
@@ -355,14 +355,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 2620.0,
+    "tf_fee": 200.0,
+    "tf_tax": 160.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 2260.0,
+    "tf_cum_close": 118810.0,
+    "tf_cum_cost": 3544.0,
+    "tf_cum_pl": 115266.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -371,8 +371,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": 2260.0,
+    "cum_pl": 115266.0
   },
   {
     "date": "2026-05-13",
@@ -380,14 +380,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": -7720.0,
+    "tf_fee": 40.0,
+    "tf_tax": 32.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -7792.0,
+    "tf_cum_close": 111090.0,
+    "tf_cum_cost": 3616.0,
+    "tf_cum_pl": 107474.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -396,8 +396,8 @@
     "of_cum_close": 0.0,
     "of_cum_cost": 0.0,
     "of_cum_pl": 0.0,
-    "daily_pl": 0.0,
-    "cum_pl": 3954.0
+    "daily_pl": -7792.0,
+    "cum_pl": 107474.0
   },
   {
     "date": "2026-05-14",
@@ -405,14 +405,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": -31630.0,
+    "tf_fee": 380.0,
+    "tf_tax": 304.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -32314.0,
+    "tf_cum_close": 79460.0,
+    "tf_cum_cost": 4300.0,
+    "tf_cum_pl": 75160.0,
     "of_close_gross": -16.0,
     "of_fee": 94.52,
     "of_tax": 0.0,
@@ -421,8 +421,8 @@
     "of_cum_close": -16.0,
     "of_cum_cost": 94.52,
     "of_cum_pl": -110.52,
-    "daily_pl": -110.52,
-    "cum_pl": 3843.48
+    "daily_pl": -32424.52,
+    "cum_pl": 75049.48
   },
   {
     "date": "2026-05-15",
@@ -430,14 +430,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 8090.0,
+    "tf_fee": 80.0,
+    "tf_tax": 64.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 7946.0,
+    "tf_cum_close": 87550.0,
+    "tf_cum_cost": 4444.0,
+    "tf_cum_pl": 83106.0,
     "of_close_gross": -24854.0,
     "of_fee": 94.62,
     "of_tax": 0.0,
@@ -446,8 +446,8 @@
     "of_cum_close": -24870.0,
     "of_cum_cost": 189.14,
     "of_cum_pl": -25059.14,
-    "daily_pl": -24948.62,
-    "cum_pl": -21105.14
+    "daily_pl": -17002.62,
+    "cum_pl": 58046.86
   },
   {
     "date": "2026-05-18",
@@ -460,9 +460,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_cum_close": 87550.0,
+    "tf_cum_cost": 4444.0,
+    "tf_cum_pl": 83106.0,
     "of_close_gross": -29168.0,
     "of_fee": 189.28,
     "of_tax": 0.0,
@@ -472,7 +472,7 @@
     "of_cum_cost": 378.42,
     "of_cum_pl": -54416.42,
     "daily_pl": -29357.28,
-    "cum_pl": -50462.42
+    "cum_pl": 28689.58
   },
   {
     "date": "2026-05-19",
@@ -480,14 +480,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": -52510.0,
+    "tf_fee": 80.0,
+    "tf_tax": 64.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -52654.0,
+    "tf_cum_close": 35040.0,
+    "tf_cum_cost": 4588.0,
+    "tf_cum_pl": 30452.0,
     "of_close_gross": -33022.0,
     "of_fee": 284.85,
     "of_tax": 0.0,
@@ -496,8 +496,8 @@
     "of_cum_close": -87060.0,
     "of_cum_cost": 663.27,
     "of_cum_pl": -87723.27,
-    "daily_pl": -33306.85,
-    "cum_pl": -83769.27
+    "daily_pl": -85960.85,
+    "cum_pl": -57271.27
   },
   {
     "date": "2026-05-20",
@@ -505,14 +505,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": -76820.0,
+    "tf_fee": 480.0,
+    "tf_tax": 384.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": -77684.0,
+    "tf_cum_close": -41780.0,
+    "tf_cum_cost": 5452.0,
+    "tf_cum_pl": -47232.0,
     "of_close_gross": 142.0,
     "of_fee": 94.95,
     "of_tax": 0.0,
@@ -521,8 +521,8 @@
     "of_cum_close": -86918.0,
     "of_cum_cost": 758.22,
     "of_cum_pl": -87676.22,
-    "daily_pl": 47.05,
-    "cum_pl": -83722.22
+    "daily_pl": -77636.95,
+    "cum_pl": -134908.22
   },
   {
     "date": "2026-05-21",
@@ -530,14 +530,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 71320.0,
+    "tf_fee": 240.0,
+    "tf_tax": 192.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 70888.0,
+    "tf_cum_close": 29540.0,
+    "tf_cum_cost": 5884.0,
+    "tf_cum_pl": 23656.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -546,8 +546,8 @@
     "of_cum_close": -86918.0,
     "of_cum_cost": 758.22,
     "of_cum_pl": -87676.22,
-    "daily_pl": 0.0,
-    "cum_pl": -83722.22
+    "daily_pl": 70888.0,
+    "cum_pl": -64020.22
   },
   {
     "date": "2026-05-22",
@@ -555,14 +555,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 2010.0,
+    "tf_fee": 160.0,
+    "tf_tax": 128.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 1722.0,
+    "tf_cum_close": 31550.0,
+    "tf_cum_cost": 6172.0,
+    "tf_cum_pl": 25378.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -571,8 +571,8 @@
     "of_cum_close": -86918.0,
     "of_cum_cost": 758.22,
     "of_cum_pl": -87676.22,
-    "daily_pl": 0.0,
-    "cum_pl": -83722.22
+    "daily_pl": 1722.0,
+    "cum_pl": -62298.22
   },
   {
     "date": "2026-05-25",
@@ -580,14 +580,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 164830.0,
+    "tf_fee": 140.0,
+    "tf_tax": 119.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 164571.0,
+    "tf_cum_close": 196380.0,
+    "tf_cum_cost": 6431.0,
+    "tf_cum_pl": 189949.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -596,8 +596,8 @@
     "of_cum_close": -86918.0,
     "of_cum_cost": 758.22,
     "of_cum_pl": -87676.22,
-    "daily_pl": 0.0,
-    "cum_pl": -83722.22
+    "daily_pl": 164571.0,
+    "cum_pl": 102272.78
   },
   {
     "date": "2026-05-26",
@@ -605,14 +605,14 @@
     "of_float_pl": 0.0,
     "of_currency": "NTD",
     "of_ref_rate": 1.0,
-    "tf_close_gross": 0.0,
-    "tf_fee": 0.0,
-    "tf_tax": 0.0,
+    "tf_close_gross": 259180.0,
+    "tf_fee": 200.0,
+    "tf_tax": 170.0,
     "tf_pl_source": "statement",
-    "tf_daily_pl": 0.0,
-    "tf_cum_close": 5160.0,
-    "tf_cum_cost": 1206.0,
-    "tf_cum_pl": 3954.0,
+    "tf_daily_pl": 258810.0,
+    "tf_cum_close": 455560.0,
+    "tf_cum_cost": 6801.0,
+    "tf_cum_pl": 448759.0,
     "of_close_gross": 57643.0,
     "of_fee": 282.93,
     "of_tax": 0.0,
@@ -621,8 +621,8 @@
     "of_cum_close": -29275.0,
     "of_cum_cost": 1041.15,
     "of_cum_pl": -30316.15,
-    "daily_pl": 57360.07,
-    "cum_pl": -26362.15
+    "daily_pl": 316170.07,
+    "cum_pl": 418442.85
   },
   {
     "date": "2026-05-27",
@@ -635,9 +635,9 @@
     "tf_tax": 611.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 291621.0,
-    "tf_cum_close": 298040.0,
-    "tf_cum_cost": 2465.0,
-    "tf_cum_pl": 295575.0,
+    "tf_cum_close": 748440.0,
+    "tf_cum_cost": 8060.0,
+    "tf_cum_pl": 740380.0,
     "of_close_gross": -5450.0,
     "of_fee": 188.46,
     "of_tax": 0.0,
@@ -647,7 +647,7 @@
     "of_cum_cost": 1229.61,
     "of_cum_pl": -35954.61,
     "daily_pl": 285982.54,
-    "cum_pl": 259620.39
+    "cum_pl": 704425.39
   },
   {
     "date": "2026-05-28",
@@ -660,9 +660,9 @@
     "tf_tax": 839.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -380587.0,
-    "tf_cum_close": -80340.0,
-    "tf_cum_cost": 4672.0,
-    "tf_cum_pl": -85012.0,
+    "tf_cum_close": 370060.0,
+    "tf_cum_cost": 10267.0,
+    "tf_cum_pl": 359793.0,
     "of_close_gross": -5686.0,
     "of_fee": 94.22,
     "of_tax": 0.0,
@@ -672,7 +672,7 @@
     "of_cum_cost": 1323.83,
     "of_cum_pl": -41734.83,
     "daily_pl": -386367.22,
-    "cum_pl": -126746.83
+    "cum_pl": 318058.17
   },
   {
     "date": "2026-06-01",
@@ -685,9 +685,9 @@
     "tf_tax": 270.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 234670.0,
-    "tf_cum_close": 154900.0,
-    "tf_cum_cost": 5242.0,
-    "tf_cum_pl": 149658.0,
+    "tf_cum_close": 605300.0,
+    "tf_cum_cost": 10837.0,
+    "tf_cum_pl": 594463.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -697,7 +697,7 @@
     "of_cum_cost": 1323.83,
     "of_cum_pl": -41734.83,
     "daily_pl": 234670.0,
-    "cum_pl": 107923.17
+    "cum_pl": 552728.17
   },
   {
     "date": "2026-06-02",
@@ -710,9 +710,9 @@
     "tf_tax": 442.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 34724.0,
-    "tf_cum_close": 190550.0,
-    "tf_cum_cost": 6168.0,
-    "tf_cum_pl": 184382.0,
+    "tf_cum_close": 640950.0,
+    "tf_cum_cost": 11763.0,
+    "tf_cum_pl": 629187.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -722,7 +722,7 @@
     "of_cum_cost": 1323.83,
     "of_cum_pl": -41734.83,
     "daily_pl": 34724.0,
-    "cum_pl": 142647.17
+    "cum_pl": 587452.17
   },
   {
     "date": "2026-06-03",
@@ -735,9 +735,9 @@
     "tf_tax": 557.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -27053.0,
-    "tf_cum_close": 164670.0,
-    "tf_cum_cost": 7341.0,
-    "tf_cum_pl": 157329.0,
+    "tf_cum_close": 615070.0,
+    "tf_cum_cost": 12936.0,
+    "tf_cum_pl": 602134.0,
     "of_close_gross": 65945.0,
     "of_fee": 188.56,
     "of_tax": 0.0,
@@ -747,7 +747,7 @@
     "of_cum_cost": 1512.39,
     "of_cum_pl": 24021.61,
     "daily_pl": 38703.44,
-    "cum_pl": 181350.61
+    "cum_pl": 626155.61
   },
   {
     "date": "2026-06-04",
@@ -760,9 +760,9 @@
     "tf_tax": 630.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -100850.0,
-    "tf_cum_close": 65150.0,
-    "tf_cum_cost": 8671.0,
-    "tf_cum_pl": 56479.0,
+    "tf_cum_close": 515550.0,
+    "tf_cum_cost": 14266.0,
+    "tf_cum_pl": 501284.0,
     "of_close_gross": -10256.0,
     "of_fee": 94.38,
     "of_tax": 0.0,
@@ -772,7 +772,7 @@
     "of_cum_cost": 1606.77,
     "of_cum_pl": 13671.23,
     "daily_pl": -111200.38,
-    "cum_pl": 70150.23
+    "cum_pl": 514955.23
   },
   {
     "date": "2026-06-05",
@@ -785,9 +785,9 @@
     "tf_tax": 1080.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -62050.0,
-    "tf_cum_close": 5380.0,
-    "tf_cum_cost": 10951.0,
-    "tf_cum_pl": -5571.0,
+    "tf_cum_close": 455780.0,
+    "tf_cum_cost": 16546.0,
+    "tf_cum_pl": 439234.0,
     "of_close_gross": -13717.0,
     "of_fee": 94.42,
     "of_tax": 0.0,
@@ -797,7 +797,7 @@
     "of_cum_cost": 1701.19,
     "of_cum_pl": -140.19,
     "daily_pl": -75861.42,
-    "cum_pl": -5711.19
+    "cum_pl": 439093.81
   },
   {
     "date": "2026-06-08",
@@ -810,9 +810,9 @@
     "tf_tax": 162.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 50558.0,
-    "tf_cum_close": 56280.0,
-    "tf_cum_cost": 11293.0,
-    "tf_cum_pl": 44987.0,
+    "tf_cum_close": 506680.0,
+    "tf_cum_cost": 16888.0,
+    "tf_cum_pl": 489792.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -822,7 +822,7 @@
     "of_cum_cost": 1701.19,
     "of_cum_pl": -140.19,
     "daily_pl": 50558.0,
-    "cum_pl": 44846.81
+    "cum_pl": 489651.81
   },
   {
     "date": "2026-06-09",
@@ -835,9 +835,9 @@
     "tf_tax": 216.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -39686.0,
-    "tf_cum_close": 17050.0,
-    "tf_cum_cost": 11749.0,
-    "tf_cum_pl": 5301.0,
+    "tf_cum_close": 467450.0,
+    "tf_cum_cost": 17344.0,
+    "tf_cum_pl": 450106.0,
     "of_close_gross": -11939.0,
     "of_fee": 94.88,
     "of_tax": 0.0,
@@ -847,7 +847,7 @@
     "of_cum_cost": 1796.07,
     "of_cum_pl": -12174.07,
     "daily_pl": -51719.88,
-    "cum_pl": -6873.07
+    "cum_pl": 437931.93
   },
   {
     "date": "2026-06-10",
@@ -860,9 +860,9 @@
     "tf_tax": 144.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -8034.0,
-    "tf_cum_close": 9320.0,
-    "tf_cum_cost": 12053.0,
-    "tf_cum_pl": -2733.0,
+    "tf_cum_close": 459720.0,
+    "tf_cum_cost": 17648.0,
+    "tf_cum_pl": 442072.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -872,7 +872,7 @@
     "of_cum_cost": 1796.07,
     "of_cum_pl": -12174.07,
     "daily_pl": -8034.0,
-    "cum_pl": -14907.07
+    "cum_pl": 429897.93
   },
   {
     "date": "2026-06-11",
@@ -885,9 +885,9 @@
     "tf_tax": 66.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 2274.0,
-    "tf_cum_close": 11740.0,
-    "tf_cum_cost": 12199.0,
-    "tf_cum_pl": -459.0,
+    "tf_cum_close": 462140.0,
+    "tf_cum_cost": 17794.0,
+    "tf_cum_pl": 444346.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -897,7 +897,7 @@
     "of_cum_cost": 1796.07,
     "of_cum_pl": -12174.07,
     "daily_pl": 2274.0,
-    "cum_pl": -12633.07
+    "cum_pl": 432171.93
   },
   {
     "date": "2026-06-12",
@@ -910,9 +910,9 @@
     "tf_tax": 153.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -119873.0,
-    "tf_cum_close": -107800.0,
-    "tf_cum_cost": 12532.0,
-    "tf_cum_pl": -120332.0,
+    "tf_cum_close": 342600.0,
+    "tf_cum_cost": 18127.0,
+    "tf_cum_pl": 324473.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -922,7 +922,7 @@
     "of_cum_cost": 1796.07,
     "of_cum_pl": -12174.07,
     "daily_pl": -119873.0,
-    "cum_pl": -132506.07
+    "cum_pl": 312298.93
   },
   {
     "date": "2026-06-15",
@@ -935,9 +935,9 @@
     "tf_tax": 90.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -1700.0,
-    "tf_cum_close": -113990.0,
-    "tf_cum_cost": 12722.0,
-    "tf_cum_pl": -122032.0,
+    "tf_cum_close": 336410.0,
+    "tf_cum_cost": 18317.0,
+    "tf_cum_pl": 322773.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -947,7 +947,7 @@
     "of_cum_cost": 1796.07,
     "of_cum_pl": 232210.93,
     "daily_pl": 242685.0,
-    "cum_pl": 110178.93
+    "cum_pl": 554983.93
   },
   {
     "date": "2026-06-16",
@@ -960,9 +960,9 @@
     "tf_tax": 72.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -14822.0,
-    "tf_cum_close": -123980.0,
-    "tf_cum_cost": 12874.0,
-    "tf_cum_pl": -136854.0,
+    "tf_cum_close": 326420.0,
+    "tf_cum_cost": 18469.0,
+    "tf_cum_pl": 307951.0,
     "of_close_gross": 192316.0,
     "of_fee": 568.26,
     "of_tax": 0.0,
@@ -972,7 +972,7 @@
     "of_cum_cost": 2364.33,
     "of_cum_pl": 182444.67,
     "daily_pl": -64588.26,
-    "cum_pl": 45590.67
+    "cum_pl": 490395.67
   },
   {
     "date": "2026-06-17",
@@ -985,9 +985,9 @@
     "tf_tax": 90.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -14030.0,
-    "tf_cum_close": -137820.0,
-    "tf_cum_cost": 13064.0,
-    "tf_cum_pl": -150884.0,
+    "tf_cum_close": 312580.0,
+    "tf_cum_cost": 18659.0,
+    "tf_cum_pl": 293921.0,
     "of_close_gross": -87701.0,
     "of_fee": 378.88,
     "of_tax": 0.0,
@@ -997,7 +997,7 @@
     "of_cum_cost": 2743.21,
     "of_cum_pl": 91493.79,
     "daily_pl": -104980.88,
-    "cum_pl": -59390.21
+    "cum_pl": 385414.79
   },
   {
     "date": "2026-06-18",
@@ -1010,9 +1010,9 @@
     "tf_tax": 558.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -40578.0,
-    "tf_cum_close": -177220.0,
-    "tf_cum_cost": 14242.0,
-    "tf_cum_pl": -191462.0,
+    "tf_cum_close": 273180.0,
+    "tf_cum_cost": 19837.0,
+    "tf_cum_pl": 253343.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1022,7 +1022,7 @@
     "of_cum_cost": 2743.21,
     "of_cum_pl": 91493.79,
     "daily_pl": -40578.0,
-    "cum_pl": -99968.21
+    "cum_pl": 344836.79
   },
   {
     "date": "2026-06-22",
@@ -1035,9 +1035,9 @@
     "tf_tax": 467.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 59743.0,
-    "tf_cum_close": -116510.0,
-    "tf_cum_cost": 15209.0,
-    "tf_cum_pl": -131719.0,
+    "tf_cum_close": 333890.0,
+    "tf_cum_cost": 20804.0,
+    "tf_cum_pl": 313086.0,
     "of_close_gross": -31873.0,
     "of_fee": 189.84,
     "of_tax": 0.0,
@@ -1047,7 +1047,7 @@
     "of_cum_cost": 2933.05,
     "of_cum_pl": 59430.95,
     "daily_pl": 27680.16,
-    "cum_pl": -72288.05
+    "cum_pl": 372516.95
   },
   {
     "date": "2026-06-23",
@@ -1060,9 +1060,9 @@
     "tf_tax": 152.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 128948.0,
-    "tf_cum_close": 12750.0,
-    "tf_cum_cost": 15521.0,
-    "tf_cum_pl": -2771.0,
+    "tf_cum_close": 463150.0,
+    "tf_cum_cost": 21116.0,
+    "tf_cum_pl": 442034.0,
     "of_close_gross": -107464.0,
     "of_fee": 569.44,
     "of_tax": 0.0,
@@ -1072,7 +1072,7 @@
     "of_cum_cost": 3502.49,
     "of_cum_pl": -48602.49,
     "daily_pl": 20914.56,
-    "cum_pl": -51373.49
+    "cum_pl": 393431.51
   },
   {
     "date": "2026-06-24",
@@ -1085,9 +1085,9 @@
     "tf_tax": 331.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -70751.0,
-    "tf_cum_close": -57310.0,
-    "tf_cum_cost": 16212.0,
-    "tf_cum_pl": -73522.0,
+    "tf_cum_close": 393090.0,
+    "tf_cum_cost": 21807.0,
+    "tf_cum_pl": 371283.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1097,7 +1097,7 @@
     "of_cum_cost": 3502.49,
     "of_cum_pl": -48602.49,
     "daily_pl": -70751.0,
-    "cum_pl": -122124.49
+    "cum_pl": 322680.51
   },
   {
     "date": "2026-06-25",
@@ -1110,9 +1110,9 @@
     "tf_tax": 126.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -28916.0,
-    "tf_cum_close": -85960.0,
-    "tf_cum_cost": 16478.0,
-    "tf_cum_pl": -102438.0,
+    "tf_cum_close": 364440.0,
+    "tf_cum_cost": 22073.0,
+    "tf_cum_pl": 342367.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1122,7 +1122,7 @@
     "of_cum_cost": 3502.49,
     "of_cum_pl": -48602.49,
     "daily_pl": -28916.0,
-    "cum_pl": -151040.49
+    "cum_pl": 293764.51
   },
   {
     "date": "2026-06-26",
@@ -1135,9 +1135,9 @@
     "tf_tax": 288.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 54792.0,
-    "tf_cum_close": -30560.0,
-    "tf_cum_cost": 17086.0,
-    "tf_cum_pl": -47646.0,
+    "tf_cum_close": 419840.0,
+    "tf_cum_cost": 22681.0,
+    "tf_cum_pl": 397159.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1147,7 +1147,7 @@
     "of_cum_cost": 3502.49,
     "of_cum_pl": -48602.49,
     "daily_pl": 54792.0,
-    "cum_pl": -96248.49
+    "cum_pl": 348556.51
   },
   {
     "date": "2026-06-29",
@@ -1160,9 +1160,9 @@
     "tf_tax": 162.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -58192.0,
-    "tf_cum_close": -88410.0,
-    "tf_cum_cost": 17428.0,
-    "tf_cum_pl": -105838.0,
+    "tf_cum_close": 361990.0,
+    "tf_cum_cost": 23023.0,
+    "tf_cum_pl": 338967.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1172,7 +1172,7 @@
     "of_cum_cost": 3502.49,
     "of_cum_pl": -48602.49,
     "daily_pl": -58192.0,
-    "cum_pl": -154440.49
+    "cum_pl": 290364.51
   },
   {
     "date": "2026-06-30",
@@ -1185,9 +1185,9 @@
     "tf_tax": 72.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -40602.0,
-    "tf_cum_close": -128860.0,
-    "tf_cum_cost": 17580.0,
-    "tf_cum_pl": -146440.0,
+    "tf_cum_close": 321540.0,
+    "tf_cum_cost": 23175.0,
+    "tf_cum_pl": 298365.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1197,7 +1197,7 @@
     "of_cum_cost": 3502.49,
     "of_cum_pl": -48602.49,
     "daily_pl": -40602.0,
-    "cum_pl": -195042.49
+    "cum_pl": 249762.51
   },
   {
     "date": "2026-07-01",
@@ -1210,9 +1210,9 @@
     "tf_tax": 108.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 7902.0,
-    "tf_cum_close": -120730.0,
-    "tf_cum_cost": 17808.0,
-    "tf_cum_pl": -138538.0,
+    "tf_cum_close": 329670.0,
+    "tf_cum_cost": 23403.0,
+    "tf_cum_pl": 306267.0,
     "of_close_gross": 19102.0,
     "of_fee": 95.67,
     "of_tax": 0.0,
@@ -1222,7 +1222,7 @@
     "of_cum_cost": 3598.16,
     "of_cum_pl": -29596.16,
     "daily_pl": 26908.33,
-    "cum_pl": -168134.16
+    "cum_pl": 276670.84
   },
   {
     "date": "2026-07-02",
@@ -1235,9 +1235,9 @@
     "tf_tax": 54.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -16734.0,
-    "tf_cum_close": -137350.0,
-    "tf_cum_cost": 17922.0,
-    "tf_cum_pl": -155272.0,
+    "tf_cum_close": 313050.0,
+    "tf_cum_cost": 23517.0,
+    "tf_cum_pl": 289533.0,
     "of_close_gross": -56766.0,
     "of_fee": 287.28,
     "of_tax": 0.0,
@@ -1247,7 +1247,7 @@
     "of_cum_cost": 3885.44,
     "of_cum_pl": -86649.44,
     "daily_pl": -73787.28,
-    "cum_pl": -241921.44
+    "cum_pl": 202883.56
   },
   {
     "date": "2026-07-03",
@@ -1260,9 +1260,9 @@
     "tf_tax": 108.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 1472.0,
-    "tf_cum_close": -135650.0,
-    "tf_cum_cost": 18150.0,
-    "tf_cum_pl": -153800.0,
+    "tf_cum_close": 314750.0,
+    "tf_cum_cost": 23745.0,
+    "tf_cum_pl": 291005.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1272,7 +1272,7 @@
     "of_cum_cost": 3885.44,
     "of_cum_pl": -86649.44,
     "daily_pl": 1472.0,
-    "cum_pl": -240449.44
+    "cum_pl": 204355.56
   },
   {
     "date": "2026-07-06",
@@ -1285,9 +1285,9 @@
     "tf_tax": 144.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 27226.0,
-    "tf_cum_close": -107590.0,
-    "tf_cum_cost": 18454.0,
-    "tf_cum_pl": -126574.0,
+    "tf_cum_close": 342810.0,
+    "tf_cum_cost": 24049.0,
+    "tf_cum_pl": 318231.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1297,7 +1297,7 @@
     "of_cum_cost": 3885.44,
     "of_cum_pl": -75528.44,
     "daily_pl": 38347.0,
-    "cum_pl": -202102.44
+    "cum_pl": 242702.56
   },
   {
     "date": "2026-07-07",
@@ -1310,9 +1310,9 @@
     "tf_tax": 396.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 53964.0,
-    "tf_cum_close": -51360.0,
-    "tf_cum_cost": 19290.0,
-    "tf_cum_pl": -72610.0,
+    "tf_cum_close": 399040.0,
+    "tf_cum_cost": 24885.0,
+    "tf_cum_pl": 372195.0,
     "of_close_gross": -5636.0,
     "of_fee": 192.9,
     "of_tax": 0.0,
@@ -1322,7 +1322,7 @@
     "of_cum_cost": 4078.34,
     "of_cum_pl": -92478.34,
     "daily_pl": 37014.1,
-    "cum_pl": -165088.34
+    "cum_pl": 279716.66
   },
   {
     "date": "2026-07-08",
@@ -1335,9 +1335,9 @@
     "tf_tax": 162.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -5302.0,
-    "tf_cum_close": -55490.0,
-    "tf_cum_cost": 19632.0,
-    "tf_cum_pl": -77912.0,
+    "tf_cum_close": 394910.0,
+    "tf_cum_cost": 25227.0,
+    "tf_cum_pl": 366893.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1347,7 +1347,7 @@
     "of_cum_cost": 4078.34,
     "of_cum_pl": -92478.34,
     "daily_pl": -5302.0,
-    "cum_pl": -170390.34
+    "cum_pl": 274414.66
   },
   {
     "date": "2026-07-09",
@@ -1360,9 +1360,9 @@
     "tf_tax": 252.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -25242.0,
-    "tf_cum_close": -72890.0,
-    "tf_cum_cost": 20164.0,
-    "tf_cum_pl": -103154.0,
+    "tf_cum_close": 377510.0,
+    "tf_cum_cost": 25759.0,
+    "tf_cum_pl": 341651.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1372,7 +1372,7 @@
     "of_cum_cost": 4078.34,
     "of_cum_pl": -92478.34,
     "daily_pl": -25242.0,
-    "cum_pl": -195632.34
+    "cum_pl": 249172.66
   },
   {
     "date": "2026-07-10",
@@ -1385,9 +1385,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 4760.0,
-    "tf_cum_close": -72890.0,
-    "tf_cum_cost": 20164.0,
-    "tf_cum_pl": -98394.0,
+    "tf_cum_close": 377510.0,
+    "tf_cum_cost": 25759.0,
+    "tf_cum_pl": 346411.0,
     "of_close_gross": -8771.0,
     "of_fee": 96.56,
     "of_tax": 0.0,
@@ -1397,7 +1397,7 @@
     "of_cum_cost": 4174.9,
     "of_cum_pl": -101345.9,
     "daily_pl": -4107.56,
-    "cum_pl": -199739.9
+    "cum_pl": 245065.1
   },
   {
     "date": "2026-07-11",
@@ -1410,9 +1410,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": -72890.0,
-    "tf_cum_cost": 20164.0,
-    "tf_cum_pl": -98394.0,
+    "tf_cum_close": 377510.0,
+    "tf_cum_cost": 25759.0,
+    "tf_cum_pl": 346411.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1422,7 +1422,7 @@
     "of_cum_cost": 4174.9,
     "of_cum_pl": -92430.9,
     "daily_pl": 8915.0,
-    "cum_pl": -190824.9
+    "cum_pl": 253980.1
   },
   {
     "date": "2026-07-13",
@@ -1435,9 +1435,9 @@
     "tf_tax": 198.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -10658.0,
-    "tf_cum_close": -86270.0,
-    "tf_cum_cost": 20582.0,
-    "tf_cum_pl": -109052.0,
+    "tf_cum_close": 364130.0,
+    "tf_cum_cost": 26177.0,
+    "tf_cum_pl": 335753.0,
     "of_close_gross": -45115.0,
     "of_fee": 289.53,
     "of_tax": 0.0,
@@ -1447,7 +1447,7 @@
     "of_cum_cost": 4464.43,
     "of_cum_pl": -146750.43,
     "daily_pl": -64977.53,
-    "cum_pl": -255802.43
+    "cum_pl": 189002.57
   },
   {
     "date": "2026-07-14",
@@ -1460,9 +1460,9 @@
     "tf_tax": 432.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 27258.0,
-    "tf_cum_close": -29570.0,
-    "tf_cum_cost": 21494.0,
-    "tf_cum_pl": -81794.0,
+    "tf_cum_close": 420830.0,
+    "tf_cum_cost": 27089.0,
+    "tf_cum_pl": 363011.0,
     "of_close_gross": -13212.0,
     "of_fee": 96.57,
     "of_tax": 0.0,
@@ -1472,7 +1472,7 @@
     "of_cum_cost": 4561.0,
     "of_cum_pl": -160059.0,
     "daily_pl": 13949.43,
-    "cum_pl": -241853.0
+    "cum_pl": 202952.0
   },
   {
     "date": "2026-07-15",
@@ -1485,9 +1485,9 @@
     "tf_tax": 306.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -38316.0,
-    "tf_cum_close": -97970.0,
-    "tf_cum_cost": 22140.0,
-    "tf_cum_pl": -120110.0,
+    "tf_cum_close": 352430.0,
+    "tf_cum_cost": 27735.0,
+    "tf_cum_pl": 324695.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1497,7 +1497,7 @@
     "of_cum_cost": 4561.0,
     "of_cum_pl": -160059.0,
     "daily_pl": -38316.0,
-    "cum_pl": -280169.0
+    "cum_pl": 164636.0
   },
   {
     "date": "2026-07-16",
@@ -1510,9 +1510,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 10200.0,
-    "tf_cum_close": -97970.0,
-    "tf_cum_cost": 22140.0,
-    "tf_cum_pl": -109910.0,
+    "tf_cum_close": 352430.0,
+    "tf_cum_cost": 27735.0,
+    "tf_cum_pl": 334895.0,
     "of_close_gross": -23256.0,
     "of_fee": 96.77,
     "of_tax": 0.0,
@@ -1522,7 +1522,7 @@
     "of_cum_cost": 4657.77,
     "of_cum_pl": -191028.77,
     "daily_pl": -20769.77,
-    "cum_pl": -300938.77
+    "cum_pl": 143866.23
   },
   {
     "date": "2026-07-17",
@@ -1535,9 +1535,9 @@
     "tf_tax": 576.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 131504.0,
-    "tf_cum_close": 15710.0,
-    "tf_cum_cost": 23356.0,
-    "tf_cum_pl": 21594.0,
+    "tf_cum_close": 466110.0,
+    "tf_cum_cost": 28951.0,
+    "tf_cum_pl": 466399.0,
     "of_close_gross": -17456.0,
     "of_fee": 96.89,
     "of_tax": 0.0,
@@ -1547,7 +1547,7 @@
     "of_cum_cost": 4754.66,
     "of_cum_pl": -200964.66,
     "daily_pl": 121568.11,
-    "cum_pl": -179370.66
+    "cum_pl": 265434.34
   },
   {
     "date": "2026-07-18",
@@ -1560,9 +1560,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -54980.0,
-    "tf_cum_close": 15710.0,
-    "tf_cum_cost": 23356.0,
-    "tf_cum_pl": -33386.0,
+    "tf_cum_close": 466110.0,
+    "tf_cum_cost": 28951.0,
+    "tf_cum_pl": 411419.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1572,7 +1572,7 @@
     "of_cum_cost": 4754.66,
     "of_cum_pl": -204387.66,
     "daily_pl": -58403.0,
-    "cum_pl": -237773.66
+    "cum_pl": 207031.34
   },
   {
     "date": "2026-07-20",
@@ -1585,9 +1585,9 @@
     "tf_tax": 230.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 24320.0,
-    "tf_cum_close": 14780.0,
-    "tf_cum_cost": 23846.0,
-    "tf_cum_pl": -9066.0,
+    "tf_cum_close": 465180.0,
+    "tf_cum_cost": 29441.0,
+    "tf_cum_pl": 435739.0,
     "of_close_gross": -4017.0,
     "of_fee": 96.78,
     "of_tax": 0.0,
@@ -1597,7 +1597,7 @@
     "of_cum_cost": 4851.44,
     "of_cum_pl": -200158.44,
     "daily_pl": 28549.22,
-    "cum_pl": -209224.44
+    "cum_pl": 235580.56
   },
   {
     "date": "2026-07-21",
@@ -1610,9 +1610,9 @@
     "tf_tax": 126.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -1276.0,
-    "tf_cum_close": 8690.0,
-    "tf_cum_cost": 24112.0,
-    "tf_cum_pl": -10342.0,
+    "tf_cum_close": 459090.0,
+    "tf_cum_cost": 29707.0,
+    "tf_cum_pl": 434463.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1622,7 +1622,7 @@
     "of_cum_cost": 4851.44,
     "of_cum_pl": -192417.44,
     "daily_pl": 6465.0,
-    "cum_pl": -202759.44
+    "cum_pl": 242045.56
   },
   {
     "date": "2026-07-22",
@@ -1635,9 +1635,9 @@
     "tf_tax": 198.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 1992.0,
-    "tf_cum_close": 16180.0,
-    "tf_cum_cost": 24530.0,
-    "tf_cum_pl": -8350.0,
+    "tf_cum_close": 466580.0,
+    "tf_cum_cost": 30125.0,
+    "tf_cum_pl": 436455.0,
     "of_close_gross": 935.0,
     "of_fee": 194.28,
     "of_tax": 0.0,
@@ -1647,7 +1647,7 @@
     "of_cum_cost": 5045.72,
     "of_cum_pl": -204337.72,
     "daily_pl": -9928.28,
-    "cum_pl": -212687.72
+    "cum_pl": 232117.28
   },
   {
     "date": "2026-07-23",
@@ -1660,9 +1660,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 16180.0,
-    "tf_cum_cost": 24530.0,
-    "tf_cum_pl": -8350.0,
+    "tf_cum_close": 466580.0,
+    "tf_cum_cost": 30125.0,
+    "tf_cum_pl": 436455.0,
     "of_close_gross": -14398.0,
     "of_fee": 96.83,
     "of_tax": 0.0,
@@ -1672,7 +1672,7 @@
     "of_cum_cost": 5142.55,
     "of_cum_pl": -229173.55,
     "daily_pl": -24835.83,
-    "cum_pl": -237523.55
+    "cum_pl": 207281.45
   },
   {
     "date": "2026-07-24",
@@ -1685,9 +1685,9 @@
     "tf_tax": 180.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 3900.0,
-    "tf_cum_close": 20460.0,
-    "tf_cum_cost": 24910.0,
-    "tf_cum_pl": -4450.0,
+    "tf_cum_close": 470860.0,
+    "tf_cum_cost": 30505.0,
+    "tf_cum_pl": 440355.0,
     "of_close_gross": -17696.0,
     "of_fee": 97.14,
     "of_tax": 0.0,
@@ -1697,7 +1697,7 @@
     "of_cum_cost": 5239.69,
     "of_cum_pl": -241897.69,
     "daily_pl": -8824.14,
-    "cum_pl": -246347.69
+    "cum_pl": 198457.31
   },
   {
     "date": "2026-07-25",
@@ -1710,9 +1710,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 2680.0,
-    "tf_cum_close": 20460.0,
-    "tf_cum_cost": 24910.0,
-    "tf_cum_pl": -1770.0,
+    "tf_cum_close": 470860.0,
+    "tf_cum_cost": 30505.0,
+    "tf_cum_pl": 443035.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1722,7 +1722,7 @@
     "of_cum_cost": 5239.69,
     "of_cum_pl": -236625.69,
     "daily_pl": 7952.0,
-    "cum_pl": -238395.69
+    "cum_pl": 206409.31
   },
   {
     "date": "2026-07-27",
@@ -1735,9 +1735,9 @@
     "tf_tax": 306.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -47786.0,
-    "tf_cum_close": 6200.0,
-    "tf_cum_cost": 25556.0,
-    "tf_cum_pl": -49556.0,
+    "tf_cum_close": 456600.0,
+    "tf_cum_cost": 31151.0,
+    "tf_cum_pl": 395249.0,
     "of_close_gross": -25913.0,
     "of_fee": 96.87,
     "of_tax": 0.0,
@@ -1747,7 +1747,7 @@
     "of_cum_cost": 5336.56,
     "of_cum_pl": -257230.56,
     "daily_pl": -68390.87,
-    "cum_pl": -306786.56
+    "cum_pl": 138018.44
   },
   {
     "date": "2026-07-28",
@@ -1760,9 +1760,9 @@
     "tf_tax": 558.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 89272.0,
-    "tf_cum_close": 51770.0,
-    "tf_cum_cost": 26794.0,
-    "tf_cum_pl": 39716.0,
+    "tf_cum_close": 502170.0,
+    "tf_cum_cost": 32389.0,
+    "tf_cum_pl": 484521.0,
     "of_close_gross": -31627.0,
     "of_fee": 194.34,
     "of_tax": 0.0,
@@ -1772,7 +1772,7 @@
     "of_cum_cost": 5530.9,
     "of_cum_pl": -294456.9,
     "daily_pl": 52045.66,
-    "cum_pl": -254740.9
+    "cum_pl": 190064.1
   },
   {
     "date": "2026-07-29",
@@ -1785,9 +1785,9 @@
     "tf_tax": 384.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 81736.0,
-    "tf_cum_close": 169960.0,
-    "tf_cum_cost": 27658.0,
-    "tf_cum_pl": 121452.0,
+    "tf_cum_close": 620360.0,
+    "tf_cum_cost": 33253.0,
+    "tf_cum_pl": 566257.0,
     "of_close_gross": -27029.0,
     "of_fee": 97.11,
     "of_tax": 0.0,
@@ -1797,7 +1797,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -321583.01,
     "daily_pl": 54609.89,
-    "cum_pl": -200131.01
+    "cum_pl": 244673.99
   },
   {
     "date": "2026-07-30",
@@ -1810,9 +1810,9 @@
     "tf_tax": 80.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 35630.0,
-    "tf_cum_close": 135790.0,
-    "tf_cum_cost": 27838.0,
-    "tf_cum_pl": 157082.0,
+    "tf_cum_close": 586190.0,
+    "tf_cum_cost": 33433.0,
+    "tf_cum_pl": 601887.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1822,7 +1822,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -321583.01,
     "daily_pl": 35630.0,
-    "cum_pl": -164501.01
+    "cum_pl": 280303.99
   },
   {
     "date": "2026-07-31",
@@ -1835,9 +1835,9 @@
     "tf_tax": 222.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -82762.0,
-    "tf_cum_close": 89610.0,
-    "tf_cum_cost": 28320.0,
-    "tf_cum_pl": 74320.0,
+    "tf_cum_close": 540010.0,
+    "tf_cum_cost": 33915.0,
+    "tf_cum_pl": 519125.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1847,7 +1847,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -321583.01,
     "daily_pl": -82762.0,
-    "cum_pl": -247263.01
+    "cum_pl": 197541.99
   },
   {
     "date": "2026-08-01",
@@ -1860,9 +1860,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -13030.0,
-    "tf_cum_close": 89610.0,
-    "tf_cum_cost": 28320.0,
-    "tf_cum_pl": 61290.0,
+    "tf_cum_close": 540010.0,
+    "tf_cum_cost": 33915.0,
+    "tf_cum_pl": 506095.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1872,7 +1872,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -335783.01,
     "daily_pl": -27230.0,
-    "cum_pl": -274493.01
+    "cum_pl": 170311.99
   },
   {
     "date": "2026-08-03",
@@ -1885,9 +1885,9 @@
     "tf_tax": 72.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -15082.0,
-    "tf_cum_close": 74680.0,
-    "tf_cum_cost": 28472.0,
-    "tf_cum_pl": 46208.0,
+    "tf_cum_close": 525080.0,
+    "tf_cum_cost": 34067.0,
+    "tf_cum_pl": 491013.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1897,7 +1897,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -315224.01,
     "daily_pl": 5477.0,
-    "cum_pl": -269016.01
+    "cum_pl": 175788.99
   },
   {
     "date": "2026-08-04",
@@ -1910,9 +1910,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 74680.0,
-    "tf_cum_cost": 28472.0,
-    "tf_cum_pl": 46208.0,
+    "tf_cum_close": 525080.0,
+    "tf_cum_cost": 34067.0,
+    "tf_cum_pl": 491013.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1922,7 +1922,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -282845.01,
     "daily_pl": 32379.0,
-    "cum_pl": -236637.01
+    "cum_pl": 208167.99
   },
   {
     "date": "2026-08-05",
@@ -1935,9 +1935,9 @@
     "tf_tax": 324.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 7186.0,
-    "tf_cum_close": 82550.0,
-    "tf_cum_cost": 29156.0,
-    "tf_cum_pl": 53394.0,
+    "tf_cum_close": 532950.0,
+    "tf_cum_cost": 34751.0,
+    "tf_cum_pl": 498199.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1947,7 +1947,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -230955.01,
     "daily_pl": 59076.0,
-    "cum_pl": -177561.01
+    "cum_pl": 267243.99
   },
   {
     "date": "2026-08-06",
@@ -1960,9 +1960,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -3960.0,
-    "tf_cum_close": 82550.0,
-    "tf_cum_cost": 29156.0,
-    "tf_cum_pl": 49434.0,
+    "tf_cum_close": 532950.0,
+    "tf_cum_cost": 34751.0,
+    "tf_cum_pl": 494239.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1972,7 +1972,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -255042.01,
     "daily_pl": -28047.0,
-    "cum_pl": -205608.01
+    "cum_pl": 239196.99
   },
   {
     "date": "2026-08-07",
@@ -1985,9 +1985,9 @@
     "tf_tax": 72.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 11368.0,
-    "tf_cum_close": 86910.0,
-    "tf_cum_cost": 29308.0,
-    "tf_cum_pl": 60802.0,
+    "tf_cum_close": 537310.0,
+    "tf_cum_cost": 34903.0,
+    "tf_cum_pl": 505607.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -1997,7 +1997,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -249845.01,
     "daily_pl": 16565.0,
-    "cum_pl": -189043.01
+    "cum_pl": 255761.99
   },
   {
     "date": "2026-08-08",
@@ -2010,9 +2010,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 2070.0,
-    "tf_cum_close": 86910.0,
-    "tf_cum_cost": 29308.0,
-    "tf_cum_pl": 62872.0,
+    "tf_cum_close": 537310.0,
+    "tf_cum_cost": 34903.0,
+    "tf_cum_pl": 507677.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2022,7 +2022,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -235229.01,
     "daily_pl": 16686.0,
-    "cum_pl": -172357.01
+    "cum_pl": 272447.99
   },
   {
     "date": "2026-08-10",
@@ -2035,9 +2035,9 @@
     "tf_tax": 432.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 1818.0,
-    "tf_cum_close": 96960.0,
-    "tf_cum_cost": 30220.0,
-    "tf_cum_pl": 64690.0,
+    "tf_cum_close": 547360.0,
+    "tf_cum_cost": 35815.0,
+    "tf_cum_pl": 509495.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2047,7 +2047,7 @@
     "of_cum_cost": 5628.01,
     "of_cum_pl": -228355.01,
     "daily_pl": 8692.0,
-    "cum_pl": -163665.01
+    "cum_pl": 281139.99
   },
   {
     "date": "2026-08-11",
@@ -2060,9 +2060,9 @@
     "tf_tax": 234.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -12804.0,
-    "tf_cum_close": 106550.0,
-    "tf_cum_cost": 30714.0,
-    "tf_cum_pl": 51886.0,
+    "tf_cum_close": 556950.0,
+    "tf_cum_cost": 36309.0,
+    "tf_cum_pl": 496691.0,
     "of_close_gross": 73695.0,
     "of_fee": 96.84,
     "of_tax": 0.0,
@@ -2072,7 +2072,7 @@
     "of_cum_cost": 5724.85,
     "of_cum_pl": -167211.85,
     "daily_pl": 48339.16,
-    "cum_pl": -115325.85
+    "cum_pl": 329479.15
   },
   {
     "date": "2026-08-12",
@@ -2085,9 +2085,9 @@
     "tf_tax": 486.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 87864.0,
-    "tf_cum_close": 151570.0,
-    "tf_cum_cost": 31740.0,
-    "tf_cum_pl": 139750.0,
+    "tf_cum_close": 601970.0,
+    "tf_cum_cost": 37335.0,
+    "tf_cum_pl": 584555.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2097,7 +2097,7 @@
     "of_cum_cost": 5724.85,
     "of_cum_pl": -247984.85,
     "daily_pl": 7091.0,
-    "cum_pl": -108234.85
+    "cum_pl": 336570.15
   },
   {
     "date": "2026-08-13",
@@ -2110,9 +2110,9 @@
     "tf_tax": 540.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 32810.0,
-    "tf_cum_close": 228310.0,
-    "tf_cum_cost": 32880.0,
-    "tf_cum_pl": 172560.0,
+    "tf_cum_close": 678710.0,
+    "tf_cum_cost": 38475.0,
+    "tf_cum_pl": 617365.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2122,7 +2122,7 @@
     "of_cum_cost": 5724.85,
     "of_cum_pl": -255638.85,
     "daily_pl": 25156.0,
-    "cum_pl": -83078.85
+    "cum_pl": 361726.15
   },
   {
     "date": "2026-08-14",
@@ -2135,9 +2135,9 @@
     "tf_tax": 342.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -3642.0,
-    "tf_cum_close": 210540.0,
-    "tf_cum_cost": 33602.0,
-    "tf_cum_pl": 168918.0,
+    "tf_cum_close": 660940.0,
+    "tf_cum_cost": 39197.0,
+    "tf_cum_pl": 613723.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2147,7 +2147,7 @@
     "of_cum_cost": 5724.85,
     "of_cum_pl": -236108.85,
     "daily_pl": 15888.0,
-    "cum_pl": -67190.85
+    "cum_pl": 377614.15
   },
   {
     "date": "2026-08-15",
@@ -2160,9 +2160,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -8140.0,
-    "tf_cum_close": 210540.0,
-    "tf_cum_cost": 33602.0,
-    "tf_cum_pl": 160778.0,
+    "tf_cum_close": 660940.0,
+    "tf_cum_cost": 39197.0,
+    "tf_cum_pl": 605583.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2172,7 +2172,7 @@
     "of_cum_cost": 5724.85,
     "of_cum_pl": -237307.85,
     "daily_pl": -9339.0,
-    "cum_pl": -76529.85
+    "cum_pl": 368275.15
   },
   {
     "date": "2026-08-17",
@@ -2185,9 +2185,9 @@
     "tf_tax": 324.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -1494.0,
-    "tf_cum_close": 206990.0,
-    "tf_cum_cost": 34286.0,
-    "tf_cum_pl": 159284.0,
+    "tf_cum_close": 657390.0,
+    "tf_cum_cost": 39881.0,
+    "tf_cum_pl": 604089.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2197,7 +2197,7 @@
     "of_cum_cost": 5724.85,
     "of_cum_pl": -229297.85,
     "daily_pl": 6516.0,
-    "cum_pl": -70013.85
+    "cum_pl": 374791.15
   },
   {
     "date": "2026-08-18",
@@ -2210,9 +2210,9 @@
     "tf_tax": 774.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -17084.0,
-    "tf_cum_close": 180440.0,
-    "tf_cum_cost": 35920.0,
-    "tf_cum_pl": 142200.0,
+    "tf_cum_close": 630840.0,
+    "tf_cum_cost": 41515.0,
+    "tf_cum_pl": 587005.0,
     "of_close_gross": -3613.0,
     "of_fee": 95.83,
     "of_tax": 0.0,
@@ -2222,7 +2222,7 @@
     "of_cum_cost": 5820.68,
     "of_cum_pl": -251693.68,
     "daily_pl": -39479.83,
-    "cum_pl": -109493.68
+    "cum_pl": 335311.32
   },
   {
     "date": "2026-08-19",
@@ -2235,9 +2235,9 @@
     "tf_tax": 396.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -10036.0,
-    "tf_cum_close": 168920.0,
-    "tf_cum_cost": 36756.0,
-    "tf_cum_pl": 132164.0,
+    "tf_cum_close": 619320.0,
+    "tf_cum_cost": 42351.0,
+    "tf_cum_pl": 576969.0,
     "of_close_gross": -9055.0,
     "of_fee": 95.82,
     "of_tax": 0.0,
@@ -2247,7 +2247,7 @@
     "of_cum_cost": 5916.5,
     "of_cum_pl": -260844.5,
     "daily_pl": -19186.82,
-    "cum_pl": -128680.5
+    "cum_pl": 316124.5
   },
   {
     "date": "2026-08-20",
@@ -2260,9 +2260,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 2620.0,
-    "tf_cum_close": 168920.0,
-    "tf_cum_cost": 36756.0,
-    "tf_cum_pl": 134784.0,
+    "tf_cum_close": 619320.0,
+    "tf_cum_cost": 42351.0,
+    "tf_cum_pl": 579589.0,
     "of_close_gross": -14018.0,
     "of_fee": 95.79,
     "of_tax": 0.0,
@@ -2272,7 +2272,7 @@
     "of_cum_cost": 6012.29,
     "of_cum_pl": -271143.29,
     "daily_pl": -7678.79,
-    "cum_pl": -136359.29
+    "cum_pl": 308445.71
   },
   {
     "date": "2026-08-21",
@@ -2285,9 +2285,9 @@
     "tf_tax": 36.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -3626.0,
-    "tf_cum_close": 165780.0,
-    "tf_cum_cost": 36832.0,
-    "tf_cum_pl": 131158.0,
+    "tf_cum_close": 616180.0,
+    "tf_cum_cost": 42427.0,
+    "tf_cum_pl": 575963.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2297,7 +2297,7 @@
     "of_cum_cost": 6012.29,
     "of_cum_pl": -274958.29,
     "daily_pl": -7441.0,
-    "cum_pl": -143800.29
+    "cum_pl": 301004.71
   },
   {
     "date": "2026-08-22",
@@ -2310,9 +2310,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 165780.0,
-    "tf_cum_cost": 36832.0,
-    "tf_cum_pl": 131158.0,
+    "tf_cum_close": 616180.0,
+    "tf_cum_cost": 42427.0,
+    "tf_cum_pl": 575963.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2322,7 +2322,7 @@
     "of_cum_cost": 6012.29,
     "of_cum_pl": -274958.29,
     "daily_pl": 0.0,
-    "cum_pl": -143800.29
+    "cum_pl": 301004.71
   },
   {
     "date": "2026-08-24",
@@ -2335,9 +2335,9 @@
     "tf_tax": 36.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -12546.0,
-    "tf_cum_close": 165450.0,
-    "tf_cum_cost": 36908.0,
-    "tf_cum_pl": 118612.0,
+    "tf_cum_close": 615850.0,
+    "tf_cum_cost": 42503.0,
+    "tf_cum_pl": 563417.0,
     "of_close_gross": -22844.0,
     "of_fee": 191.18,
     "of_tax": 0.0,
@@ -2347,7 +2347,7 @@
     "of_cum_cost": 6203.47,
     "of_cum_pl": -297993.47,
     "daily_pl": -35581.18,
-    "cum_pl": -179381.47
+    "cum_pl": 265423.53
   },
   {
     "date": "2026-08-25",
@@ -2360,9 +2360,9 @@
     "tf_tax": 72.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -14702.0,
-    "tf_cum_close": 140970.0,
-    "tf_cum_cost": 37060.0,
-    "tf_cum_pl": 103910.0,
+    "tf_cum_close": 591370.0,
+    "tf_cum_cost": 42655.0,
+    "tf_cum_pl": 548715.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2372,7 +2372,7 @@
     "of_cum_cost": 6203.47,
     "of_cum_pl": -297993.47,
     "daily_pl": -14702.0,
-    "cum_pl": -194083.47
+    "cum_pl": 250721.53
   },
   {
     "date": "2026-08-26",
@@ -2385,9 +2385,9 @@
     "tf_tax": 90.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 70720.0,
-    "tf_cum_close": 172510.0,
-    "tf_cum_cost": 37250.0,
-    "tf_cum_pl": 174630.0,
+    "tf_cum_close": 622910.0,
+    "tf_cum_cost": 42845.0,
+    "tf_cum_pl": 619435.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2397,7 +2397,7 @@
     "of_cum_cost": 6203.47,
     "of_cum_pl": -297993.47,
     "daily_pl": 70720.0,
-    "cum_pl": -123363.47
+    "cum_pl": 321441.53
   },
   {
     "date": "2026-08-27",
@@ -2410,9 +2410,9 @@
     "tf_tax": 234.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 12316.0,
-    "tf_cum_close": 225550.0,
-    "tf_cum_cost": 37744.0,
-    "tf_cum_pl": 186946.0,
+    "tf_cum_close": 675950.0,
+    "tf_cum_cost": 43339.0,
+    "tf_cum_pl": 631751.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2422,7 +2422,7 @@
     "of_cum_cost": 6203.47,
     "of_cum_pl": -292600.47,
     "daily_pl": 17709.0,
-    "cum_pl": -105654.47
+    "cum_pl": 339150.53
   },
   {
     "date": "2026-08-28",
@@ -2435,9 +2435,9 @@
     "tf_tax": 144.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 41746.0,
-    "tf_cum_close": 270770.0,
-    "tf_cum_cost": 38048.0,
-    "tf_cum_pl": 228692.0,
+    "tf_cum_close": 721170.0,
+    "tf_cum_cost": 43643.0,
+    "tf_cum_pl": 673497.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2447,7 +2447,7 @@
     "of_cum_cost": 6203.47,
     "of_cum_pl": -283043.47,
     "daily_pl": 51303.0,
-    "cum_pl": -54351.47
+    "cum_pl": 390453.53
   },
   {
     "date": "2026-08-29",
@@ -2460,9 +2460,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -15670.0,
-    "tf_cum_close": 270770.0,
-    "tf_cum_cost": 38048.0,
-    "tf_cum_pl": 213022.0,
+    "tf_cum_close": 721170.0,
+    "tf_cum_cost": 43643.0,
+    "tf_cum_pl": 657827.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2472,7 +2472,7 @@
     "of_cum_cost": 6203.47,
     "of_cum_pl": -290121.47,
     "daily_pl": -22748.0,
-    "cum_pl": -77099.47
+    "cum_pl": 367705.53
   },
   {
     "date": "2026-08-31",
@@ -2485,9 +2485,9 @@
     "tf_tax": 468.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -73098.0,
-    "tf_cum_close": 148520.0,
-    "tf_cum_cost": 39036.0,
-    "tf_cum_pl": 139924.0,
+    "tf_cum_close": 598920.0,
+    "tf_cum_cost": 44631.0,
+    "tf_cum_pl": 584729.0,
     "of_close_gross": 268.0,
     "of_fee": 95.06,
     "of_tax": 0.0,
@@ -2497,7 +2497,7 @@
     "of_cum_cost": 6298.53,
     "of_cum_pl": -297820.53,
     "daily_pl": -80797.06,
-    "cum_pl": -157896.53
+    "cum_pl": 286908.47
   },
   {
     "date": "2026-09-01",
@@ -2510,9 +2510,9 @@
     "tf_tax": 612.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 187868.0,
-    "tf_cum_close": 307240.0,
-    "tf_cum_cost": 40328.0,
-    "tf_cum_pl": 327792.0,
+    "tf_cum_close": 757640.0,
+    "tf_cum_cost": 45923.0,
+    "tf_cum_pl": 772597.0,
     "of_close_gross": -22689.0,
     "of_fee": 190.02,
     "of_tax": 0.0,
@@ -2522,7 +2522,7 @@
     "of_cum_cost": 6488.55,
     "of_cum_pl": -318991.55,
     "daily_pl": 166696.98,
-    "cum_pl": 8800.45
+    "cum_pl": 453605.45
   },
   {
     "date": "2026-09-02",
@@ -2535,9 +2535,9 @@
     "tf_tax": 432.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -229522.0,
-    "tf_cum_close": 212610.0,
-    "tf_cum_cost": 41240.0,
-    "tf_cum_pl": 98270.0,
+    "tf_cum_close": 663010.0,
+    "tf_cum_cost": 46835.0,
+    "tf_cum_pl": 543075.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2547,7 +2547,7 @@
     "of_cum_cost": 6488.55,
     "of_cum_pl": -320699.55,
     "daily_pl": -231230.0,
-    "cum_pl": -222429.55
+    "cum_pl": 222375.45
   },
   {
     "date": "2026-09-03",
@@ -2560,9 +2560,9 @@
     "tf_tax": 360.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -101100.0,
-    "tf_cum_close": 109230.0,
-    "tf_cum_cost": 42000.0,
-    "tf_cum_pl": -2830.0,
+    "tf_cum_close": 559630.0,
+    "tf_cum_cost": 47595.0,
+    "tf_cum_pl": 441975.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2572,7 +2572,7 @@
     "of_cum_cost": 6488.55,
     "of_cum_pl": -320699.55,
     "daily_pl": -101100.0,
-    "cum_pl": -323529.55
+    "cum_pl": 121275.45
   },
   {
     "date": "2026-09-04",
@@ -2585,9 +2585,9 @@
     "tf_tax": 126.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 86624.0,
-    "tf_cum_close": 83660.0,
-    "tf_cum_cost": 42266.0,
-    "tf_cum_pl": 83794.0,
+    "tf_cum_close": 534060.0,
+    "tf_cum_cost": 47861.0,
+    "tf_cum_pl": 528599.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2597,7 +2597,7 @@
     "of_cum_cost": 6488.55,
     "of_cum_pl": -297836.55,
     "daily_pl": 109487.0,
-    "cum_pl": -214042.55
+    "cum_pl": 230762.45
   },
   {
     "date": "2026-09-05",
@@ -2610,9 +2610,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -53350.0,
-    "tf_cum_close": 83660.0,
-    "tf_cum_cost": 42266.0,
-    "tf_cum_pl": 30444.0,
+    "tf_cum_close": 534060.0,
+    "tf_cum_cost": 47861.0,
+    "tf_cum_pl": 475249.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2622,7 +2622,7 @@
     "of_cum_cost": 6488.55,
     "of_cum_pl": -301737.55,
     "daily_pl": -57251.0,
-    "cum_pl": -271293.55
+    "cum_pl": 173511.45
   },
   {
     "date": "2026-09-07",
@@ -2635,9 +2635,9 @@
     "tf_tax": 378.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 112302.0,
-    "tf_cum_close": 174010.0,
-    "tf_cum_cost": 43064.0,
-    "tf_cum_pl": 142746.0,
+    "tf_cum_close": 624410.0,
+    "tf_cum_cost": 48659.0,
+    "tf_cum_pl": 587551.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2647,7 +2647,7 @@
     "of_cum_cost": 6488.55,
     "of_cum_pl": -296377.55,
     "daily_pl": 117662.0,
-    "cum_pl": -153631.55
+    "cum_pl": 291173.45
   },
   {
     "date": "2026-09-08",
@@ -2660,9 +2660,9 @@
     "tf_tax": 54.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -45294.0,
-    "tf_cum_close": 184140.0,
-    "tf_cum_cost": 43178.0,
-    "tf_cum_pl": 97452.0,
+    "tf_cum_close": 634540.0,
+    "tf_cum_cost": 48773.0,
+    "tf_cum_pl": 542257.0,
     "of_close_gross": 4822.0,
     "of_fee": 189.24,
     "of_tax": 0.0,
@@ -2672,7 +2672,7 @@
     "of_cum_cost": 6677.79,
     "of_cum_pl": -296657.79,
     "daily_pl": -45574.24,
-    "cum_pl": -199205.79
+    "cum_pl": 245599.21
   },
   {
     "date": "2026-09-09",
@@ -2685,9 +2685,9 @@
     "tf_tax": 296.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -21896.0,
-    "tf_cum_close": 127160.0,
-    "tf_cum_cost": 43794.0,
-    "tf_cum_pl": 75556.0,
+    "tf_cum_close": 577560.0,
+    "tf_cum_cost": 49389.0,
+    "tf_cum_pl": 520361.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2697,7 +2697,7 @@
     "of_cum_cost": 6677.79,
     "of_cum_pl": -316066.79,
     "daily_pl": -41305.0,
-    "cum_pl": -240510.79
+    "cum_pl": 204294.21
   },
   {
     "date": "2026-09-10",
@@ -2710,9 +2710,9 @@
     "tf_tax": 542.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -28212.0,
-    "tf_cum_close": 91360.0,
-    "tf_cum_cost": 44936.0,
-    "tf_cum_pl": 47344.0,
+    "tf_cum_close": 541760.0,
+    "tf_cum_cost": 50531.0,
+    "tf_cum_pl": 492149.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2722,7 +2722,7 @@
     "of_cum_cost": 6677.79,
     "of_cum_pl": -316066.79,
     "daily_pl": -28212.0,
-    "cum_pl": -268722.79
+    "cum_pl": 176082.21
   },
   {
     "date": "2026-09-11",
@@ -2735,9 +2735,9 @@
     "tf_tax": 288.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -12938.0,
-    "tf_cum_close": 92830.0,
-    "tf_cum_cost": 45544.0,
-    "tf_cum_pl": 34406.0,
+    "tf_cum_close": 543230.0,
+    "tf_cum_cost": 51139.0,
+    "tf_cum_pl": 479211.0,
     "of_close_gross": -7931.0,
     "of_fee": 94.92,
     "of_tax": 0.0,
@@ -2747,7 +2747,7 @@
     "of_cum_cost": 6772.71,
     "of_cum_pl": -320609.71,
     "daily_pl": -17480.92,
-    "cum_pl": -286203.71
+    "cum_pl": 158601.29
   },
   {
     "date": "2026-09-12",
@@ -2760,9 +2760,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 92830.0,
-    "tf_cum_cost": 45544.0,
-    "tf_cum_pl": 34406.0,
+    "tf_cum_close": 543230.0,
+    "tf_cum_cost": 51139.0,
+    "tf_cum_pl": 479211.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2772,7 +2772,7 @@
     "of_cum_cost": 6772.71,
     "of_cum_pl": -310471.71,
     "daily_pl": 10138.0,
-    "cum_pl": -276065.71
+    "cum_pl": 168739.29
   },
   {
     "date": "2026-09-14",
@@ -2785,9 +2785,9 @@
     "tf_tax": 378.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -11158.0,
-    "tf_cum_close": 85530.0,
-    "tf_cum_cost": 46342.0,
-    "tf_cum_pl": 23248.0,
+    "tf_cum_close": 535930.0,
+    "tf_cum_cost": 51937.0,
+    "tf_cum_pl": 468053.0,
     "of_close_gross": -5853.0,
     "of_fee": 95.1,
     "of_tax": 0.0,
@@ -2797,7 +2797,7 @@
     "of_cum_cost": 6867.81,
     "of_cum_pl": -330040.81,
     "daily_pl": -30727.1,
-    "cum_pl": -306792.81
+    "cum_pl": 138012.19
   },
   {
     "date": "2026-09-15",
@@ -2810,9 +2810,9 @@
     "tf_tax": 252.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 20568.0,
-    "tf_cum_close": 87260.0,
-    "tf_cum_cost": 46874.0,
-    "tf_cum_pl": 43816.0,
+    "tf_cum_close": 537660.0,
+    "tf_cum_cost": 52469.0,
+    "tf_cum_pl": 488621.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2822,7 +2822,7 @@
     "of_cum_cost": 6867.81,
     "of_cum_pl": -323898.81,
     "daily_pl": 26710.0,
-    "cum_pl": -280082.81
+    "cum_pl": 164722.19
   },
   {
     "date": "2026-09-16",
@@ -2835,9 +2835,9 @@
     "tf_tax": 432.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -29542.0,
-    "tf_cum_close": 62060.0,
-    "tf_cum_cost": 47786.0,
-    "tf_cum_pl": 14274.0,
+    "tf_cum_close": 512460.0,
+    "tf_cum_cost": 53381.0,
+    "tf_cum_pl": 459079.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2847,7 +2847,7 @@
     "of_cum_cost": 6867.81,
     "of_cum_pl": -325828.81,
     "daily_pl": -31472.0,
-    "cum_pl": -311554.81
+    "cum_pl": 133250.19
   },
   {
     "date": "2026-09-17",
@@ -2860,9 +2860,9 @@
     "tf_tax": 180.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -4410.0,
-    "tf_cum_close": 85360.0,
-    "tf_cum_cost": 48166.0,
-    "tf_cum_pl": 9864.0,
+    "tf_cum_close": 535760.0,
+    "tf_cum_cost": 53761.0,
+    "tf_cum_pl": 454669.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2872,7 +2872,7 @@
     "of_cum_cost": 6867.81,
     "of_cum_pl": -319374.81,
     "daily_pl": 2044.0,
-    "cum_pl": -309510.81
+    "cum_pl": 135294.19
   },
   {
     "date": "2026-09-18",
@@ -2885,9 +2885,9 @@
     "tf_tax": 270.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 114070.0,
-    "tf_cum_close": 130170.0,
-    "tf_cum_cost": 48736.0,
-    "tf_cum_pl": 123934.0,
+    "tf_cum_close": 580570.0,
+    "tf_cum_cost": 54331.0,
+    "tf_cum_pl": 568739.0,
     "of_close_gross": 40403.0,
     "of_fee": 95.42,
     "of_tax": 0.0,
@@ -2897,7 +2897,7 @@
     "of_cum_cost": 6963.23,
     "of_cum_pl": -250996.23,
     "daily_pl": 182448.58,
-    "cum_pl": -127062.23
+    "cum_pl": 317742.77
   },
   {
     "date": "2026-09-19",
@@ -2910,9 +2910,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -5340.0,
-    "tf_cum_close": 130170.0,
-    "tf_cum_cost": 48736.0,
-    "tf_cum_pl": 118594.0,
+    "tf_cum_close": 580570.0,
+    "tf_cum_cost": 54331.0,
+    "tf_cum_pl": 563399.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2922,7 +2922,7 @@
     "of_cum_cost": 6963.23,
     "of_cum_pl": -289733.23,
     "daily_pl": -44077.0,
-    "cum_pl": -171139.23
+    "cum_pl": 273665.77
   },
   {
     "date": "2026-09-21",
@@ -2935,9 +2935,9 @@
     "tf_tax": 285.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 185825.0,
-    "tf_cum_close": 237990.0,
-    "tf_cum_cost": 49321.0,
-    "tf_cum_pl": 304419.0,
+    "tf_cum_close": 688390.0,
+    "tf_cum_cost": 54916.0,
+    "tf_cum_pl": 749224.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2947,7 +2947,7 @@
     "of_cum_cost": 6963.23,
     "of_cum_pl": -290114.23,
     "daily_pl": 185444.0,
-    "cum_pl": 14304.77
+    "cum_pl": 459109.77
   },
   {
     "date": "2026-09-22",
@@ -2960,9 +2960,9 @@
     "tf_tax": 535.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 82105.0,
-    "tf_cum_close": 511910.0,
-    "tf_cum_cost": 50396.0,
-    "tf_cum_pl": 386524.0,
+    "tf_cum_close": 962310.0,
+    "tf_cum_cost": 55991.0,
+    "tf_cum_pl": 831329.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -2972,7 +2972,7 @@
     "of_cum_cost": 6963.23,
     "of_cum_pl": -247169.23,
     "daily_pl": 125050.0,
-    "cum_pl": 139354.77
+    "cum_pl": 584159.77
   },
   {
     "date": "2026-09-23",
@@ -2985,9 +2985,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 22610.0,
-    "tf_cum_close": 511910.0,
-    "tf_cum_cost": 50396.0,
-    "tf_cum_pl": 409134.0,
+    "tf_cum_close": 962310.0,
+    "tf_cum_cost": 55991.0,
+    "tf_cum_pl": 853939.0,
     "of_close_gross": 33570.0,
     "of_fee": 95.1,
     "of_tax": 0.0,
@@ -2997,7 +2997,7 @@
     "of_cum_cost": 7058.33,
     "of_cum_pl": -196411.33,
     "daily_pl": 73367.9,
-    "cum_pl": 212722.67
+    "cum_pl": 657527.67
   },
   {
     "date": "2026-09-24",
@@ -3010,9 +3010,9 @@
     "tf_tax": 380.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -64020.0,
-    "tf_cum_close": 413400.0,
-    "tf_cum_cost": 51156.0,
-    "tf_cum_pl": 345114.0,
+    "tf_cum_close": 863800.0,
+    "tf_cum_cost": 56751.0,
+    "tf_cum_pl": 789919.0,
     "of_close_gross": -9552.0,
     "of_fee": 95.34,
     "of_tax": 0.0,
@@ -3022,7 +3022,7 @@
     "of_cum_cost": 7153.67,
     "of_cum_pl": -265905.67,
     "daily_pl": -133514.34,
-    "cum_pl": 79208.33
+    "cum_pl": 524013.33
   },
   {
     "date": "2026-09-25",
@@ -3035,9 +3035,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 2140.0,
-    "tf_cum_close": 413400.0,
-    "tf_cum_cost": 51156.0,
-    "tf_cum_pl": 347254.0,
+    "tf_cum_close": 863800.0,
+    "tf_cum_cost": 56751.0,
+    "tf_cum_pl": 792059.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3047,7 +3047,7 @@
     "of_cum_cost": 7153.67,
     "of_cum_pl": -243119.67,
     "daily_pl": 24926.0,
-    "cum_pl": 104134.33
+    "cum_pl": 548939.33
   },
   {
     "date": "2026-09-26",
@@ -3060,9 +3060,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 413400.0,
-    "tf_cum_cost": 51156.0,
-    "tf_cum_pl": 347254.0,
+    "tf_cum_close": 863800.0,
+    "tf_cum_cost": 56751.0,
+    "tf_cum_pl": 792059.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3072,7 +3072,7 @@
     "of_cum_cost": 7153.67,
     "of_cum_pl": -240640.67,
     "daily_pl": 2479.0,
-    "cum_pl": 106613.33
+    "cum_pl": 551418.33
   },
   {
     "date": "2026-09-28",
@@ -3085,9 +3085,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 413400.0,
-    "tf_cum_cost": 51156.0,
-    "tf_cum_pl": 347254.0,
+    "tf_cum_close": 863800.0,
+    "tf_cum_cost": 56751.0,
+    "tf_cum_pl": 792059.0,
     "of_close_gross": 3654.0,
     "of_fee": 190.68,
     "of_tax": 0.0,
@@ -3097,7 +3097,7 @@
     "of_cum_cost": 7344.35,
     "of_cum_pl": -262442.35,
     "daily_pl": -21801.68,
-    "cum_pl": 84811.65
+    "cum_pl": 529616.65
   },
   {
     "date": "2026-09-29",
@@ -3110,9 +3110,9 @@
     "tf_tax": 460.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -32070.0,
-    "tf_cum_close": 367510.0,
-    "tf_cum_cost": 52076.0,
-    "tf_cum_pl": 315184.0,
+    "tf_cum_close": 817910.0,
+    "tf_cum_cost": 57671.0,
+    "tf_cum_pl": 759989.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3122,7 +3122,7 @@
     "of_cum_cost": 7344.35,
     "of_cum_pl": -262681.35,
     "daily_pl": -32309.0,
-    "cum_pl": 52502.65
+    "cum_pl": 497307.65
   },
   {
     "date": "2026-09-30",
@@ -3135,9 +3135,9 @@
     "tf_tax": 60.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 27890.0,
-    "tf_cum_close": 387630.0,
-    "tf_cum_cost": 52196.0,
-    "tf_cum_pl": 343074.0,
+    "tf_cum_close": 838030.0,
+    "tf_cum_cost": 57791.0,
+    "tf_cum_pl": 787879.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3147,7 +3147,7 @@
     "of_cum_cost": 7344.35,
     "of_cum_pl": -258920.35,
     "daily_pl": 31651.0,
-    "cum_pl": 84153.65
+    "cum_pl": 528958.65
   },
   {
     "date": "2026-10-01",
@@ -3160,9 +3160,9 @@
     "tf_tax": 100.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 46580.0,
-    "tf_cum_close": 405610.0,
-    "tf_cum_cost": 52396.0,
-    "tf_cum_pl": 389654.0,
+    "tf_cum_close": 856010.0,
+    "tf_cum_cost": 57991.0,
+    "tf_cum_pl": 834459.0,
     "of_close_gross": 6195.0,
     "of_fee": 95.56,
     "of_tax": 0.0,
@@ -3172,7 +3172,7 @@
     "of_cum_cost": 7439.91,
     "of_cum_pl": -218297.91,
     "daily_pl": 87202.44,
-    "cum_pl": 171356.09
+    "cum_pl": 616161.09
   },
   {
     "date": "2026-10-02",
@@ -3185,9 +3185,9 @@
     "tf_tax": 380.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -36210.0,
-    "tf_cum_close": 414550.0,
-    "tf_cum_cost": 53156.0,
-    "tf_cum_pl": 353444.0,
+    "tf_cum_close": 864950.0,
+    "tf_cum_cost": 58751.0,
+    "tf_cum_pl": 798249.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3197,7 +3197,7 @@
     "of_cum_cost": 7439.91,
     "of_cum_pl": -255640.91,
     "daily_pl": -73553.0,
-    "cum_pl": 97803.09
+    "cum_pl": 542608.09
   },
   {
     "date": "2026-10-03",
@@ -3210,9 +3210,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -370.0,
-    "tf_cum_close": 414550.0,
-    "tf_cum_cost": 53156.0,
-    "tf_cum_pl": 353074.0,
+    "tf_cum_close": 864950.0,
+    "tf_cum_cost": 58751.0,
+    "tf_cum_pl": 797879.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3222,7 +3222,7 @@
     "of_cum_cost": 7439.91,
     "of_cum_pl": -243652.91,
     "daily_pl": 11618.0,
-    "cum_pl": 109421.09
+    "cum_pl": 554226.09
   },
   {
     "date": "2026-10-05",
@@ -3235,9 +3235,9 @@
     "tf_tax": 160.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 203610.0,
-    "tf_cum_close": 515090.0,
-    "tf_cum_cost": 53476.0,
-    "tf_cum_pl": 556684.0,
+    "tf_cum_close": 965490.0,
+    "tf_cum_cost": 59071.0,
+    "tf_cum_pl": 1001489.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3247,7 +3247,7 @@
     "of_cum_cost": 7439.91,
     "of_cum_pl": -245441.91,
     "daily_pl": 201821.0,
-    "cum_pl": 311242.09
+    "cum_pl": 756047.09
   },
   {
     "date": "2026-10-06",
@@ -3260,9 +3260,9 @@
     "tf_tax": 20.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 32190.0,
-    "tf_cum_close": 528510.0,
-    "tf_cum_cost": 53516.0,
-    "tf_cum_pl": 588874.0,
+    "tf_cum_close": 978910.0,
+    "tf_cum_cost": 59111.0,
+    "tf_cum_pl": 1033679.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3272,7 +3272,7 @@
     "of_cum_cost": 7439.91,
     "of_cum_pl": -223486.91,
     "daily_pl": 54145.0,
-    "cum_pl": 365387.09
+    "cum_pl": 810192.09
   },
   {
     "date": "2026-10-07",
@@ -3285,9 +3285,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -27360.0,
-    "tf_cum_close": 528510.0,
-    "tf_cum_cost": 53516.0,
-    "tf_cum_pl": 561514.0,
+    "tf_cum_close": 978910.0,
+    "tf_cum_cost": 59111.0,
+    "tf_cum_pl": 1006319.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3297,7 +3297,7 @@
     "of_cum_cost": 7439.91,
     "of_cum_pl": -218292.91,
     "daily_pl": -22166.0,
-    "cum_pl": 343221.09
+    "cum_pl": 788026.09
   },
   {
     "date": "2026-10-08",
@@ -3310,9 +3310,9 @@
     "tf_tax": 320.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -111120.0,
-    "tf_cum_close": 552690.0,
-    "tf_cum_cost": 54156.0,
-    "tf_cum_pl": 450394.0,
+    "tf_cum_close": 1003090.0,
+    "tf_cum_cost": 59751.0,
+    "tf_cum_pl": 895199.0,
     "of_close_gross": -8711.0,
     "of_fee": 287.1,
     "of_tax": 0.0,
@@ -3322,7 +3322,7 @@
     "of_cum_cost": 7727.01,
     "of_cum_pl": -237465.01,
     "daily_pl": -130292.1,
-    "cum_pl": 212928.99
+    "cum_pl": 657733.99
   },
   {
     "date": "2026-10-09",
@@ -3335,9 +3335,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 27460.0,
-    "tf_cum_close": 552690.0,
-    "tf_cum_cost": 54156.0,
-    "tf_cum_pl": 477854.0,
+    "tf_cum_close": 1003090.0,
+    "tf_cum_cost": 59751.0,
+    "tf_cum_pl": 922659.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3347,7 +3347,7 @@
     "of_cum_cost": 7727.01,
     "of_cum_pl": -265341.01,
     "daily_pl": -416.0,
-    "cum_pl": 212512.99
+    "cum_pl": 657317.99
   },
   {
     "date": "2026-10-10",
@@ -3360,9 +3360,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 552690.0,
-    "tf_cum_cost": 54156.0,
-    "tf_cum_pl": 477854.0,
+    "tf_cum_close": 1003090.0,
+    "tf_cum_cost": 59751.0,
+    "tf_cum_pl": 922659.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3372,7 +3372,7 @@
     "of_cum_cost": 7727.01,
     "of_cum_pl": -265341.01,
     "daily_pl": 0.0,
-    "cum_pl": 212512.99
+    "cum_pl": 657317.99
   },
   {
     "date": "2026-10-12",
@@ -3385,9 +3385,9 @@
     "tf_tax": 280.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -53260.0,
-    "tf_cum_close": 492370.0,
-    "tf_cum_cost": 54716.0,
-    "tf_cum_pl": 424594.0,
+    "tf_cum_close": 942770.0,
+    "tf_cum_cost": 60311.0,
+    "tf_cum_pl": 869399.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3397,7 +3397,7 @@
     "of_cum_cost": 7727.01,
     "of_cum_pl": -265341.01,
     "daily_pl": -53260.0,
-    "cum_pl": 159252.99
+    "cum_pl": 604057.99
   },
   {
     "date": "2026-10-13",
@@ -3410,9 +3410,9 @@
     "tf_tax": 640.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -128100.0,
-    "tf_cum_close": 352490.0,
-    "tf_cum_cost": 55996.0,
-    "tf_cum_pl": 296494.0,
+    "tf_cum_close": 802890.0,
+    "tf_cum_cost": 61591.0,
+    "tf_cum_pl": 741299.0,
     "of_close_gross": -8792.0,
     "of_fee": 96.25,
     "of_tax": 0.0,
@@ -3422,7 +3422,7 @@
     "of_cum_cost": 7823.26,
     "of_cum_pl": -274229.26,
     "daily_pl": -136988.25,
-    "cum_pl": 22264.74
+    "cum_pl": 467069.74
   },
   {
     "date": "2026-10-14",
@@ -3435,9 +3435,9 @@
     "tf_tax": 400.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -27420.0,
-    "tf_cum_close": 325870.0,
-    "tf_cum_cost": 56796.0,
-    "tf_cum_pl": 269074.0,
+    "tf_cum_close": 776270.0,
+    "tf_cum_cost": 62391.0,
+    "tf_cum_pl": 713879.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3447,7 +3447,7 @@
     "of_cum_cost": 7823.26,
     "of_cum_pl": -274229.26,
     "daily_pl": -27420.0,
-    "cum_pl": -5155.26
+    "cum_pl": 439649.74
   },
   {
     "date": "2026-10-15",
@@ -3460,9 +3460,9 @@
     "tf_tax": 355.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 57665.0,
-    "tf_cum_close": 378240.0,
-    "tf_cum_cost": 57531.0,
-    "tf_cum_pl": 326739.0,
+    "tf_cum_close": 828640.0,
+    "tf_cum_cost": 63126.0,
+    "tf_cum_pl": 771544.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3472,7 +3472,7 @@
     "of_cum_cost": 7823.26,
     "of_cum_pl": -274229.26,
     "daily_pl": 57665.0,
-    "cum_pl": 52509.74
+    "cum_pl": 497314.74
   },
   {
     "date": "2026-10-16",
@@ -3485,9 +3485,9 @@
     "tf_tax": 498.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -53908.0,
-    "tf_cum_close": 335270.0,
-    "tf_cum_cost": 58569.0,
-    "tf_cum_pl": 272831.0,
+    "tf_cum_close": 785670.0,
+    "tf_cum_cost": 64164.0,
+    "tf_cum_pl": 717636.0,
     "of_close_gross": 1374.0,
     "of_fee": 97.02,
     "of_tax": 0.0,
@@ -3497,7 +3497,7 @@
     "of_cum_cost": 7920.28,
     "of_cum_pl": -256022.28,
     "daily_pl": -35701.02,
-    "cum_pl": 16808.72
+    "cum_pl": 461613.72
   },
   {
     "date": "2026-10-17",
@@ -3510,9 +3510,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -60230.0,
-    "tf_cum_close": 335270.0,
-    "tf_cum_cost": 58569.0,
-    "tf_cum_pl": 212601.0,
+    "tf_cum_close": 785670.0,
+    "tf_cum_cost": 64164.0,
+    "tf_cum_pl": 657406.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3522,7 +3522,7 @@
     "of_cum_cost": 7920.28,
     "of_cum_pl": -272952.28,
     "daily_pl": -77160.0,
-    "cum_pl": -60351.28
+    "cum_pl": 384453.72
   },
   {
     "date": "2026-10-19",
@@ -3535,9 +3535,9 @@
     "tf_tax": 288.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 81042.0,
-    "tf_cum_close": 365000.0,
-    "tf_cum_cost": 59177.0,
-    "tf_cum_pl": 293643.0,
+    "tf_cum_close": 815400.0,
+    "tf_cum_cost": 64772.0,
+    "tf_cum_pl": 738448.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3547,7 +3547,7 @@
     "of_cum_cost": 7920.28,
     "of_cum_pl": -260616.28,
     "daily_pl": 93378.0,
-    "cum_pl": 33026.72
+    "cum_pl": 477831.72
   },
   {
     "date": "2026-10-20",
@@ -3560,9 +3560,9 @@
     "tf_tax": 198.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 45432.0,
-    "tf_cum_close": 375240.0,
-    "tf_cum_cost": 59595.0,
-    "tf_cum_pl": 339075.0,
+    "tf_cum_close": 825640.0,
+    "tf_cum_cost": 65190.0,
+    "tf_cum_pl": 783880.0,
     "of_close_gross": 1930.0,
     "of_fee": 97.89,
     "of_tax": 0.0,
@@ -3572,7 +3572,7 @@
     "of_cum_cost": 8018.17,
     "of_cum_pl": -271120.17,
     "daily_pl": 34928.11,
-    "cum_pl": 67954.83
+    "cum_pl": 512759.83
   },
   {
     "date": "2026-10-21",
@@ -3585,9 +3585,9 @@
     "tf_tax": 252.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -45932.0,
-    "tf_cum_close": 353270.0,
-    "tf_cum_cost": 60127.0,
-    "tf_cum_pl": 293143.0,
+    "tf_cum_close": 803670.0,
+    "tf_cum_cost": 65722.0,
+    "tf_cum_pl": 737948.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3597,7 +3597,7 @@
     "of_cum_cost": 8018.17,
     "of_cum_pl": -259091.17,
     "daily_pl": -33903.0,
-    "cum_pl": 34051.83
+    "cum_pl": 478856.83
   },
   {
     "date": "2026-10-22",
@@ -3610,9 +3610,9 @@
     "tf_tax": 258.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 4162.0,
-    "tf_cum_close": 353150.0,
-    "tf_cum_cost": 60665.0,
-    "tf_cum_pl": 297305.0,
+    "tf_cum_close": 803550.0,
+    "tf_cum_cost": 66260.0,
+    "tf_cum_pl": 742110.0,
     "of_close_gross": -3064.0,
     "of_fee": 195.24,
     "of_tax": 0.0,
@@ -3622,7 +3622,7 @@
     "of_cum_cost": 8213.41,
     "of_cum_pl": -274379.41,
     "daily_pl": -11126.24,
-    "cum_pl": 22925.59
+    "cum_pl": 467730.59
   },
   {
     "date": "2026-10-23",
@@ -3635,9 +3635,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -32180.0,
-    "tf_cum_close": 353150.0,
-    "tf_cum_cost": 60665.0,
-    "tf_cum_pl": 265125.0,
+    "tf_cum_close": 803550.0,
+    "tf_cum_cost": 66260.0,
+    "tf_cum_pl": 709930.0,
     "of_close_gross": -11978.0,
     "of_fee": 97.62,
     "of_tax": 0.0,
@@ -3647,7 +3647,7 @@
     "of_cum_cost": 8311.03,
     "of_cum_pl": -285137.03,
     "daily_pl": -42937.62,
-    "cum_pl": -20012.03
+    "cum_pl": 424792.97
   },
   {
     "date": "2026-10-24",
@@ -3660,9 +3660,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 353150.0,
-    "tf_cum_cost": 60665.0,
-    "tf_cum_pl": 265125.0,
+    "tf_cum_close": 803550.0,
+    "tf_cum_cost": 66260.0,
+    "tf_cum_pl": 709930.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3672,7 +3672,7 @@
     "of_cum_cost": 8311.03,
     "of_cum_pl": -289953.03,
     "daily_pl": -4816.0,
-    "cum_pl": -24828.03
+    "cum_pl": 419976.97
   },
   {
     "date": "2026-10-26",
@@ -3685,9 +3685,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 353150.0,
-    "tf_cum_cost": 60665.0,
-    "tf_cum_pl": 265125.0,
+    "tf_cum_close": 803550.0,
+    "tf_cum_cost": 66260.0,
+    "tf_cum_pl": 709930.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3697,7 +3697,7 @@
     "of_cum_cost": 8311.03,
     "of_cum_pl": -291645.03,
     "daily_pl": -1692.0,
-    "cum_pl": -26520.03
+    "cum_pl": 418284.97
   },
   {
     "date": "2026-10-27",
@@ -3710,9 +3710,9 @@
     "tf_tax": 342.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 37198.0,
-    "tf_cum_close": 354970.0,
-    "tf_cum_cost": 61387.0,
-    "tf_cum_pl": 302323.0,
+    "tf_cum_close": 805370.0,
+    "tf_cum_cost": 66982.0,
+    "tf_cum_pl": 747128.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3722,7 +3722,7 @@
     "of_cum_cost": 8311.03,
     "of_cum_pl": -274954.03,
     "daily_pl": 53889.0,
-    "cum_pl": 27368.97
+    "cum_pl": 472173.97
   },
   {
     "date": "2026-10-28",
@@ -3735,9 +3735,9 @@
     "tf_tax": 144.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -26684.0,
-    "tf_cum_close": 335330.0,
-    "tf_cum_cost": 61691.0,
-    "tf_cum_pl": 275639.0,
+    "tf_cum_close": 785730.0,
+    "tf_cum_cost": 67286.0,
+    "tf_cum_pl": 720444.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3747,7 +3747,7 @@
     "of_cum_cost": 8311.03,
     "of_cum_pl": -235997.03,
     "daily_pl": 12273.0,
-    "cum_pl": 39641.97
+    "cum_pl": 484446.97
   },
   {
     "date": "2026-10-29",
@@ -3760,9 +3760,9 @@
     "tf_tax": 544.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -55884.0,
-    "tf_cum_close": 282590.0,
-    "tf_cum_cost": 62835.0,
-    "tf_cum_pl": 219755.0,
+    "tf_cum_close": 732990.0,
+    "tf_cum_cost": 68430.0,
+    "tf_cum_pl": 664560.0,
     "of_close_gross": 29616.0,
     "of_fee": 97.47,
     "of_tax": 0.0,
@@ -3772,7 +3772,7 @@
     "of_cum_cost": 8408.5,
     "of_cum_pl": -224891.5,
     "daily_pl": -44778.47,
-    "cum_pl": -5136.5
+    "cum_pl": 439668.5
   },
   {
     "date": "2026-10-30",
@@ -3785,9 +3785,9 @@
     "tf_tax": 684.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -27664.0,
-    "tf_cum_close": 264970.0,
-    "tf_cum_cost": 64279.0,
-    "tf_cum_pl": 192091.0,
+    "tf_cum_close": 715370.0,
+    "tf_cum_cost": 69874.0,
+    "tf_cum_pl": 636896.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3797,7 +3797,7 @@
     "of_cum_cost": 8408.5,
     "of_cum_pl": -256936.5,
     "daily_pl": -59709.0,
-    "cum_pl": -64845.5
+    "cum_pl": 379959.5
   },
   {
     "date": "2026-10-31",
@@ -3810,9 +3810,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -28210.0,
-    "tf_cum_close": 264970.0,
-    "tf_cum_cost": 64279.0,
-    "tf_cum_pl": 163881.0,
+    "tf_cum_close": 715370.0,
+    "tf_cum_cost": 69874.0,
+    "tf_cum_pl": 608686.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3822,7 +3822,7 @@
     "of_cum_cost": 8408.5,
     "of_cum_pl": -256936.5,
     "daily_pl": -28210.0,
-    "cum_pl": -93055.5
+    "cum_pl": 351749.5
   },
   {
     "date": "2026-11-02",
@@ -3835,9 +3835,9 @@
     "tf_tax": 198.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 24212.0,
-    "tf_cum_close": 276520.0,
-    "tf_cum_cost": 64697.0,
-    "tf_cum_pl": 188093.0,
+    "tf_cum_close": 726920.0,
+    "tf_cum_cost": 70292.0,
+    "tf_cum_pl": 632898.0,
     "of_close_gross": -8019.0,
     "of_fee": 97.78,
     "of_tax": 0.0,
@@ -3847,7 +3847,7 @@
     "of_cum_cost": 8506.28,
     "of_cum_pl": -253691.28,
     "daily_pl": 27457.22,
-    "cum_pl": -65598.28
+    "cum_pl": 379206.72
   },
   {
     "date": "2026-11-03",
@@ -3860,9 +3860,9 @@
     "tf_tax": 414.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 170496.0,
-    "tf_cum_close": 378360.0,
-    "tf_cum_cost": 65571.0,
-    "tf_cum_pl": 358589.0,
+    "tf_cum_close": 828760.0,
+    "tf_cum_cost": 71166.0,
+    "tf_cum_pl": 803394.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3872,7 +3872,7 @@
     "of_cum_cost": 8506.28,
     "of_cum_pl": -265053.28,
     "daily_pl": 159134.0,
-    "cum_pl": 93535.72
+    "cum_pl": 538340.72
   },
   {
     "date": "2026-11-04",
@@ -3885,9 +3885,9 @@
     "tf_tax": 420.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 46960.0,
-    "tf_cum_close": 519660.0,
-    "tf_cum_cost": 66471.0,
-    "tf_cum_pl": 405549.0,
+    "tf_cum_close": 970060.0,
+    "tf_cum_cost": 72066.0,
+    "tf_cum_pl": 850354.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3897,7 +3897,7 @@
     "of_cum_cost": 8506.28,
     "of_cum_pl": -265053.28,
     "daily_pl": 46960.0,
-    "cum_pl": 140495.72
+    "cum_pl": 585300.72
   },
   {
     "date": "2026-11-05",
@@ -3910,9 +3910,9 @@
     "tf_tax": 427.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -3177.0,
-    "tf_cum_close": 466990.0,
-    "tf_cum_cost": 67418.0,
-    "tf_cum_pl": 402372.0,
+    "tf_cum_close": 917390.0,
+    "tf_cum_cost": 73013.0,
+    "tf_cum_pl": 847177.0,
     "of_close_gross": -12561.0,
     "of_fee": 98.64,
     "of_tax": 0.0,
@@ -3922,7 +3922,7 @@
     "of_cum_cost": 8604.92,
     "of_cum_pl": -277712.92,
     "daily_pl": -15836.64,
-    "cum_pl": 124659.08
+    "cum_pl": 569464.08
   },
   {
     "date": "2026-11-06",
@@ -3935,9 +3935,9 @@
     "tf_tax": 240.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 72200.0,
-    "tf_cum_close": 543050.0,
-    "tf_cum_cost": 67958.0,
-    "tf_cum_pl": 474572.0,
+    "tf_cum_close": 993450.0,
+    "tf_cum_cost": 73553.0,
+    "tf_cum_pl": 919377.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3947,7 +3947,7 @@
     "of_cum_cost": 8604.92,
     "of_cum_pl": -277712.92,
     "daily_pl": 72200.0,
-    "cum_pl": 196859.08
+    "cum_pl": 641664.08
   },
   {
     "date": "2026-11-07",
@@ -3960,9 +3960,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 543050.0,
-    "tf_cum_cost": 67958.0,
-    "tf_cum_pl": 474572.0,
+    "tf_cum_close": 993450.0,
+    "tf_cum_cost": 73553.0,
+    "tf_cum_pl": 919377.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3972,7 +3972,7 @@
     "of_cum_cost": 8604.92,
     "of_cum_pl": -277712.92,
     "daily_pl": 0.0,
-    "cum_pl": 196859.08
+    "cum_pl": 641664.08
   },
   {
     "date": "2026-11-09",
@@ -3985,9 +3985,9 @@
     "tf_tax": 80.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -51300.0,
-    "tf_cum_close": 491410.0,
-    "tf_cum_cost": 68138.0,
-    "tf_cum_pl": 423272.0,
+    "tf_cum_close": 941810.0,
+    "tf_cum_cost": 73733.0,
+    "tf_cum_pl": 868077.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -3997,7 +3997,7 @@
     "of_cum_cost": 8604.92,
     "of_cum_pl": -277712.92,
     "daily_pl": -51300.0,
-    "cum_pl": 145559.08
+    "cum_pl": 590364.08
   },
   {
     "date": "2026-11-10",
@@ -4010,9 +4010,9 @@
     "tf_tax": 252.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 7548.0,
-    "tf_cum_close": 499490.0,
-    "tf_cum_cost": 68670.0,
-    "tf_cum_pl": 430820.0,
+    "tf_cum_close": 949890.0,
+    "tf_cum_cost": 74265.0,
+    "tf_cum_pl": 875625.0,
     "of_close_gross": -27961.0,
     "of_fee": 98.63,
     "of_tax": 0.0,
@@ -4022,7 +4022,7 @@
     "of_cum_cost": 8703.55,
     "of_cum_pl": -305772.55,
     "daily_pl": -20511.63,
-    "cum_pl": 125047.45
+    "cum_pl": 569852.45
   },
   {
     "date": "2026-11-11",
@@ -4035,9 +4035,9 @@
     "tf_tax": 108.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 47432.0,
-    "tf_cum_close": 497130.0,
-    "tf_cum_cost": 68898.0,
-    "tf_cum_pl": 478252.0,
+    "tf_cum_close": 947530.0,
+    "tf_cum_cost": 74493.0,
+    "tf_cum_pl": 923057.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4047,7 +4047,7 @@
     "of_cum_cost": 8703.55,
     "of_cum_pl": -280222.55,
     "daily_pl": 72982.0,
-    "cum_pl": 198029.45
+    "cum_pl": 642834.45
   },
   {
     "date": "2026-11-12",
@@ -4060,9 +4060,9 @@
     "tf_tax": 216.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 24584.0,
-    "tf_cum_close": 552310.0,
-    "tf_cum_cost": 69354.0,
-    "tf_cum_pl": 502836.0,
+    "tf_cum_close": 1002710.0,
+    "tf_cum_cost": 74949.0,
+    "tf_cum_pl": 947641.0,
     "of_close_gross": -11996.0,
     "of_fee": 197.34,
     "of_tax": 0.0,
@@ -4072,7 +4072,7 @@
     "of_cum_cost": 8900.89,
     "of_cum_pl": -350700.89,
     "daily_pl": -45894.34,
-    "cum_pl": 152135.11
+    "cum_pl": 596940.11
   },
   {
     "date": "2026-11-13",
@@ -4085,9 +4085,9 @@
     "tf_tax": 144.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -9074.0,
-    "tf_cum_close": 563420.0,
-    "tf_cum_cost": 69658.0,
-    "tf_cum_pl": 493762.0,
+    "tf_cum_close": 1013820.0,
+    "tf_cum_cost": 75253.0,
+    "tf_cum_pl": 938567.0,
     "of_close_gross": -3925.0,
     "of_fee": 98.52,
     "of_tax": 0.0,
@@ -4097,7 +4097,7 @@
     "of_cum_cost": 8999.41,
     "of_cum_pl": -322038.41,
     "daily_pl": 19588.48,
-    "cum_pl": 171723.59
+    "cum_pl": 616528.59
   },
   {
     "date": "2026-11-14",
@@ -4110,9 +4110,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 563420.0,
-    "tf_cum_cost": 69658.0,
-    "tf_cum_pl": 493762.0,
+    "tf_cum_close": 1013820.0,
+    "tf_cum_cost": 75253.0,
+    "tf_cum_pl": 938567.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4122,7 +4122,7 @@
     "of_cum_cost": 8999.41,
     "of_cum_pl": -321989.41,
     "daily_pl": 49.0,
-    "cum_pl": 171772.59
+    "cum_pl": 616577.59
   },
   {
     "date": "2026-11-16",
@@ -4135,9 +4135,9 @@
     "tf_tax": 134.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 60836.0,
-    "tf_cum_close": 592990.0,
-    "tf_cum_cost": 69952.0,
-    "tf_cum_pl": 554598.0,
+    "tf_cum_close": 1043390.0,
+    "tf_cum_cost": 75547.0,
+    "tf_cum_pl": 999403.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4147,7 +4147,7 @@
     "of_cum_cost": 8999.41,
     "of_cum_pl": -321989.41,
     "daily_pl": 60836.0,
-    "cum_pl": 232608.59
+    "cum_pl": 677413.59
   },
   {
     "date": "2026-11-17",
@@ -4160,9 +4160,9 @@
     "tf_tax": 208.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -31948.0,
-    "tf_cum_close": 593870.0,
-    "tf_cum_cost": 70420.0,
-    "tf_cum_pl": 522650.0,
+    "tf_cum_close": 1044270.0,
+    "tf_cum_cost": 76015.0,
+    "tf_cum_pl": 967455.0,
     "of_close_gross": -32539.0,
     "of_fee": 197.1,
     "of_tax": 0.0,
@@ -4172,7 +4172,7 @@
     "of_cum_cost": 9196.51,
     "of_cum_pl": -361847.51,
     "daily_pl": -71806.1,
-    "cum_pl": 160802.49
+    "cum_pl": 605607.49
   },
   {
     "date": "2026-11-18",
@@ -4185,9 +4185,9 @@
     "tf_tax": 160.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -40380.0,
-    "tf_cum_close": 573890.0,
-    "tf_cum_cost": 70780.0,
-    "tf_cum_pl": 482270.0,
+    "tf_cum_close": 1024290.0,
+    "tf_cum_cost": 76375.0,
+    "tf_cum_pl": 927075.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4197,7 +4197,7 @@
     "of_cum_cost": 9196.51,
     "of_cum_pl": -347583.51,
     "daily_pl": -26116.0,
-    "cum_pl": 134686.49
+    "cum_pl": 579491.49
   },
   {
     "date": "2026-11-19",
@@ -4213,9 +4213,9 @@
     "tf_tax": 112.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 22948.0,
-    "tf_cum_close": 561970.0,
-    "tf_cum_cost": 71032.0,
-    "tf_cum_pl": 505218.0,
+    "tf_cum_close": 1012370.0,
+    "tf_cum_cost": 76627.0,
+    "tf_cum_pl": 950023.0,
     "of_close_gross": -1697.0,
     "of_fee": 98.83,
     "of_tax": 0.0,
@@ -4225,7 +4225,7 @@
     "of_cum_cost": 9295.34,
     "of_cum_pl": -326057.34,
     "daily_pl": 44474.17,
-    "cum_pl": 179160.66
+    "cum_pl": 623965.66
   },
   {
     "date": "2026-11-20",
@@ -4244,9 +4244,9 @@
     "tf_tax": 96.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 924.0,
-    "tf_cum_close": 534340.0,
-    "tf_cum_cost": 71248.0,
-    "tf_cum_pl": 506142.0,
+    "tf_cum_close": 984740.0,
+    "tf_cum_cost": 76843.0,
+    "tf_cum_pl": 950947.0,
     "of_close_gross": -23997.0,
     "of_fee": 98.82,
     "of_tax": 0.0,
@@ -4256,7 +4256,7 @@
     "of_cum_cost": 9394.16,
     "of_cum_pl": -380617.16,
     "daily_pl": -53635.82,
-    "cum_pl": 125524.84
+    "cum_pl": 570329.84
   },
   {
     "date": "2026-11-21",
@@ -4269,9 +4269,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -73600.0,
-    "tf_cum_close": 534340.0,
-    "tf_cum_cost": 71248.0,
-    "tf_cum_pl": 432542.0,
+    "tf_cum_close": 984740.0,
+    "tf_cum_cost": 76843.0,
+    "tf_cum_pl": 877347.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4281,7 +4281,7 @@
     "of_cum_cost": 9394.16,
     "of_cum_pl": -380617.16,
     "daily_pl": -73600.0,
-    "cum_pl": 51924.84
+    "cum_pl": 496729.84
   },
   {
     "date": "2026-11-22",
@@ -4293,9 +4293,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 30550.0,
-    "tf_cum_close": 534340.0,
-    "tf_cum_cost": 71248.0,
-    "tf_cum_pl": 463092.0,
+    "tf_cum_close": 984740.0,
+    "tf_cum_cost": 76843.0,
+    "tf_cum_pl": 907897.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4305,7 +4305,7 @@
     "of_cum_cost": 9394.16,
     "of_cum_pl": -380617.16,
     "daily_pl": 30550.0,
-    "cum_pl": 82474.84
+    "cum_pl": 527279.84
   },
   {
     "date": "2026-11-23",
@@ -4324,9 +4324,9 @@
     "tf_tax": 268.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 30832.0,
-    "tf_cum_close": 561650.0,
-    "tf_cum_cost": 71896.0,
-    "tf_cum_pl": 493924.0,
+    "tf_cum_close": 1012050.0,
+    "tf_cum_cost": 77491.0,
+    "tf_cum_pl": 938729.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4336,7 +4336,7 @@
     "of_cum_cost": 9394.16,
     "of_cum_pl": -374349.16,
     "daily_pl": 37100.0,
-    "cum_pl": 119574.84
+    "cum_pl": 564379.84
   },
   {
     "date": "2026-11-24",
@@ -4355,9 +4355,9 @@
     "tf_tax": 188.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": 5102.0,
-    "tf_cum_close": 571350.0,
-    "tf_cum_cost": 72324.0,
-    "tf_cum_pl": 499026.0,
+    "tf_cum_close": 1021750.0,
+    "tf_cum_cost": 77919.0,
+    "tf_cum_pl": 943831.0,
     "of_close_gross": 4100.0,
     "of_fee": 197.66,
     "of_tax": 0.0,
@@ -4367,7 +4367,7 @@
     "of_cum_cost": 9591.82,
     "of_cum_pl": -304493.82,
     "daily_pl": 74957.34,
-    "cum_pl": 194532.18
+    "cum_pl": 639337.18
   },
   {
     "date": "2026-11-25",
@@ -4386,9 +4386,9 @@
     "tf_tax": 208.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -57268.0,
-    "tf_cum_close": 509210.0,
-    "tf_cum_cost": 72792.0,
-    "tf_cum_pl": 441758.0,
+    "tf_cum_close": 959610.0,
+    "tf_cum_cost": 78387.0,
+    "tf_cum_pl": 886563.0,
     "of_close_gross": 0.0,
     "of_fee": 50.0,
     "of_tax": 0.0,
@@ -4398,7 +4398,7 @@
     "of_cum_cost": 9641.82,
     "of_cum_pl": -376764.82,
     "daily_pl": -129539.0,
-    "cum_pl": 64993.18
+    "cum_pl": 509798.18
   },
   {
     "date": "2026-11-26",
@@ -4417,9 +4417,9 @@
     "tf_tax": 204.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -70534.0,
-    "tf_cum_close": 443270.0,
-    "tf_cum_cost": 73256.0,
-    "tf_cum_pl": 371224.0,
+    "tf_cum_close": 893670.0,
+    "tf_cum_cost": 78851.0,
+    "tf_cum_pl": 816029.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4429,7 +4429,7 @@
     "of_cum_cost": 9641.82,
     "of_cum_pl": -331771.82,
     "daily_pl": -25541.0,
-    "cum_pl": 39452.18
+    "cum_pl": 484257.18
   },
   {
     "date": "2026-11-27",
@@ -4448,9 +4448,9 @@
     "tf_tax": 96.0,
     "tf_pl_source": "statement",
     "tf_daily_pl": -14666.0,
-    "tf_cum_close": 432150.0,
-    "tf_cum_cost": 73472.0,
-    "tf_cum_pl": 356558.0,
+    "tf_cum_close": 882550.0,
+    "tf_cum_cost": 79067.0,
+    "tf_cum_pl": 801363.0,
     "of_close_gross": 41530.0,
     "of_fee": 49.0,
     "of_tax": 0.0,
@@ -4460,7 +4460,7 @@
     "of_cum_cost": 9690.82,
     "of_cum_pl": -252784.82,
     "daily_pl": 64321.0,
-    "cum_pl": 103773.18
+    "cum_pl": 548578.18
   },
   {
     "date": "2026-11-28",
@@ -4473,9 +4473,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "api",
     "tf_daily_pl": 2120.0,
-    "tf_cum_close": 432150.0,
-    "tf_cum_cost": 73472.0,
-    "tf_cum_pl": 358678.0,
+    "tf_cum_close": 882550.0,
+    "tf_cum_cost": 79067.0,
+    "tf_cum_pl": 803483.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4485,7 +4485,7 @@
     "of_cum_cost": 9690.82,
     "of_cum_pl": -335283.82,
     "daily_pl": -80379.0,
-    "cum_pl": 23394.18
+    "cum_pl": 468199.18
   },
   {
     "date": "2026-11-29",
@@ -4497,9 +4497,9 @@
     "tf_tax": 0.0,
     "tf_pl_source": "api",
     "tf_daily_pl": 0.0,
-    "tf_cum_close": 432150.0,
-    "tf_cum_cost": 73472.0,
-    "tf_cum_pl": 358678.0,
+    "tf_cum_close": 882550.0,
+    "tf_cum_cost": 79067.0,
+    "tf_cum_pl": 803483.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4509,7 +4509,7 @@
     "of_cum_cost": 9690.82,
     "of_cum_pl": -335283.82,
     "daily_pl": 0.0,
-    "cum_pl": 23394.18
+    "cum_pl": 468199.18
   },
   {
     "date": "2026-11-30",
@@ -4522,9 +4522,9 @@
     "tf_tax": 248.0,
     "tf_pl_source": "api",
     "tf_daily_pl": -26028.0,
-    "tf_cum_close": 407860.0,
-    "tf_cum_cost": 74030.0,
-    "tf_cum_pl": 332650.0,
+    "tf_cum_close": 858260.0,
+    "tf_cum_cost": 79625.0,
+    "tf_cum_pl": 777455.0,
     "of_close_gross": 0.0,
     "of_fee": 0.0,
     "of_tax": 0.0,
@@ -4534,7 +4534,7 @@
     "of_cum_cost": 9690.82,
     "of_cum_pl": -334213.82,
     "daily_pl": -24958.0,
-    "cum_pl": -1563.82,
+    "cum_pl": 443241.18,
     "tf_api_close": -24290.0,
     "tf_api_fee": 310.0,
     "tf_api_tax": 248.0
