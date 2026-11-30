@@ -64,6 +64,7 @@ def apply(history, stmt=None, end=None):
 
     for mk in MARKETS:
         cum_close = cum_cost = prev_float = 0.0
+        seen_prev_bal = set()
         for rec in history:
             d = rec["date"]
             if end[mk] and d <= end[mk]:
@@ -72,6 +73,12 @@ def apply(history, stmt=None, end=None):
                 src = "api"
                 c = {"close": _f(rec.get(f"{mk}_api_close")), "fee": _f(rec.get(f"{mk}_api_fee")),
                      "tax": _f(rec.get(f"{mk}_api_tax"))}
+                # 休市日:昨日餘額跟之前某天一樣 = 群益還沒換日，是重複的數字，不計入
+                pb = rec.get(f"{mk}_api_prev_balance")
+                if pb is not None:
+                    if pb in seen_prev_bal:
+                        src, c = "api_dup", {"close": 0.0, "fee": 0.0, "tax": 0.0}
+                    seen_prev_bal.add(pb)
 
             fl = _f(rec.get(f"{mk}_float_pl"))
             cost = c["fee"] + c["tax"]
