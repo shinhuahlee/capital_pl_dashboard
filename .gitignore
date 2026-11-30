@@ -6,3 +6,4 @@ _tmp_headers.json
 deposit_withdrawal_log.json
 settlement_log.json
 __pycache__/
+_to_delete/

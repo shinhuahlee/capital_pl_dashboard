@@ -1,0 +1,4519 @@
+[
+ {
+  "updated_at": "2026-06-15 16:00:00",
+  "tf": {
+   "prev_balance": 990000.0,
+   "balance": 1000000.0,
+   "close": 8500.0,
+   "fee": 1200.0,
+   "tax": 800.0,
+   "float": 15000.0
+  },
+  "of": {
+   "prev_balance": 47000.0,
+   "balance": 48000.0,
+   "close": 900.0,
+   "fee": 250.0,
+   "tax": 0.0,
+   "float": 2100.0
+  }
+ },
+ {
+  "updated_at": "2026-06-15 22:54:02",
+  "tf": {
+   "prev_balance": 1537645.0,
+   "balance": 1490321.0,
+   "close": -6190.0,
+   "fee": 140.0,
+   "tax": 126.0,
+   "float": -1440.0
+  },
+  "of": {
+   "prev_balance": 588672.0,
+   "balance": 588577.0,
+   "close": 0.0,
+   "fee": 95.0,
+   "tax": 0.0,
+   "float": 212699.0
+  }
+ },
+ {
+  "updated_at": "2026-06-15 23:56:21",
+  "tf": {
+   "prev_balance": 1537645.0,
+   "balance": 1490321.0,
+   "close": -6190.0,
+   "fee": 140.0,
+   "tax": 126.0,
+   "float": 4680.0
+  },
+  "of": {
+   "prev_balance": 588672.0,
+   "balance": 588577.0,
+   "close": 0.0,
+   "fee": 95.0,
+   "tax": 0.0,
+   "float": 244385.0
+  }
+ },
+ {
+  "updated_at": "2026-06-16 13:02:19",
+  "tf": {
+   "prev_balance": 1490397.0,
+   "balance": 1480255.0,
+   "close": -9990.0,
+   "fee": 80.0,
+   "tax": 72.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 588536.0,
+   "balance": 817629.0,
+   "close": 229571.0,
+   "fee": 379.0,
+   "tax": 0.0,
+   "float": 2871.0
+  }
+ },
+ {
+  "updated_at": "2026-07-06 13:43:49",
+  "tf": {
+   "prev_balance": 1375101.0,
+   "balance": 1402857.0,
+   "close": 28060.0,
+   "fee": 160.0,
+   "tax": 144.0,
+   "float": 150.0
+  },
+  "of": {
+   "prev_balance": 467988.0,
+   "balance": 467988.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 9378.0
+  }
+ },
+ {
+  "updated_at": "2026-07-06 15:30:33",
+  "tf": {
+   "prev_balance": 1375101.0,
+   "balance": 1402857.0,
+   "close": 28060.0,
+   "fee": 160.0,
+   "tax": 144.0,
+   "float": -530.0
+  },
+  "of": {
+   "prev_balance": 467911.0,
+   "balance": 467911.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 11121.0
+  }
+ },
+ {
+  "updated_at": "2026-07-07 05:00:33",
+  "tf": {
+   "prev_balance": 1375101.0,
+   "balance": 1402857.0,
+   "close": 28060.0,
+   "fee": 160.0,
+   "tax": 144.0,
+   "float": -9430.0
+  },
+  "of": {
+   "prev_balance": 467749.0,
+   "balance": 467749.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 19263.0
+  }
+ },
+ {
+  "updated_at": "2026-07-07 09:09:36",
+  "tf": {
+   "prev_balance": 1402857.0,
+   "balance": 1402857.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -3930.0
+  },
+  "of": {
+   "prev_balance": 467749.0,
+   "balance": 467749.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 10664.0
+  }
+ },
+ {
+  "updated_at": "2026-07-07 15:30:33",
+  "tf": {
+   "prev_balance": 1402857.0,
+   "balance": 1458251.0,
+   "close": 56230.0,
+   "fee": 440.0,
+   "tax": 396.0,
+   "float": -1960.0
+  },
+  "of": {
+   "prev_balance": 468620.0,
+   "balance": 472914.0,
+   "close": 4342.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-08 05:00:37",
+  "tf": {
+   "prev_balance": 1402857.0,
+   "balance": 1458251.0,
+   "close": 56230.0,
+   "fee": 440.0,
+   "tax": 396.0,
+   "float": 10540.0
+  },
+  "of": {
+   "prev_balance": 468556.0,
+   "balance": 462785.0,
+   "close": -5626.0,
+   "fee": 145.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-08 15:30:33",
+  "tf": {
+   "prev_balance": 1458251.0,
+   "balance": 1430579.0,
+   "close": -4130.0,
+   "fee": 180.0,
+   "tax": 162.0,
+   "float": -2790.0
+  },
+  "of": {
+   "prev_balance": 462490.0,
+   "balance": 462490.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-09 05:00:33",
+  "tf": {
+   "prev_balance": 1458251.0,
+   "balance": 1430579.0,
+   "close": -4130.0,
+   "fee": 180.0,
+   "tax": 162.0,
+   "float": -4110.0
+  },
+  "of": {
+   "prev_balance": 462064.0,
+   "balance": 462064.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-09 15:30:33",
+  "tf": {
+   "prev_balance": 1430579.0,
+   "balance": 1412647.0,
+   "close": -17400.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": -10100.0
+  },
+  "of": {
+   "prev_balance": 463099.0,
+   "balance": 463099.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-10 05:00:34",
+  "tf": {
+   "prev_balance": 1430579.0,
+   "balance": 1412647.0,
+   "close": -17400.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": -17840.0
+  },
+  "of": {
+   "prev_balance": 463004.0,
+   "balance": 463004.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-10 15:30:33",
+  "tf": {
+   "prev_balance": 1430579.0,
+   "balance": 1412647.0,
+   "close": -17400.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": -5340.0
+  },
+  "of": {
+   "prev_balance": 463004.0,
+   "balance": 463004.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-11 05:00:33",
+  "tf": {
+   "prev_balance": 1430579.0,
+   "balance": 1412647.0,
+   "close": -17400.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": -5340.0
+  },
+  "of": {
+   "prev_balance": 463004.0,
+   "balance": 454041.0,
+   "close": -8770.0,
+   "fee": 193.0,
+   "tax": 0.0,
+   "float": 8915.0
+  }
+ },
+ {
+  "updated_at": "2026-07-13 05:00:34",
+  "tf": {
+   "prev_balance": 1430579.0,
+   "balance": 1412647.0,
+   "close": -17400.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": -5340.0
+  },
+  "of": {
+   "prev_balance": 454041.0,
+   "balance": 454041.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 4184.0
+  }
+ },
+ {
+  "updated_at": "2026-07-13 15:30:33",
+  "tf": {
+   "prev_balance": 1412647.0,
+   "balance": 1398849.0,
+   "close": -13380.0,
+   "fee": 220.0,
+   "tax": 198.0,
+   "float": -2200.0
+  },
+  "of": {
+   "prev_balance": 453951.0,
+   "balance": 418484.0,
+   "close": -35371.0,
+   "fee": 97.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-14 05:00:35",
+  "tf": {
+   "prev_balance": 1412647.0,
+   "balance": 1398773.0,
+   "close": -13380.0,
+   "fee": 260.0,
+   "tax": 234.0,
+   "float": 14730.0
+  },
+  "of": {
+   "prev_balance": 453951.0,
+   "balance": 408559.0,
+   "close": -45199.0,
+   "fee": 193.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-14 15:30:33",
+  "tf": {
+   "prev_balance": 1398849.0,
+   "balance": 1444599.0,
+   "close": 56700.0,
+   "fee": 500.0,
+   "tax": 450.0,
+   "float": -30730.0
+  },
+  "of": {
+   "prev_balance": 408605.0,
+   "balance": 395299.0,
+   "close": -13210.0,
+   "fee": 97.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-15 05:00:34",
+  "tf": {
+   "prev_balance": 1398849.0,
+   "balance": 1444599.0,
+   "close": 56700.0,
+   "fee": 500.0,
+   "tax": 450.0,
+   "float": -43050.0
+  },
+  "of": {
+   "prev_balance": 408651.0,
+   "balance": 395340.0,
+   "close": -13214.0,
+   "fee": 97.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-15 15:30:33",
+  "tf": {
+   "prev_balance": 1444599.0,
+   "balance": 1375629.0,
+   "close": -67210.0,
+   "fee": 300.0,
+   "tax": 270.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 395340.0,
+   "balance": 395340.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-16 05:00:35",
+  "tf": {
+   "prev_balance": 1444599.0,
+   "balance": 1375629.0,
+   "close": -67210.0,
+   "fee": 300.0,
+   "tax": 270.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 395444.0,
+   "balance": 395444.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-16 15:30:35",
+  "tf": {
+   "prev_balance": 1375629.0,
+   "balance": 1375591.0,
+   "close": 0.0,
+   "fee": 20.0,
+   "tax": 18.0,
+   "float": 10200.0
+  },
+  "of": {
+   "prev_balance": 395695.0,
+   "balance": 395646.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": -7617.0
+  }
+ },
+ {
+  "updated_at": "2026-07-17 05:00:34",
+  "tf": {
+   "prev_balance": 1375629.0,
+   "balance": 1393883.0,
+   "close": 18520.0,
+   "fee": 140.0,
+   "tax": 126.0,
+   "float": -4600.0
+  },
+  "of": {
+   "prev_balance": 395611.0,
+   "balance": 372259.0,
+   "close": -23256.0,
+   "fee": 97.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-17 15:30:33",
+  "tf": {
+   "prev_balance": 1375591.0,
+   "balance": 1488017.0,
+   "close": 113680.0,
+   "fee": 660.0,
+   "tax": 594.0,
+   "float": 29240.0
+  },
+  "of": {
+   "prev_balance": 372586.0,
+   "balance": 372586.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-18 05:00:33",
+  "tf": {
+   "prev_balance": 1375591.0,
+   "balance": 1504811.0,
+   "close": 130660.0,
+   "fee": 760.0,
+   "tax": 680.0,
+   "float": -25740.0
+  },
+  "of": {
+   "prev_balance": 372396.0,
+   "balance": 354796.0,
+   "close": -17455.0,
+   "fee": 145.0,
+   "tax": 0.0,
+   "float": -3423.0
+  }
+ },
+ {
+  "updated_at": "2026-07-20 05:00:33",
+  "tf": {
+   "prev_balance": 1375591.0,
+   "balance": 1504811.0,
+   "close": 130660.0,
+   "fee": 760.0,
+   "tax": 680.0,
+   "float": -8100.0
+  },
+  "of": {
+   "prev_balance": 354796.0,
+   "balance": 354796.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -3230.0
+  }
+ },
+ {
+  "updated_at": "2026-07-20 15:30:33",
+  "tf": {
+   "prev_balance": 1488017.0,
+   "balance": 1486673.0,
+   "close": -930.0,
+   "fee": 220.0,
+   "tax": 194.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 354706.0,
+   "balance": 354706.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 4920.0
+  }
+ },
+ {
+  "updated_at": "2026-07-21 05:00:36",
+  "tf": {
+   "prev_balance": 1488017.0,
+   "balance": 1486673.0,
+   "close": -930.0,
+   "fee": 220.0,
+   "tax": 194.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 354694.0,
+   "balance": 350629.0,
+   "close": -4016.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-21 15:30:36",
+  "tf": {
+   "prev_balance": 1486673.0,
+   "balance": 1480279.0,
+   "close": -6090.0,
+   "fee": 160.0,
+   "tax": 144.0,
+   "float": 5080.0
+  },
+  "of": {
+   "prev_balance": 351079.0,
+   "balance": 351030.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 12661.0
+  }
+ },
+ {
+  "updated_at": "2026-07-22 05:00:35",
+  "tf": {
+   "prev_balance": 1486673.0,
+   "balance": 1480279.0,
+   "close": -6090.0,
+   "fee": 160.0,
+   "tax": 144.0,
+   "float": 15800.0
+  },
+  "of": {
+   "prev_balance": 350962.0,
+   "balance": 350914.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 25467.0
+  }
+ },
+ {
+  "updated_at": "2026-07-22 15:30:35",
+  "tf": {
+   "prev_balance": 1480279.0,
+   "balance": 1484449.0,
+   "close": 7490.0,
+   "fee": 200.0,
+   "tax": 180.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 350831.0,
+   "balance": 361538.0,
+   "close": 10756.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-23 05:00:33",
+  "tf": {
+   "prev_balance": 1480279.0,
+   "balance": 1484449.0,
+   "close": 7490.0,
+   "fee": 200.0,
+   "tax": 180.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 350914.0,
+   "balance": 351642.0,
+   "close": 923.0,
+   "fee": 194.0,
+   "tax": 0.0,
+   "float": -356.0
+  }
+ },
+ {
+  "updated_at": "2026-07-23 15:30:33",
+  "tf": {
+   "prev_balance": 1484449.0,
+   "balance": 1464449.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 351466.0,
+   "balance": 351466.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -10341.0
+  }
+ },
+ {
+  "updated_at": "2026-07-24 05:00:36",
+  "tf": {
+   "prev_balance": 1484449.0,
+   "balance": 1464411.0,
+   "close": 0.0,
+   "fee": 20.0,
+   "tax": 18.0,
+   "float": -260.0
+  },
+  "of": {
+   "prev_balance": 351349.0,
+   "balance": 336873.0,
+   "close": -14379.0,
+   "fee": 97.0,
+   "tax": 0.0,
+   "float": 436.0
+  }
+ },
+ {
+  "updated_at": "2026-07-24 15:30:33",
+  "tf": {
+   "prev_balance": 1464449.0,
+   "balance": 1468349.0,
+   "close": 4280.0,
+   "fee": 200.0,
+   "tax": 180.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 337272.0,
+   "balance": 337272.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -5272.0
+  }
+ },
+ {
+  "updated_at": "2026-07-25 05:00:33",
+  "tf": {
+   "prev_balance": 1464449.0,
+   "balance": 1470101.0,
+   "close": 6260.0,
+   "fee": 320.0,
+   "tax": 288.0,
+   "float": 2680.0
+  },
+  "of": {
+   "prev_balance": 337120.0,
+   "balance": 319376.0,
+   "close": -17696.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-27 05:00:35",
+  "tf": {
+   "prev_balance": 1464449.0,
+   "balance": 1470101.0,
+   "close": 6260.0,
+   "fee": 320.0,
+   "tax": 288.0,
+   "float": -15120.0
+  },
+  "of": {
+   "prev_balance": 319376.0,
+   "balance": 319376.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-27 15:30:33",
+  "tf": {
+   "prev_balance": 1468349.0,
+   "balance": 1453367.0,
+   "close": -14260.0,
+   "fee": 380.0,
+   "tax": 342.0,
+   "float": -30200.0
+  },
+  "of": {
+   "prev_balance": 319178.0,
+   "balance": 319129.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 5405.0
+  }
+ },
+ {
+  "updated_at": "2026-07-28 05:00:33",
+  "tf": {
+   "prev_balance": 1468349.0,
+   "balance": 1440265.0,
+   "close": -27210.0,
+   "fee": 460.0,
+   "tax": 414.0,
+   "float": 7560.0
+  },
+  "of": {
+   "prev_balance": 319214.0,
+   "balance": 293156.0,
+   "close": -25913.0,
+   "fee": 145.0,
+   "tax": 0.0,
+   "float": 436.0
+  }
+ },
+ {
+  "updated_at": "2026-07-28 15:30:33",
+  "tf": {
+   "prev_balance": 1453367.0,
+   "balance": 1497667.0,
+   "close": 45570.0,
+   "fee": 700.0,
+   "tax": 570.0,
+   "float": 14740.0
+  },
+  "of": {
+   "prev_balance": 293295.0,
+   "balance": 275717.0,
+   "close": -17415.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-29 05:00:36",
+  "tf": {
+   "prev_balance": 1453367.0,
+   "balance": 1513283.0,
+   "close": 61330.0,
+   "fee": 780.0,
+   "tax": 634.0,
+   "float": -21980.0
+  },
+  "of": {
+   "prev_balance": 293255.0,
+   "balance": 261269.0,
+   "close": -31596.0,
+   "fee": 146.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-29 15:30:33",
+  "tf": {
+   "prev_balance": 1497667.0,
+   "balance": 1584993.0,
+   "close": 118190.0,
+   "fee": 480.0,
+   "tax": 384.0,
+   "float": -20850.0
+  },
+  "of": {
+   "prev_balance": 261220.0,
+   "balance": 261220.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-30 05:00:33",
+  "tf": {
+   "prev_balance": 1497667.0,
+   "balance": 1584993.0,
+   "close": 118190.0,
+   "fee": 480.0,
+   "tax": 384.0,
+   "float": 38610.0
+  },
+  "of": {
+   "prev_balance": 261204.0,
+   "balance": 234078.0,
+   "close": -27029.0,
+   "fee": 97.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-30 15:30:32",
+  "tf": {
+   "prev_balance": 1584993.0,
+   "balance": 1550643.0,
+   "close": -34170.0,
+   "fee": 100.0,
+   "tax": 80.0,
+   "float": 49130.0
+  },
+  "of": {
+   "prev_balance": 234332.0,
+   "balance": 234332.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-31 05:00:36",
+  "tf": {
+   "prev_balance": 1584993.0,
+   "balance": 1499965.0,
+   "close": -84740.0,
+   "fee": 160.0,
+   "tax": 128.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 234284.0,
+   "balance": 234284.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-07-31 15:30:33",
+  "tf": {
+   "prev_balance": 1550643.0,
+   "balance": 1504013.0,
+   "close": -46180.0,
+   "fee": 240.0,
+   "tax": 210.0,
+   "float": 13030.0
+  },
+  "of": {
+   "prev_balance": 233962.0,
+   "balance": 233962.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-01 05:00:33",
+  "tf": {
+   "prev_balance": 1550643.0,
+   "balance": 1489007.0,
+   "close": -61110.0,
+   "fee": 280.0,
+   "tax": 246.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 233933.0,
+   "balance": 233884.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": -14200.0
+  }
+ },
+ {
+  "updated_at": "2026-08-03 05:00:33",
+  "tf": {
+   "prev_balance": 1550643.0,
+   "balance": 1489007.0,
+   "close": -61110.0,
+   "fee": 280.0,
+   "tax": 246.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 233884.0,
+   "balance": 233884.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -6430.0
+  }
+ },
+ {
+  "updated_at": "2026-08-03 15:30:34",
+  "tf": {
+   "prev_balance": 1504013.0,
+   "balance": 1489007.0,
+   "close": -14930.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 234213.0,
+   "balance": 234213.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 6359.0
+  }
+ },
+ {
+  "updated_at": "2026-08-04 05:00:35",
+  "tf": {
+   "prev_balance": 1504013.0,
+   "balance": 1489007.0,
+   "close": -14930.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 234223.0,
+   "balance": 234223.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 27615.0
+  }
+ },
+ {
+  "updated_at": "2026-08-04 15:30:33",
+  "tf": {
+   "prev_balance": 1489007.0,
+   "balance": 1489007.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 234307.0,
+   "balance": 234307.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 38738.0
+  }
+ },
+ {
+  "updated_at": "2026-08-05 05:00:35",
+  "tf": {
+   "prev_balance": 1489007.0,
+   "balance": 1511975.0,
+   "close": 23120.0,
+   "fee": 80.0,
+   "tax": 72.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 234271.0,
+   "balance": 234271.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 85412.0
+  }
+ },
+ {
+  "updated_at": "2026-08-05 15:30:33",
+  "tf": {
+   "prev_balance": 1489007.0,
+   "balance": 1496193.0,
+   "close": 7870.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 233855.0,
+   "balance": 233855.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 90628.0
+  }
+ },
+ {
+  "updated_at": "2026-08-06 05:00:33",
+  "tf": {
+   "prev_balance": 1489007.0,
+   "balance": 1496193.0,
+   "close": 7870.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 233848.0,
+   "balance": 233848.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 70371.0
+  }
+ },
+ {
+  "updated_at": "2026-08-06 15:30:33",
+  "tf": {
+   "prev_balance": 1496193.0,
+   "balance": 1496117.0,
+   "close": 0.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": -3960.0
+  },
+  "of": {
+   "prev_balance": 233693.0,
+   "balance": 233693.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 66541.0
+  }
+ },
+ {
+  "updated_at": "2026-08-07 05:00:34",
+  "tf": {
+   "prev_balance": 1496193.0,
+   "balance": 1496117.0,
+   "close": 0.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": 4000.0
+  },
+  "of": {
+   "prev_balance": 233727.0,
+   "balance": 233727.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 64538.0
+  }
+ },
+ {
+  "updated_at": "2026-08-07 15:30:33",
+  "tf": {
+   "prev_balance": 1496117.0,
+   "balance": 1500325.0,
+   "close": 4360.0,
+   "fee": 80.0,
+   "tax": 72.0,
+   "float": -400.0
+  },
+  "of": {
+   "prev_balance": 233935.0,
+   "balance": 233935.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 69803.0
+  }
+ },
+ {
+  "updated_at": "2026-08-07 17:37:42",
+  "tf": {
+   "prev_balance": 1496117.0,
+   "balance": 1500325.0,
+   "close": 4360.0,
+   "fee": 80.0,
+   "tax": 72.0,
+   "float": 4320.0
+  },
+  "of": {
+   "prev_balance": 233860.0,
+   "balance": 233860.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 73192.0
+  }
+ },
+ {
+  "updated_at": "2026-08-08 05:00:34",
+  "tf": {
+   "prev_balance": 1496117.0,
+   "balance": 1512947.0,
+   "close": 17400.0,
+   "fee": 300.0,
+   "tax": 270.0,
+   "float": 5270.0
+  },
+  "of": {
+   "prev_balance": 233860.0,
+   "balance": 233860.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 86354.0
+  }
+ },
+ {
+  "updated_at": "2026-08-10 05:00:35",
+  "tf": {
+   "prev_balance": 1496117.0,
+   "balance": 1486947.0,
+   "close": 17400.0,
+   "fee": 300.0,
+   "tax": 270.0,
+   "float": -127750.0
+  },
+  "of": {
+   "prev_balance": 233860.0,
+   "balance": 233860.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 85983.0
+  }
+ },
+ {
+  "updated_at": "2026-08-10 09:21:32",
+  "tf": {
+   "prev_balance": 1500401.0,
+   "balance": 1486947.0,
+   "close": 13040.0,
+   "fee": 260.0,
+   "tax": 234.0,
+   "float": 4550.0
+  },
+  "of": {
+   "prev_balance": 233831.0,
+   "balance": 233831.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 87936.0
+  }
+ },
+ {
+  "updated_at": "2026-08-10 09:23:26",
+  "tf": {
+   "prev_balance": 1500401.0,
+   "balance": 1486947.0,
+   "close": 13040.0,
+   "fee": 260.0,
+   "tax": 234.0,
+   "float": 13010.0
+  },
+  "of": {
+   "prev_balance": 233831.0,
+   "balance": 233831.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 88485.0
+  }
+ },
+ {
+  "updated_at": "2026-08-10 15:30:33",
+  "tf": {
+   "prev_balance": 1500401.0,
+   "balance": 1483463.0,
+   "close": 10050.0,
+   "fee": 520.0,
+   "tax": 468.0,
+   "float": -2050.0
+  },
+  "of": {
+   "prev_balance": 233626.0,
+   "balance": 233626.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 93228.0
+  }
+ },
+ {
+  "updated_at": "2026-08-11 05:00:35",
+  "tf": {
+   "prev_balance": 1500401.0,
+   "balance": 1481567.0,
+   "close": 8230.0,
+   "fee": 560.0,
+   "tax": 504.0,
+   "float": -15310.0
+  },
+  "of": {
+   "prev_balance": 233667.0,
+   "balance": 233667.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 81194.0
+  }
+ },
+ {
+  "updated_at": "2026-08-11 15:30:32",
+  "tf": {
+   "prev_balance": 1483463.0,
+   "balance": 1486729.0,
+   "close": 9590.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": -23950.0
+  },
+  "of": {
+   "prev_balance": 233836.0,
+   "balance": 233836.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 80773.0
+  }
+ },
+ {
+  "updated_at": "2026-08-12 05:00:37",
+  "tf": {
+   "prev_balance": 1483463.0,
+   "balance": 1501577.0,
+   "close": 24780.0,
+   "fee": 540.0,
+   "tax": 486.0,
+   "float": 4780.0
+  },
+  "of": {
+   "prev_balance": 233812.0,
+   "balance": 307459.0,
+   "close": 73695.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-12 15:30:32",
+  "tf": {
+   "prev_balance": 1486729.0,
+   "balance": 1530685.0,
+   "close": 45020.0,
+   "fee": 560.0,
+   "tax": 504.0,
+   "float": 19920.0
+  },
+  "of": {
+   "prev_balance": 307191.0,
+   "balance": 307191.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-13 05:00:36",
+  "tf": {
+   "prev_balance": 1486729.0,
+   "balance": 1604927.0,
+   "close": 119870.0,
+   "fee": 880.0,
+   "tax": 792.0,
+   "float": 9030.0
+  },
+  "of": {
+   "prev_balance": 307318.0,
+   "balance": 307269.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": -11658.0
+  }
+ },
+ {
+  "updated_at": "2026-08-13 15:30:32",
+  "tf": {
+   "prev_balance": 1530761.0,
+   "balance": 1606361.0,
+   "close": 76740.0,
+   "fee": 600.0,
+   "tax": 540.0,
+   "float": -22870.0
+  },
+  "of": {
+   "prev_balance": 306851.0,
+   "balance": 306851.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -7654.0
+  }
+ },
+ {
+  "updated_at": "2026-08-14 05:00:36",
+  "tf": {
+   "prev_balance": 1530761.0,
+   "balance": 1606285.0,
+   "close": 76740.0,
+   "fee": 640.0,
+   "tax": 576.0,
+   "float": 27430.0
+  },
+  "of": {
+   "prev_balance": 306847.0,
+   "balance": 306847.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 14745.0
+  }
+ },
+ {
+  "updated_at": "2026-08-14 15:30:32",
+  "tf": {
+   "prev_balance": 1606361.0,
+   "balance": 1588059.0,
+   "close": -17770.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": -8020.0
+  },
+  "of": {
+   "prev_balance": 306142.0,
+   "balance": 306142.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 11876.0
+  }
+ },
+ {
+  "updated_at": "2026-08-15 05:00:41",
+  "tf": {
+   "prev_balance": 1606361.0,
+   "balance": 1581101.0,
+   "close": -24500.0,
+   "fee": 400.0,
+   "tax": 360.0,
+   "float": -16160.0
+  },
+  "of": {
+   "prev_balance": 306165.0,
+   "balance": 306165.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 10677.0
+  }
+ },
+ {
+  "updated_at": "2026-08-17 05:00:39",
+  "tf": {
+   "prev_balance": 1606361.0,
+   "balance": 1516101.0,
+   "close": -24500.0,
+   "fee": 400.0,
+   "tax": 360.0,
+   "float": -7860.0
+  },
+  "of": {
+   "prev_balance": 306165.0,
+   "balance": 306165.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 9845.0
+  }
+ },
+ {
+  "updated_at": "2026-08-17 15:30:33",
+  "tf": {
+   "prev_balance": 1588059.0,
+   "balance": 1518597.0,
+   "close": -3550.0,
+   "fee": 480.0,
+   "tax": 432.0,
+   "float": -13420.0
+  },
+  "of": {
+   "prev_balance": 305320.0,
+   "balance": 305320.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 18687.0
+  }
+ },
+ {
+  "updated_at": "2026-08-18 05:00:35",
+  "tf": {
+   "prev_balance": 1588059.0,
+   "balance": 1516907.0,
+   "close": -5050.0,
+   "fee": 580.0,
+   "tax": 522.0,
+   "float": -31160.0
+  },
+  "of": {
+   "prev_balance": 305273.0,
+   "balance": 305273.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 5760.0
+  }
+ },
+ {
+  "updated_at": "2026-08-18 15:30:33",
+  "tf": {
+   "prev_balance": 1518597.0,
+   "balance": 1487841.0,
+   "close": -26550.0,
+   "fee": 740.0,
+   "tax": 666.0,
+   "float": -2320.0
+  },
+  "of": {
+   "prev_balance": 305888.0,
+   "balance": 302213.0,
+   "close": -3627.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-19 05:00:35",
+  "tf": {
+   "prev_balance": 1518597.0,
+   "balance": 1481745.0,
+   "close": -32570.0,
+   "fee": 780.0,
+   "tax": 702.0,
+   "float": 6960.0
+  },
+  "of": {
+   "prev_balance": 305837.0,
+   "balance": 302163.0,
+   "close": -3626.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-19 15:12:23",
+  "tf": {
+   "prev_balance": 1490641.0,
+   "balance": 1475523.0,
+   "close": -11170.0,
+   "fee": 420.0,
+   "tax": 378.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 302378.0,
+   "balance": 302378.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-20 05:30:34",
+  "tf": {
+   "prev_balance": 1490641.0,
+   "balance": 1475485.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -5440.0
+  },
+  "of": {
+   "prev_balance": 292989.0,
+   "balance": 292989.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-20 14:30:33",
+  "tf": {
+   "prev_balance": 1475523.0,
+   "balance": 1464635.0,
+   "close": 0.0,
+   "fee": 20.0,
+   "tax": 18.0,
+   "float": 2620.0
+  },
+  "of": {
+   "prev_balance": 292925.0,
+   "balance": 292877.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 3815.0
+  }
+ },
+ {
+  "updated_at": "2026-08-21 05:30:32",
+  "tf": {
+   "prev_balance": 1475523.0,
+   "balance": 1464635.0,
+   "close": 0.0,
+   "fee": 20.0,
+   "tax": 18.0,
+   "float": 2620.0
+  },
+  "of": {
+   "prev_balance": 278833.0,
+   "balance": 278833.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-21 14:30:33",
+  "tf": {
+   "prev_balance": 1464635.0,
+   "balance": 1461419.0,
+   "close": -3140.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": 2210.0
+  },
+  "of": {
+   "prev_balance": 278679.0,
+   "balance": 278679.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-22 05:30:32",
+  "tf": {
+   "prev_balance": 1464635.0,
+   "balance": 1461419.0,
+   "close": -3140.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": 2210.0
+  },
+  "of": {
+   "prev_balance": 278525.0,
+   "balance": 278525.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-24 05:30:38",
+  "tf": {
+   "prev_balance": 1464635.0,
+   "balance": 1461419.0,
+   "close": -3140.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": 2210.0
+  },
+  "of": {
+   "prev_balance": 278525.0,
+   "balance": 278525.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-24 14:30:32",
+  "tf": {
+   "prev_balance": 1461419.0,
+   "balance": 1461013.0,
+   "close": -330.0,
+   "fee": 40.0,
+   "tax": 36.0,
+   "float": -9930.0
+  },
+  "of": {
+   "prev_balance": 278417.0,
+   "balance": 263620.0,
+   "close": -14702.0,
+   "fee": 95.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-25 05:30:34",
+  "tf": {
+   "prev_balance": 1461419.0,
+   "balance": 1447985.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 255528.0,
+   "balance": 255528.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-25 14:30:33",
+  "tf": {
+   "prev_balance": 1461013.0,
+   "balance": 1436419.0,
+   "close": -24480.0,
+   "fee": 60.0,
+   "tax": 54.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 255604.0,
+   "balance": 255604.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-26 05:30:33",
+  "tf": {
+   "prev_balance": 1461013.0,
+   "balance": 1436305.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -13840.0
+  },
+  "of": {
+   "prev_balance": 255544.0,
+   "balance": 255544.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-26 14:30:33",
+  "tf": {
+   "prev_balance": 1436419.0,
+   "balance": 1457351.0,
+   "close": 31540.0,
+   "fee": 320.0,
+   "tax": 288.0,
+   "float": 39370.0
+  },
+  "of": {
+   "prev_balance": 255481.0,
+   "balance": 255481.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-27 05:30:34",
+  "tf": {
+   "prev_balance": 1436419.0,
+   "balance": 1467351.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 39370.0
+  },
+  "of": {
+   "prev_balance": 255388.0,
+   "balance": 255340.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-08-27 14:30:33",
+  "tf": {
+   "prev_balance": 1467351.0,
+   "balance": 1510011.0,
+   "close": 53040.0,
+   "fee": 200.0,
+   "tax": 180.0,
+   "float": -860.0
+  },
+  "of": {
+   "prev_balance": 255033.0,
+   "balance": 255033.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 5393.0
+  }
+ },
+ {
+  "updated_at": "2026-08-28 05:30:32",
+  "tf": {
+   "prev_balance": 1467351.0,
+   "balance": 1531115.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -10280.0
+  },
+  "of": {
+   "prev_balance": 254933.0,
+   "balance": 254933.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 20820.0
+  }
+ },
+ {
+  "updated_at": "2026-08-28 14:30:33",
+  "tf": {
+   "prev_balance": 1510011.0,
+   "balance": 1555003.0,
+   "close": 45220.0,
+   "fee": 120.0,
+   "tax": 108.0,
+   "float": -4030.0
+  },
+  "of": {
+   "prev_balance": 254673.0,
+   "balance": 254673.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 14950.0
+  }
+ },
+ {
+  "updated_at": "2026-08-29 05:30:34",
+  "tf": {
+   "prev_balance": 1510011.0,
+   "balance": 1542831.0,
+   "close": 52900.0,
+   "fee": 200.0,
+   "tax": 180.0,
+   "float": -19700.0
+  },
+  "of": {
+   "prev_balance": 254698.0,
+   "balance": 254698.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 7872.0
+  }
+ },
+ {
+  "updated_at": "2026-08-31 05:30:32",
+  "tf": {
+   "prev_balance": 1510011.0,
+   "balance": 1562531.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -19700.0
+  },
+  "of": {
+   "prev_balance": 254698.0,
+   "balance": 254698.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 7872.0
+  }
+ },
+ {
+  "updated_at": "2026-08-31 14:30:34",
+  "tf": {
+   "prev_balance": 1555003.0,
+   "balance": 1372141.0,
+   "close": -122250.0,
+   "fee": 480.0,
+   "tax": 432.0,
+   "float": 30440.0
+  },
+  "of": {
+   "prev_balance": 254823.0,
+   "balance": 255045.0,
+   "close": 269.0,
+   "fee": 47.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-01 05:30:33",
+  "tf": {
+   "prev_balance": 1555003.0,
+   "balance": 1372141.0,
+   "close": -122250.0,
+   "fee": 480.0,
+   "tax": 432.0,
+   "float": 30440.0
+  },
+  "of": {
+   "prev_balance": 255139.0,
+   "balance": 255139.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-01 14:30:34",
+  "tf": {
+   "prev_balance": 1372141.0,
+   "balance": 1529246.0,
+   "close": 158720.0,
+   "fee": 850.0,
+   "tax": 765.0,
+   "float": 60880.0
+  },
+  "of": {
+   "prev_balance": 254970.0,
+   "balance": 254922.0,
+   "close": 0.0,
+   "fee": 47.0,
+   "tax": 0.0,
+   "float": 1708.0
+  }
+ },
+ {
+  "updated_at": "2026-09-02 05:30:32",
+  "tf": {
+   "prev_balance": 1372141.0,
+   "balance": 1510545.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 21920.0
+  },
+  "of": {
+   "prev_balance": 232211.0,
+   "balance": 232211.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-02 14:30:33",
+  "tf": {
+   "prev_balance": 1529246.0,
+   "balance": 1433932.0,
+   "close": -94630.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": -73100.0
+  },
+  "of": {
+   "prev_balance": 232346.0,
+   "balance": 232346.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-03 05:30:33",
+  "tf": {
+   "prev_balance": 1529246.0,
+   "balance": 1329791.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -13530.0
+  },
+  "of": {
+   "prev_balance": 232379.0,
+   "balance": 232379.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-03 14:30:33",
+  "tf": {
+   "prev_balance": 1433932.0,
+   "balance": 1329811.0,
+   "close": -103380.0,
+   "fee": 390.0,
+   "tax": 351.0,
+   "float": -70060.0
+  },
+  "of": {
+   "prev_balance": 232334.0,
+   "balance": 232334.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-04 05:30:33",
+  "tf": {
+   "prev_balance": 1433932.0,
+   "balance": 1300911.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -57660.0
+  },
+  "of": {
+   "prev_balance": 232368.0,
+   "balance": 232368.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 16465.0
+  }
+ },
+ {
+  "updated_at": "2026-09-04 14:30:33",
+  "tf": {
+   "prev_balance": 1329811.0,
+   "balance": 1303937.0,
+   "close": -25570.0,
+   "fee": 160.0,
+   "tax": 144.0,
+   "float": 42400.0
+  },
+  "of": {
+   "prev_balance": 232313.0,
+   "balance": 232313.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 22863.0
+  }
+ },
+ {
+  "updated_at": "2026-09-05 05:30:33",
+  "tf": {
+   "prev_balance": 1329811.0,
+   "balance": 1325057.0,
+   "close": -4070.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": -10950.0
+  },
+  "of": {
+   "prev_balance": 232067.0,
+   "balance": 232067.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 18962.0
+  }
+ },
+ {
+  "updated_at": "2026-09-07 05:30:33",
+  "tf": {
+   "prev_balance": 1329811.0,
+   "balance": 1325057.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -10950.0
+  },
+  "of": {
+   "prev_balance": 232067.0,
+   "balance": 232067.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 18962.0
+  }
+ },
+ {
+  "updated_at": "2026-09-07 14:30:33",
+  "tf": {
+   "prev_balance": 1303937.0,
+   "balance": 1393561.0,
+   "close": 90350.0,
+   "fee": 380.0,
+   "tax": 346.0,
+   "float": 11800.0
+  },
+  "of": {
+   "prev_balance": 232011.0,
+   "balance": 232011.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 24322.0
+  }
+ },
+ {
+  "updated_at": "2026-09-08 05:30:33",
+  "tf": {
+   "prev_balance": 1303937.0,
+   "balance": 1399413.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 2300.0
+  },
+  "of": {
+   "prev_balance": 231862.0,
+   "balance": 231862.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 21372.0
+  }
+ },
+ {
+  "updated_at": "2026-09-08 14:30:33",
+  "tf": {
+   "prev_balance": 1393561.0,
+   "balance": 1403614.0,
+   "close": 10130.0,
+   "fee": 40.0,
+   "tax": 37.0,
+   "float": -43510.0
+  },
+  "of": {
+   "prev_balance": 231772.0,
+   "balance": 231761.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 19409.0
+  }
+ },
+ {
+  "updated_at": "2026-09-09 05:30:34",
+  "tf": {
+   "prev_balance": 1393561.0,
+   "balance": 1342294.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 3780.0
+  },
+  "of": {
+   "prev_balance": 236574.0,
+   "balance": 236574.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-09 14:30:33",
+  "tf": {
+   "prev_balance": 1403614.0,
+   "balance": 1346135.0,
+   "close": -56980.0,
+   "fee": 260.0,
+   "tax": 239.0,
+   "float": -7810.0
+  },
+  "of": {
+   "prev_balance": 236385.0,
+   "balance": 236385.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-10 05:30:33",
+  "tf": {
+   "prev_balance": 1403614.0,
+   "balance": 1338947.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 236385.0,
+   "balance": 236385.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-10 14:30:32",
+  "tf": {
+   "prev_balance": 1346135.0,
+   "balance": 1309195.0,
+   "close": -35800.0,
+   "fee": 600.0,
+   "tax": 540.0,
+   "float": 920.0
+  },
+  "of": {
+   "prev_balance": 236511.0,
+   "balance": 236511.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-11 05:30:33",
+  "tf": {
+   "prev_balance": 1346135.0,
+   "balance": 1309157.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -13040.0
+  },
+  "of": {
+   "prev_balance": 236616.0,
+   "balance": 236616.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-11 14:30:32",
+  "tf": {
+   "prev_balance": 1309195.0,
+   "balance": 1309981.0,
+   "close": 1470.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": -12880.0
+  },
+  "of": {
+   "prev_balance": 237099.0,
+   "balance": 229024.0,
+   "close": -7932.0,
+   "fee": 142.0,
+   "tax": 0.0,
+   "float": 3483.0
+  }
+ },
+ {
+  "updated_at": "2026-09-12 05:30:34",
+  "tf": {
+   "prev_balance": 1309195.0,
+   "balance": 1309981.0,
+   "close": 1470.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": -12880.0
+  },
+  "of": {
+   "prev_balance": 228926.0,
+   "balance": 228926.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 13621.0
+  }
+ },
+ {
+  "updated_at": "2026-09-14 05:30:32",
+  "tf": {
+   "prev_balance": 1309195.0,
+   "balance": 1309981.0,
+   "close": 1470.0,
+   "fee": 360.0,
+   "tax": 324.0,
+   "float": -12880.0
+  },
+  "of": {
+   "prev_balance": 228926.0,
+   "balance": 228926.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 13621.0
+  }
+ },
+ {
+  "updated_at": "2026-09-14 14:30:32",
+  "tf": {
+   "prev_balance": 1309981.0,
+   "balance": 1301921.0,
+   "close": -7300.0,
+   "fee": 400.0,
+   "tax": 360.0,
+   "float": -15940.0
+  },
+  "of": {
+   "prev_balance": 229230.0,
+   "balance": 223314.0,
+   "close": -5868.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-15 05:30:32",
+  "tf": {
+   "prev_balance": 1309981.0,
+   "balance": 1301921.0,
+   "close": -7300.0,
+   "fee": 400.0,
+   "tax": 360.0,
+   "float": -15940.0
+  },
+  "of": {
+   "prev_balance": 223203.0,
+   "balance": 223203.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 11016.0
+  }
+ },
+ {
+  "updated_at": "2026-09-15 14:30:33",
+  "tf": {
+   "prev_balance": 1301921.0,
+   "balance": 1303100.0,
+   "close": 1730.0,
+   "fee": 290.0,
+   "tax": 261.0,
+   "float": 3430.0
+  },
+  "of": {
+   "prev_balance": 223676.0,
+   "balance": 223676.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 6142.0
+  }
+ },
+ {
+  "updated_at": "2026-09-16 05:30:33",
+  "tf": {
+   "prev_balance": 1301921.0,
+   "balance": 1303100.0,
+   "close": 1730.0,
+   "fee": 290.0,
+   "tax": 261.0,
+   "float": 3430.0
+  },
+  "of": {
+   "prev_balance": 223766.0,
+   "balance": 223766.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 526.0
+  }
+ },
+ {
+  "updated_at": "2026-09-16 14:30:33",
+  "tf": {
+   "prev_balance": 1303100.0,
+   "balance": 1277083.0,
+   "close": -25200.0,
+   "fee": 430.0,
+   "tax": 387.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 223541.0,
+   "balance": 223541.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 4212.0
+  }
+ },
+ {
+  "updated_at": "2026-09-17 05:30:32",
+  "tf": {
+   "prev_balance": 1303100.0,
+   "balance": 1276893.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -32350.0
+  },
+  "of": {
+   "prev_balance": 223917.0,
+   "balance": 223917.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -287.0
+  }
+ },
+ {
+  "updated_at": "2026-09-17 14:30:33",
+  "tf": {
+   "prev_balance": 1277083.0,
+   "balance": 1299813.0,
+   "close": 23300.0,
+   "fee": 300.0,
+   "tax": 270.0,
+   "float": -27330.0
+  },
+  "of": {
+   "prev_balance": 223902.0,
+   "balance": 223902.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 10666.0
+  }
+ },
+ {
+  "updated_at": "2026-09-18 05:30:32",
+  "tf": {
+   "prev_balance": 1277083.0,
+   "balance": 1310995.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -66610.0
+  },
+  "of": {
+   "prev_balance": 223879.0,
+   "balance": 223879.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 29856.0
+  }
+ },
+ {
+  "updated_at": "2026-09-18 14:30:33",
+  "tf": {
+   "prev_balance": 1299813.0,
+   "balance": 1343863.0,
+   "close": 44810.0,
+   "fee": 400.0,
+   "tax": 360.0,
+   "float": 42500.0
+  },
+  "of": {
+   "prev_balance": 223447.0,
+   "balance": 223447.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 38737.0
+  }
+ },
+ {
+  "updated_at": "2026-09-19 05:30:33",
+  "tf": {
+   "prev_balance": 1299813.0,
+   "balance": 1343743.0,
+   "close": 44810.0,
+   "fee": 460.0,
+   "tax": 420.0,
+   "float": 37160.0
+  },
+  "of": {
+   "prev_balance": 223597.0,
+   "balance": 263952.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-21 05:30:33",
+  "tf": {
+   "prev_balance": 1299813.0,
+   "balance": 1343743.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 37160.0
+  },
+  "of": {
+   "prev_balance": 263953.0,
+   "balance": 263953.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-21 14:30:33",
+  "tf": {
+   "prev_balance": 1343863.0,
+   "balance": 1450963.0,
+   "close": 107820.0,
+   "fee": 360.0,
+   "tax": 360.0,
+   "float": 115750.0
+  },
+  "of": {
+   "prev_balance": 263677.0,
+   "balance": 263629.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": -381.0
+  }
+ },
+ {
+  "updated_at": "2026-09-22 05:30:32",
+  "tf": {
+   "prev_balance": 1343863.0,
+   "balance": 1450883.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 108260.0
+  },
+  "of": {
+   "prev_balance": 263680.0,
+   "balance": 263680.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 42527.0
+  }
+ },
+ {
+  "updated_at": "2026-09-22 14:30:33",
+  "tf": {
+   "prev_balance": 1450963.0,
+   "balance": 1724023.0,
+   "close": 273920.0,
+   "fee": 430.0,
+   "tax": 430.0,
+   "float": -74990.0
+  },
+  "of": {
+   "prev_balance": 263464.0,
+   "balance": 263464.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 42564.0
+  }
+ },
+ {
+  "updated_at": "2026-09-23 05:30:34",
+  "tf": {
+   "prev_balance": 1450963.0,
+   "balance": 1723783.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -75870.0
+  },
+  "of": {
+   "prev_balance": 263378.0,
+   "balance": 263378.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 57900.0
+  }
+ },
+ {
+  "updated_at": "2026-09-23 14:30:34",
+  "tf": {
+   "prev_balance": 1724023.0,
+   "balance": 1671783.0,
+   "close": 0.0,
+   "fee": 120.0,
+   "tax": 120.0,
+   "float": -52380.0
+  },
+  "of": {
+   "prev_balance": 263328.0,
+   "balance": 263328.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 59847.0
+  }
+ },
+ {
+  "updated_at": "2026-09-24 05:30:32",
+  "tf": {
+   "prev_balance": 1724023.0,
+   "balance": 1581853.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 8850.0
+  },
+  "of": {
+   "prev_balance": 296901.0,
+   "balance": 296901.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-24 14:30:34",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1572733.0,
+   "close": -98510.0,
+   "fee": 270.0,
+   "tax": 270.0,
+   "float": -17130.0
+  },
+  "of": {
+   "prev_balance": 297752.0,
+   "balance": 288105.0,
+   "close": -9552.0,
+   "fee": 96.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-25 05:30:32",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1476693.0,
+   "close": -107510.0,
+   "fee": 290.0,
+   "tax": 290.0,
+   "float": -14990.0
+  },
+  "of": {
+   "prev_balance": 287711.0,
+   "balance": 287711.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 15366.0
+  }
+ },
+ {
+  "updated_at": "2026-09-25 14:30:33",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1476693.0,
+   "close": -107510.0,
+   "fee": 290.0,
+   "tax": 290.0,
+   "float": -14990.0
+  },
+  "of": {
+   "prev_balance": 287711.0,
+   "balance": 287711.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 22786.0
+  }
+ },
+ {
+  "updated_at": "2026-09-26 05:30:32",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1476693.0,
+   "close": -107510.0,
+   "fee": 290.0,
+   "tax": 290.0,
+   "float": -14990.0
+  },
+  "of": {
+   "prev_balance": 287711.0,
+   "balance": 287711.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 25265.0
+  }
+ },
+ {
+  "updated_at": "2026-09-28 05:30:32",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1476693.0,
+   "close": -107510.0,
+   "fee": 290.0,
+   "tax": 290.0,
+   "float": -14990.0
+  },
+  "of": {
+   "prev_balance": 287711.0,
+   "balance": 287711.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 23152.0
+  }
+ },
+ {
+  "updated_at": "2026-09-28 14:30:32",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1476693.0,
+   "close": -107510.0,
+   "fee": 290.0,
+   "tax": 290.0,
+   "float": -14990.0
+  },
+  "of": {
+   "prev_balance": 287711.0,
+   "balance": 297737.0,
+   "close": 10074.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-29 05:30:33",
+  "tf": {
+   "prev_balance": 1671783.0,
+   "balance": 1563693.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -14990.0
+  },
+  "of": {
+   "prev_balance": 291222.0,
+   "balance": 291222.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-09-29 14:30:32",
+  "tf": {
+   "prev_balance": 1572733.0,
+   "balance": 1439143.0,
+   "close": -45890.0,
+   "fee": 350.0,
+   "tax": 350.0,
+   "float": -250.0
+  },
+  "of": {
+   "prev_balance": 291352.0,
+   "balance": 291304.0,
+   "close": 0.0,
+   "fee": 48.0,
+   "tax": 0.0,
+   "float": -239.0
+  }
+ },
+ {
+  "updated_at": "2026-09-30 05:30:32",
+  "tf": {
+   "prev_balance": 1572733.0,
+   "balance": 1439083.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -13510.0
+  },
+  "of": {
+   "prev_balance": 291763.0,
+   "balance": 291763.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 4782.0
+  }
+ },
+ {
+  "updated_at": "2026-09-30 14:30:35",
+  "tf": {
+   "prev_balance": 1439143.0,
+   "balance": 1459083.0,
+   "close": 20120.0,
+   "fee": 90.0,
+   "tax": 90.0,
+   "float": 7640.0
+  },
+  "of": {
+   "prev_balance": 291728.0,
+   "balance": 291728.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 3522.0
+  }
+ },
+ {
+  "updated_at": "2026-10-01 05:30:33",
+  "tf": {
+   "prev_balance": 1439143.0,
+   "balance": 1459043.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 7640.0
+  },
+  "of": {
+   "prev_balance": 291587.0,
+   "balance": 291587.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 10224.0
+  }
+ },
+ {
+  "updated_at": "2026-10-01 14:30:32",
+  "tf": {
+   "prev_balance": 1459083.0,
+   "balance": 1476623.0,
+   "close": 17980.0,
+   "fee": 220.0,
+   "tax": 220.0,
+   "float": 36440.0
+  },
+  "of": {
+   "prev_balance": 292057.0,
+   "balance": 292057.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 38045.0
+  }
+ },
+ {
+  "updated_at": "2026-10-02 05:30:32",
+  "tf": {
+   "prev_balance": 1459083.0,
+   "balance": 1481443.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 11540.0
+  },
+  "of": {
+   "prev_balance": 297716.0,
+   "balance": 297716.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -6498.0
+  }
+ },
+ {
+  "updated_at": "2026-10-02 14:30:33",
+  "tf": {
+   "prev_balance": 1476623.0,
+   "balance": 1484923.0,
+   "close": 8940.0,
+   "fee": 320.0,
+   "tax": 320.0,
+   "float": -7950.0
+  },
+  "of": {
+   "prev_balance": 297996.0,
+   "balance": 297996.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 702.0
+  }
+ },
+ {
+  "updated_at": "2026-10-03 05:30:33",
+  "tf": {
+   "prev_balance": 1476623.0,
+   "balance": 1484883.0,
+   "close": 8940.0,
+   "fee": 340.0,
+   "tax": 340.0,
+   "float": -8320.0
+  },
+  "of": {
+   "prev_balance": 297655.0,
+   "balance": 297655.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 12690.0
+  }
+ },
+ {
+  "updated_at": "2026-10-05 05:30:32",
+  "tf": {
+   "prev_balance": 1476623.0,
+   "balance": 1484883.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -8320.0
+  },
+  "of": {
+   "prev_balance": 297655.0,
+   "balance": 297655.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 12690.0
+  }
+ },
+ {
+  "updated_at": "2026-10-05 14:30:33",
+  "tf": {
+   "prev_balance": 1484923.0,
+   "balance": 1545103.0,
+   "close": 100540.0,
+   "fee": 180.0,
+   "tax": 180.0,
+   "float": 95070.0
+  },
+  "of": {
+   "prev_balance": 297260.0,
+   "balance": 297260.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 10901.0
+  }
+ },
+ {
+  "updated_at": "2026-10-06 05:30:34",
+  "tf": {
+   "prev_balance": 1484923.0,
+   "balance": 1545023.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 91550.0
+  },
+  "of": {
+   "prev_balance": 297200.0,
+   "balance": 297200.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 28927.0
+  }
+ },
+ {
+  "updated_at": "2026-10-06 14:30:33",
+  "tf": {
+   "prev_balance": 1545103.0,
+   "balance": 1558323.0,
+   "close": 13420.0,
+   "fee": 100.0,
+   "tax": 100.0,
+   "float": 113880.0
+  },
+  "of": {
+   "prev_balance": 297139.0,
+   "balance": 297139.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 32856.0
+  }
+ },
+ {
+  "updated_at": "2026-10-07 05:30:34",
+  "tf": {
+   "prev_balance": 1545103.0,
+   "balance": 1558323.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 113880.0
+  },
+  "of": {
+   "prev_balance": 297352.0,
+   "balance": 297352.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 39473.0
+  }
+ },
+ {
+  "updated_at": "2026-10-07 14:30:32",
+  "tf": {
+   "prev_balance": 1558323.0,
+   "balance": 1548323.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 86520.0
+  },
+  "of": {
+   "prev_balance": 297309.0,
+   "balance": 297309.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 38050.0
+  }
+ },
+ {
+  "updated_at": "2026-10-08 05:30:32",
+  "tf": {
+   "prev_balance": 1558323.0,
+   "balance": 1582853.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -720.0
+  },
+  "of": {
+   "prev_balance": 297412.0,
+   "balance": 297412.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 34333.0
+  }
+ },
+ {
+  "updated_at": "2026-10-08 14:30:34",
+  "tf": {
+   "prev_balance": 1548323.0,
+   "balance": 1442183.0,
+   "close": 24180.0,
+   "fee": 160.0,
+   "tax": 160.0,
+   "float": -48140.0
+  },
+  "of": {
+   "prev_balance": 297844.0,
+   "balance": 427844.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 27876.0
+  }
+ },
+ {
+  "updated_at": "2026-10-09 05:30:34",
+  "tf": {
+   "prev_balance": 1548323.0,
+   "balance": 1410343.0,
+   "close": -7580.0,
+   "fee": 200.0,
+   "tax": 200.0,
+   "float": -20680.0
+  },
+  "of": {
+   "prev_balance": 419042.0,
+   "balance": 419042.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-09 14:30:34",
+  "tf": {
+   "prev_balance": 1548323.0,
+   "balance": 1410343.0,
+   "close": -7580.0,
+   "fee": 200.0,
+   "tax": 200.0,
+   "float": -20680.0
+  },
+  "of": {
+   "prev_balance": 419042.0,
+   "balance": 419042.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-10 05:30:33",
+  "tf": {
+   "prev_balance": 1548323.0,
+   "balance": 1410343.0,
+   "close": -7580.0,
+   "fee": 200.0,
+   "tax": 200.0,
+   "float": -20680.0
+  },
+  "of": {
+   "prev_balance": 419042.0,
+   "balance": 419042.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-12 05:30:34",
+  "tf": {
+   "prev_balance": 1548323.0,
+   "balance": 1410343.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -20680.0
+  },
+  "of": {
+   "prev_balance": 419042.0,
+   "balance": 419042.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-12 14:30:34",
+  "tf": {
+   "prev_balance": 1442183.0,
+   "balance": 1368223.0,
+   "close": -60320.0,
+   "fee": 320.0,
+   "tax": 320.0,
+   "float": -13060.0
+  },
+  "of": {
+   "prev_balance": 419187.0,
+   "balance": 419187.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-13 05:30:34",
+  "tf": {
+   "prev_balance": 1442183.0,
+   "balance": 1341133.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -3880.0
+  },
+  "of": {
+   "prev_balance": 419100.0,
+   "balance": 419100.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-13 14:30:33",
+  "tf": {
+   "prev_balance": 1368223.0,
+   "balance": 1227303.0,
+   "close": -139880.0,
+   "fee": 520.0,
+   "tax": 520.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 420114.0,
+   "balance": 420114.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-14 05:30:33",
+  "tf": {
+   "prev_balance": 1368223.0,
+   "balance": 1221503.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 411227.0,
+   "balance": 411227.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-14 14:30:32",
+  "tf": {
+   "prev_balance": 1227303.0,
+   "balance": 1199883.0,
+   "close": -26620.0,
+   "fee": 400.0,
+   "tax": 400.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 411950.0,
+   "balance": 411950.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-15 05:30:32",
+  "tf": {
+   "prev_balance": 1227303.0,
+   "balance": 1194903.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -11280.0
+  }
+ },
+ {
+  "updated_at": "2026-10-15 14:30:32",
+  "tf": {
+   "prev_balance": 1199883.0,
+   "balance": 1251480.0,
+   "close": 52370.0,
+   "fee": 400.0,
+   "tax": 373.0,
+   "float": 6030.0
+  },
+  "of": {
+   "prev_balance": 412485.0,
+   "balance": 412485.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-16 05:30:33",
+  "tf": {
+   "prev_balance": 1199883.0,
+   "balance": 1252978.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -4680.0
+  }
+ },
+ {
+  "updated_at": "2026-10-16 14:30:32",
+  "tf": {
+   "prev_balance": 1251480.0,
+   "balance": 1207377.0,
+   "close": -42970.0,
+   "fee": 590.0,
+   "tax": 543.0,
+   "float": -3870.0
+  },
+  "of": {
+   "prev_balance": 413276.0,
+   "balance": 413276.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 16930.0
+  }
+ },
+ {
+  "updated_at": "2026-10-17 05:30:33",
+  "tf": {
+   "prev_balance": 1251480.0,
+   "balance": 1250501.0,
+   "close": 420.0,
+   "fee": 730.0,
+   "tax": 669.0,
+   "float": -64100.0
+  }
+ },
+ {
+  "updated_at": "2026-10-19 05:30:32",
+  "tf": {
+   "prev_balance": 1251480.0,
+   "balance": 1250501.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -64100.0
+  },
+  "of": {
+   "prev_balance": 413912.0,
+   "balance": 413912.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-19 14:30:32",
+  "tf": {
+   "prev_balance": 1207377.0,
+   "balance": 1236499.0,
+   "close": 29730.0,
+   "fee": 320.0,
+   "tax": 288.0,
+   "float": -12180.0
+  },
+  "of": {
+   "prev_balance": 414829.0,
+   "balance": 414780.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 12336.0
+  }
+ },
+ {
+  "updated_at": "2026-10-20 05:30:32",
+  "tf": {
+   "prev_balance": 1207377.0,
+   "balance": 1231001.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -7580.0
+  },
+  "of": {
+   "prev_balance": 414447.0,
+   "balance": 414447.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 8306.0
+  }
+ },
+ {
+  "updated_at": "2026-10-20 14:30:32",
+  "tf": {
+   "prev_balance": 1236499.0,
+   "balance": 1241621.0,
+   "close": 10240.0,
+   "fee": 220.0,
+   "tax": 198.0,
+   "float": 23430.0
+  },
+  "of": {
+   "prev_balance": 415397.0,
+   "balance": 417289.0,
+   "close": 1941.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-21 05:30:34",
+  "tf": {
+   "prev_balance": 1236499.0,
+   "balance": 1226157.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 2080.0
+  },
+  "of": {
+   "prev_balance": 417319.0,
+   "balance": 417319.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 16756.0
+  }
+ },
+ {
+  "updated_at": "2026-10-21 14:30:33",
+  "tf": {
+   "prev_balance": 1241621.0,
+   "balance": 1219252.0,
+   "close": -21450.0,
+   "fee": 210.0,
+   "tax": 189.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 416645.0,
+   "balance": 416645.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 12029.0
+  }
+ },
+ {
+  "updated_at": "2026-10-22 05:30:32",
+  "tf": {
+   "prev_balance": 1241621.0,
+   "balance": 1214386.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -10120.0
+  },
+  "of": {
+   "prev_balance": 416505.0,
+   "balance": 416505.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 25127.0
+  }
+ },
+ {
+  "updated_at": "2026-10-22 14:30:32",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1218556.0,
+   "close": -120.0,
+   "fee": 300.0,
+   "tax": 276.0,
+   "float": 4820.0
+  },
+  "of": {
+   "prev_balance": 416960.0,
+   "balance": 422740.0,
+   "close": 5829.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-23 05:30:35",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1246046.0,
+   "close": 27750.0,
+   "fee": 500.0,
+   "tax": 456.0,
+   "float": -27360.0
+  },
+  "of": {
+   "prev_balance": 413608.0,
+   "balance": 413608.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-23 14:30:32",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1246046.0,
+   "close": 27750.0,
+   "fee": 500.0,
+   "tax": 456.0,
+   "float": -27360.0
+  },
+  "of": {
+   "prev_balance": 413608.0,
+   "balance": 413560.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 1318.0
+  }
+ },
+ {
+  "updated_at": "2026-10-24 05:30:32",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1246046.0,
+   "close": 27750.0,
+   "fee": 500.0,
+   "tax": 456.0,
+   "float": -27360.0
+  },
+  "of": {
+   "prev_balance": 401471.0,
+   "balance": 401471.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -3498.0
+  }
+ },
+ {
+  "updated_at": "2026-10-26 05:30:32",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1246046.0,
+   "close": 27750.0,
+   "fee": 500.0,
+   "tax": 456.0,
+   "float": -27360.0
+  },
+  "of": {
+   "prev_balance": 401471.0,
+   "balance": 401471.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -3498.0
+  }
+ },
+ {
+  "updated_at": "2026-10-26 14:30:32",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1246046.0,
+   "close": 27750.0,
+   "fee": 500.0,
+   "tax": 456.0,
+   "float": -27360.0
+  },
+  "of": {
+   "prev_balance": 401471.0,
+   "balance": 401471.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -5190.0
+  }
+ },
+ {
+  "updated_at": "2026-10-27 05:30:32",
+  "tf": {
+   "prev_balance": 1219252.0,
+   "balance": 1246046.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -27360.0
+  },
+  "of": {
+   "prev_balance": 401471.0,
+   "balance": 401471.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 17295.0
+  }
+ },
+ {
+  "updated_at": "2026-10-27 14:30:32",
+  "tf": {
+   "prev_balance": 1218556.0,
+   "balance": 1219578.0,
+   "close": 1820.0,
+   "fee": 420.0,
+   "tax": 378.0,
+   "float": 8740.0
+  },
+  "of": {
+   "prev_balance": 401450.0,
+   "balance": 401450.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 11501.0
+  }
+ },
+ {
+  "updated_at": "2026-10-28 05:30:33",
+  "tf": {
+   "prev_balance": 1218556.0,
+   "balance": 1194666.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -15160.0
+  },
+  "of": {
+   "prev_balance": 401034.0,
+   "balance": 401034.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 41575.0
+  }
+ },
+ {
+  "updated_at": "2026-10-28 14:30:33",
+  "tf": {
+   "prev_balance": 1219578.0,
+   "balance": 1199710.0,
+   "close": -19640.0,
+   "fee": 120.0,
+   "tax": 108.0,
+   "float": 2000.0
+  },
+  "of": {
+   "prev_balance": 401162.0,
+   "balance": 401162.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 50458.0
+  }
+ },
+ {
+  "updated_at": "2026-10-29 05:30:32",
+  "tf": {
+   "prev_balance": 1219578.0,
+   "balance": 1194164.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -6140.0
+  },
+  "of": {
+   "prev_balance": 400854.0,
+   "balance": 400854.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 52391.0
+  }
+ },
+ {
+  "updated_at": "2026-10-29 14:30:33",
+  "tf": {
+   "prev_balance": 1199710.0,
+   "balance": 1145864.0,
+   "close": -52740.0,
+   "fee": 580.0,
+   "tax": 526.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 401435.0,
+   "balance": 401435.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 32045.0
+  }
+ },
+ {
+  "updated_at": "2026-10-30 05:30:33",
+  "tf": {
+   "prev_balance": 1199710.0,
+   "balance": 1140930.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -11050.0
+  },
+  "of": {
+   "prev_balance": 430715.0,
+   "balance": 430715.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-30 14:30:34",
+  "tf": {
+   "prev_balance": 1145864.0,
+   "balance": 1126686.0,
+   "close": -17620.0,
+   "fee": 820.0,
+   "tax": 738.0,
+   "float": -8600.0
+  },
+  "of": {
+   "prev_balance": 431513.0,
+   "balance": 431513.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-10-31 05:30:33",
+  "tf": {
+   "prev_balance": 1145864.0,
+   "balance": 1153260.0,
+   "close": 9220.0,
+   "fee": 960.0,
+   "tax": 864.0,
+   "float": -36810.0
+  },
+  "of": {
+   "prev_balance": 430654.0,
+   "balance": 430654.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-02 05:30:33",
+  "tf": {
+   "prev_balance": 1145864.0,
+   "balance": 1153260.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -36810.0
+  },
+  "of": {
+   "prev_balance": 430654.0,
+   "balance": 430654.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-02 14:30:35",
+  "tf": {
+   "prev_balance": 1126686.0,
+   "balance": 1137780.0,
+   "close": 11550.0,
+   "fee": 240.0,
+   "tax": 216.0,
+   "float": -23730.0
+  },
+  "of": {
+   "prev_balance": 431961.0,
+   "balance": 431912.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 11362.0
+  }
+ },
+ {
+  "updated_at": "2026-11-03 05:30:33",
+  "tf": {
+   "prev_balance": 1126686.0,
+   "balance": 1127352.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -14900.0
+  },
+  "of": {
+   "prev_balance": 431350.0,
+   "balance": 423234.0,
+   "close": -8018.0,
+   "fee": 98.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-03 14:30:32",
+  "tf": {
+   "prev_balance": 1137780.0,
+   "balance": 1238746.0,
+   "close": 101840.0,
+   "fee": 460.0,
+   "tax": 414.0,
+   "float": 45800.0
+  },
+  "of": {
+   "prev_balance": 424209.0,
+   "balance": 424209.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-04 05:30:33",
+  "tf": {
+   "prev_balance": 1137780.0,
+   "balance": 1255268.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 32180.0
+  },
+  "of": {
+   "prev_balance": 424249.0,
+   "balance": 424249.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-04 14:30:34",
+  "tf": {
+   "prev_balance": 1238746.0,
+   "balance": 1379190.0,
+   "close": 141300.0,
+   "fee": 460.0,
+   "tax": 396.0,
+   "float": -47640.0
+  },
+  "of": {
+   "prev_balance": 424917.0,
+   "balance": 424917.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-05 05:30:33",
+  "tf": {
+   "prev_balance": 1238746.0,
+   "balance": 1313354.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -16720.0
+  },
+  "of": {
+   "prev_balance": 424568.0,
+   "balance": 424568.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-05 14:30:34",
+  "tf": {
+   "prev_balance": 1379190.0,
+   "balance": 1325645.0,
+   "close": -52670.0,
+   "fee": 480.0,
+   "tax": 395.0,
+   "float": 2800.0
+  },
+  "of": {
+   "prev_balance": 425294.0,
+   "balance": 425294.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-06 14:30:32",
+  "tf": {
+   "prev_balance": 1325645.0,
+   "balance": 1401165.0,
+   "close": 76060.0,
+   "fee": 300.0,
+   "tax": 240.0,
+   "float": -520.0
+  },
+  "of": {
+   "prev_balance": 412473.0,
+   "balance": 412473.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-07 05:30:32",
+  "tf": {
+   "prev_balance": 1325645.0,
+   "balance": 1401165.0,
+   "close": 76060.0,
+   "fee": 300.0,
+   "tax": 240.0,
+   "float": -520.0
+  },
+  "of": {
+   "prev_balance": 411633.0,
+   "balance": 411633.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-09 05:30:33",
+  "tf": {
+   "prev_balance": 1325645.0,
+   "balance": 1401165.0,
+   "close": 76060.0,
+   "fee": 300.0,
+   "tax": 240.0,
+   "float": -520.0
+  },
+  "of": {
+   "prev_balance": 411633.0,
+   "balance": 411633.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-09 14:30:34",
+  "tf": {
+   "prev_balance": 1401165.0,
+   "balance": 1349381.0,
+   "close": -51640.0,
+   "fee": 80.0,
+   "tax": 64.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 412283.0,
+   "balance": 412283.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-10 05:30:33",
+  "tf": {
+   "prev_balance": 1401165.0,
+   "balance": 1349381.0,
+   "close": -51640.0,
+   "fee": 80.0,
+   "tax": 64.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 412283.0,
+   "balance": 412283.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-10 14:30:32",
+  "tf": {
+   "prev_balance": 1349381.0,
+   "balance": 1356929.0,
+   "close": 8080.0,
+   "fee": 280.0,
+   "tax": 252.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 412613.0,
+   "balance": 412613.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-11 05:30:33",
+  "tf": {
+   "prev_balance": 1349381.0,
+   "balance": 1343947.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 412202.0,
+   "balance": 384094.0,
+   "close": -27960.0,
+   "fee": 148.0,
+   "tax": 0.0,
+   "float": 362.0
+  }
+ },
+ {
+  "updated_at": "2026-11-11 14:30:33",
+  "tf": {
+   "prev_balance": 1356929.0,
+   "balance": 1354189.0,
+   "close": -2360.0,
+   "fee": 200.0,
+   "tax": 180.0,
+   "float": 50020.0
+  },
+  "of": {
+   "prev_balance": 383934.0,
+   "balance": 383934.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 25550.0
+  }
+ },
+ {
+  "updated_at": "2026-11-12 05:30:32",
+  "tf": {
+   "prev_balance": 1356929.0,
+   "balance": 1389953.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 21100.0
+  },
+  "of": {
+   "prev_balance": 384071.0,
+   "balance": 384021.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 24422.0
+  }
+ },
+ {
+  "updated_at": "2026-11-12 14:30:32",
+  "tf": {
+   "prev_balance": 1354189.0,
+   "balance": 1389027.0,
+   "close": 55180.0,
+   "fee": 180.0,
+   "tax": 162.0,
+   "float": 19880.0
+  },
+  "of": {
+   "prev_balance": 384231.0,
+   "balance": 409544.0,
+   "close": 25362.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": -32735.0
+  }
+ },
+ {
+  "updated_at": "2026-11-13 05:30:32",
+  "tf": {
+   "prev_balance": 1354189.0,
+   "balance": 1402617.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 384113.0,
+   "balance": 371993.0,
+   "close": -11972.0,
+   "fee": 148.0,
+   "tax": 0.0,
+   "float": 8535.0
+  }
+ },
+ {
+  "updated_at": "2026-11-13 14:30:33",
+  "tf": {
+   "prev_balance": 1389027.0,
+   "balance": 1399871.0,
+   "close": 11110.0,
+   "fee": 140.0,
+   "tax": 126.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 371863.0,
+   "balance": 371863.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -49.0
+  }
+ },
+ {
+  "updated_at": "2026-11-14 05:30:33",
+  "tf": {
+   "prev_balance": 1389027.0,
+   "balance": 1406035.0,
+   "close": 17350.0,
+   "fee": 180.0,
+   "tax": 162.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 371783.0,
+   "balance": 367809.0,
+   "close": -3924.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-16 05:30:34",
+  "tf": {
+   "prev_balance": 1389027.0,
+   "balance": 1406035.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 367809.0,
+   "balance": 367809.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-16 14:30:32",
+  "tf": {
+   "prev_balance": 1399871.0,
+   "balance": 1429075.0,
+   "close": 29570.0,
+   "fee": 200.0,
+   "tax": 166.0,
+   "float": 31560.0
+  },
+  "of": {
+   "prev_balance": 368278.0,
+   "balance": 368278.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-17 05:30:32",
+  "tf": {
+   "prev_balance": 1399871.0,
+   "balance": 1443117.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -1120.0
+  },
+  "of": {
+   "prev_balance": 368013.0,
+   "balance": 368013.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-17 14:30:32",
+  "tf": {
+   "prev_balance": 1429075.0,
+   "balance": 1429523.0,
+   "close": 880.0,
+   "fee": 240.0,
+   "tax": 192.0,
+   "float": -800.0
+  },
+  "of": {
+   "prev_balance": 368351.0,
+   "balance": 368301.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": -7122.0
+  }
+ },
+ {
+  "updated_at": "2026-11-18 05:30:33",
+  "tf": {
+   "prev_balance": 1429075.0,
+   "balance": 1428723.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -15420.0
+  },
+  "of": {
+   "prev_balance": 367850.0,
+   "balance": 335066.0,
+   "close": -32538.0,
+   "fee": 246.0,
+   "tax": 0.0,
+   "float": 10890.0
+  }
+ },
+ {
+  "updated_at": "2026-11-18 14:30:34",
+  "tf": {
+   "prev_balance": 1429523.0,
+   "balance": 1430131.0,
+   "close": 860.0,
+   "fee": 140.0,
+   "tax": 112.0,
+   "float": -20840.0
+  },
+  "of": {
+   "prev_balance": 335490.0,
+   "balance": 335490.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 7142.0
+  }
+ },
+ {
+  "updated_at": "2026-11-19 05:30:32",
+  "tf": {
+   "prev_balance": 1429523.0,
+   "balance": 1409219.0,
+   "close": 860.0,
+   "fee": 180.0,
+   "tax": 144.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 335373.0,
+   "balance": 335373.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 8715.0
+  }
+ },
+ {
+  "updated_at": "2026-11-19 14:30:33",
+  "tf": {
+   "prev_balance": 1409219.0,
+   "balance": 1397011.0,
+   "close": -11920.0,
+   "fee": 160.0,
+   "tax": 128.0,
+   "float": 14280.0
+  },
+  "of": {
+   "prev_balance": 335490.0,
+   "balance": 335490.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 30464.0
+  }
+ },
+ {
+  "updated_at": "2026-11-20 05:30:32",
+  "tf": {
+   "prev_balance": 1409219.0,
+   "balance": 1369201.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 335358.0,
+   "balance": 333612.0,
+   "close": -1697.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-20 14:30:32",
+  "tf": {
+   "prev_balance": 1397011.0,
+   "balance": 1369131.0,
+   "close": -27630.0,
+   "fee": 140.0,
+   "tax": 110.0,
+   "float": 43050.0
+  },
+  "of": {
+   "prev_balance": 333739.0,
+   "balance": 333739.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-21 05:30:33",
+  "tf": {
+   "prev_balance": 1397011.0,
+   "balance": 1454275.0,
+   "close": 57820.0,
+   "fee": 320.0,
+   "tax": 236.0,
+   "float": -30550.0
+  },
+  "of": {
+   "prev_balance": 333597.0,
+   "balance": 309501.0,
+   "close": -23997.0,
+   "fee": 99.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-23 05:30:32",
+  "tf": {
+   "prev_balance": 1397011.0,
+   "balance": 1454275.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -30550.0
+  },
+  "of": {
+   "prev_balance": 309501.0,
+   "balance": 309501.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-23 14:30:33",
+  "tf": {
+   "prev_balance": 1369131.0,
+   "balance": 1395829.0,
+   "close": 27310.0,
+   "fee": 360.0,
+   "tax": 252.0,
+   "float": 4170.0
+  },
+  "of": {
+   "prev_balance": 309615.0,
+   "balance": 309566.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 6268.0
+  }
+ },
+ {
+  "updated_at": "2026-11-24 05:30:32",
+  "tf": {
+   "prev_balance": 1369131.0,
+   "balance": 1399863.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -142720.0
+  },
+  "of": {
+   "prev_balance": 309409.0,
+   "balance": 309360.0,
+   "close": 0.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 69995.0
+  }
+ },
+ {
+  "updated_at": "2026-11-24 14:30:32",
+  "tf": {
+   "prev_balance": 1395829.0,
+   "balance": 1388574.0,
+   "close": 9700.0,
+   "fee": 240.0,
+   "tax": 190.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 309520.0,
+   "balance": 309520.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 72221.0
+  }
+ },
+ {
+  "updated_at": "2026-11-25 05:30:32",
+  "tf": {
+   "prev_balance": 1395829.0,
+   "balance": 1323145.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 309463.0,
+   "balance": 313416.0,
+   "close": 4102.0,
+   "fee": 148.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-25 14:30:33",
+  "tf": {
+   "prev_balance": 1391949.0,
+   "balance": 1325930.0,
+   "close": -62140.0,
+   "fee": 280.0,
+   "tax": 224.0,
+   "float": 5340.0
+  },
+  "of": {
+   "prev_balance": 313542.0,
+   "balance": 313542.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-26 05:30:33",
+  "tf": {
+   "prev_balance": 1391949.0,
+   "balance": 1357062.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -35130.0
+  },
+  "of": {
+   "prev_balance": 313850.0,
+   "balance": 313800.0,
+   "close": 0.0,
+   "fee": 50.0,
+   "tax": 0.0,
+   "float": 33688.0
+  }
+ },
+ {
+  "updated_at": "2026-11-26 14:30:33",
+  "tf": {
+   "prev_balance": 1325930.0,
+   "balance": 1259562.0,
+   "close": -65940.0,
+   "fee": 240.0,
+   "tax": 188.0,
+   "float": 1210.0
+  },
+  "of": {
+   "prev_balance": 313379.0,
+   "balance": 313379.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 44993.0
+  }
+ },
+ {
+  "updated_at": "2026-11-27 05:30:32",
+  "tf": {
+   "prev_balance": 1325930.0,
+   "balance": 1255060.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": -360.0
+  },
+  "of": {
+   "prev_balance": 313427.0,
+   "balance": 313427.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 42465.0
+  }
+ },
+ {
+  "updated_at": "2026-11-27 14:30:33",
+  "tf": {
+   "prev_balance": 1259562.0,
+   "balance": 1248244.0,
+   "close": -11120.0,
+   "fee": 110.0,
+   "tax": 88.0,
+   "float": -2120.0
+  },
+  "of": {
+   "prev_balance": 313451.0,
+   "balance": 313451.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 82499.0
+  }
+ },
+ {
+  "updated_at": "2026-11-28 05:30:32",
+  "tf": {
+   "prev_balance": 1259562.0,
+   "balance": 1236664.0,
+   "close": -22610.0,
+   "fee": 160.0,
+   "tax": 128.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 313403.0,
+   "balance": 354883.0,
+   "close": 41530.0,
+   "fee": 49.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ },
+ {
+  "updated_at": "2026-11-30 05:30:33",
+  "tf": {
+   "prev_balance": 1259562.0,
+   "balance": 1236664.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  },
+  "of": {
+   "prev_balance": 354883.0,
+   "balance": 354883.0,
+   "close": 0.0,
+   "fee": 0.0,
+   "tax": 0.0,
+   "float": 0.0
+  }
+ }
+]

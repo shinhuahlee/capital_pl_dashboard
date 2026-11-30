@@ -211,6 +211,29 @@
     </section>
   </div>
 
+  <!-- ── 每月損益總表 ── -->
+  <section class="mb-4">
+    <h2 class="text-sm sm:text-base font-semibold text-slate-700 mb-2">📅 每月損益總表</h2>
+    <div class="overflow-x-auto rounded-2xl shadow">
+      <table>
+        <thead>
+          <tr>
+            <th>月份</th>
+            <th>國內損益</th>
+            <th>海外損益(TWD)</th>
+            <th>合計</th>
+            <th>累積損益</th>
+          </tr>
+        </thead>
+        <tbody id="monthly-body">
+          <tr>
+            <td colspan="5" class="text-center py-4 text-slate-400">載入中…</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <!-- ── 每日損益明細表 ── -->
   <section class="mb-4">
     <h2 class="text-sm sm:text-base font-semibold text-slate-700 mb-2">🗓️ 每日損益明細（今年）</h2>
@@ -243,29 +266,6 @@
     </div>
   </section>
 
-  <!-- ── 每月損益總表 ── -->
-  <section class="mb-4">
-    <h2 class="text-sm sm:text-base font-semibold text-slate-700 mb-2">📅 每月損益總表</h2>
-    <div class="overflow-x-auto rounded-2xl shadow">
-      <table>
-        <thead>
-          <tr>
-            <th>月份</th>
-            <th>國內損益</th>
-            <th>海外損益(TWD)</th>
-            <th>合計</th>
-            <th>累積損益</th>
-          </tr>
-        </thead>
-        <tbody id="monthly-body">
-          <tr>
-            <td colspan="5" class="text-center py-4 text-slate-400">載入中…</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
   <footer class="text-center text-xs text-slate-400 py-4">
     資料由 fetch_pl_data.py 每日寫入，git push 後更新
   </footer>
@@ -290,6 +290,11 @@
       return v === 'B' ? '<span class="tag-B">買</span>' : '<span class="tag-S">賣</span>';
     }
 
+    // ── 每日損益：平倉 − (手續費+交易稅) + 未平倉變動（pl_calc.py 算好寫在 history.json）──
+    function dailyPL(r) {
+      return { tf: r.tf_daily_pl || 0, of: r.of_daily_pl || 0 };
+    }
+
     // ── 圖表 ──
     let historyChart = null;
     let historyData = [];
@@ -299,10 +304,11 @@
       const isMobile = window.innerWidth < 640;
       const labels = rows.map(r => r.date.slice(5));
 
-      const tfVals = rows.map(r => r.tf_daily_pl_equity != null ? r.tf_daily_pl_equity : (r.tf_total_pl || 0));
-      const ofVals = rows.map(r => r.of_daily_pl_equity != null ? r.of_daily_pl_equity : (r.of_total_pl || 0) * (r.of_ref_rate || 1));
+      const tfVals = rows.map(r => dailyPL(r).tf);
+      const ofVals = rows.map(r => dailyPL(r).of);
+      // 累積損益直接用 pl_calc.py 算好的 cum_pl(從第一天累積起)，舊資料沒有才自己加總
       let cum = 0;
-      const cumVals = tfVals.map((v, i) => { cum += v + ofVals[i]; return cum; });
+      const cumVals = rows.map((r, i) => { cum += tfVals[i] + ofVals[i]; return r.cum_pl != null ? r.cum_pl : cum; });
 
       const fmtTick = v => {
         if (isMobile && Math.abs(v) >= 10000) return (v / 1000).toFixed(0) + 'K';
@@ -390,10 +396,7 @@
       const start = dailyCurrentPage * DAILY_PAGE_SIZE;
       const page = dailyRows.slice(start, start + DAILY_PAGE_SIZE);
 
-      const pl = r => ({
-        tf: r.tf_daily_pl_equity != null ? r.tf_daily_pl_equity : (r.tf_total_pl || 0),
-        of: r.of_daily_pl_equity != null ? r.of_daily_pl_equity : (r.of_total_pl || 0) * (r.of_ref_rate || 1),
-      });
+      const pl = dailyPL;
 
       // 全年累積總和；本頁首行的累積 = 全年總 - 頁前各行之和
       const allTotal = dailyRows.reduce((s, r) => { const p = pl(r); return s + p.tf + p.of; }, 0);
@@ -408,7 +411,7 @@
           <td class="${clrN(tf)}">${fmtN(tf)}</td>
           <td class="${clrN(of)}">${fmtN(Math.round(of))}</td>
           <td class="sum-col ${clrN(sum)}">${fmtN(Math.round(sum))}</td>
-          <td class="${clrN(cum)}">${fmtN(Math.round(cum))}</td>
+          <td class="${clrN(r.cum_pl != null ? r.cum_pl : cum)}">${fmtN(Math.round(r.cum_pl != null ? r.cum_pl : cum))}</td>
         </tr>`;
         cum -= sum;
         return row;
@@ -428,10 +431,7 @@
         tbody.innerHTML = '<tr><td colspan="5" class="text-center text-slate-400 py-4">無歷史資料</td></tr>';
         return;
       }
-      const pl = r => ({
-        tf: r.tf_daily_pl_equity != null ? r.tf_daily_pl_equity : (r.tf_total_pl || 0),
-        of: r.of_daily_pl_equity != null ? r.of_daily_pl_equity : (r.of_total_pl || 0) * (r.of_ref_rate || 1),
-      });
+      const pl = dailyPL;
 
       const monthMap = new Map(); // 'YYYY-MM' -> { tf, of }
       rows.forEach(r => {
@@ -480,7 +480,8 @@
       if (d.tf_rights.length || d.of_rights.length) {
         const dataDate = d.updated_at.slice(0, 10);
         const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
-        if (dataDate >= yesterday) {
+        // history.json 已有今天(fetch_pl_data.py 同時寫入，含 pl_calc 欄位)就不覆蓋
+        if (dataDate >= yesterday && !history.some(r => r.date === dataDate)) {
           const tfClose = pf(tfR.futures_close_pl), tfFloat = pf(tfR.floating_pl);
           const ofClose = pf(ofR.futures_close_pl_today), ofFloat = pf(ofR.futures_floating_pl);
           const rate = pf(ofR.reference_rate) || 1;
@@ -489,10 +490,8 @@
             date: dataDate,
             tf_close_pl: tfClose, tf_float_pl: tfFloat, tf_total_pl: tfClose + tfFloat,
             of_close_pl: ofClose, of_float_pl: ofFloat, of_total_pl: ofClose + ofFloat,
-            tf_equity: pf(tfR.equity), of_equity: pf(ofR.account_equity),
             of_currency: ofR.currency || '', of_ref_rate: rate,
-            tf_daily_pl_equity: d.tf_daily_pl_equity != null ? d.tf_daily_pl_equity : null,
-            of_daily_pl_equity: d.of_daily_pl_equity != null ? d.of_daily_pl_equity : null,
+            tf_daily_pl: d.tf_daily_pl, of_daily_pl: d.of_daily_pl, cum_pl: d.cum_pl,
           });
         }
       }
@@ -510,6 +509,17 @@
         { label: '國內平倉損益', val: tfR.futures_close_pl, unit: '元' },
         { label: '海外今日平倉', val: ofR.futures_close_pl_today, unit: ofR.currency || '' },
       ];
+      // 累積損益拆解：累積平倉 − 累積(手續費+交易稅) + 目前未平倉 = 累積損益（國內+海外，台幣）
+      const last = history.length ? history[history.length - 1] : null;
+      if (last && last.cum_pl != null) {
+        const n = v => Math.round(v || 0);
+        cards.push(
+          { label: '累積平倉損益', val: n(last.tf_cum_close + last.of_cum_close), unit: '元' },
+          { label: '累積手續費+交易稅', val: -n(last.tf_cum_cost + last.of_cum_cost), unit: '元' },
+          { label: '目前未平倉損益', val: n((last.tf_float_pl || 0) + (last.of_float_pl || 0)), unit: '元' },
+          { label: '累積損益', val: n(last.cum_pl), unit: '元' },
+        );
+      }
       document.getElementById('summary-cards').innerHTML = cards.map(c => `
     <div class="bg-white rounded-xl shadow p-3 sm:p-5">
       <p class="text-xs text-slate-500 leading-tight">${c.label}</p>

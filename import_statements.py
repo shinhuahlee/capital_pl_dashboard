@@ -57,12 +57,16 @@ def parse_dom_file(path):
     df = df[df["沖銷日期"].apply(is_valid_date)].copy()
     df["date"] = df["沖銷日期"].apply(to_date_str)
     df["signed"] = df["淨損益(參考)"].apply(to_float)
+    # 淨損益 = 平倉損益 + 原權利金收付 − 手續費 − 交易稅(已逐筆驗證)
+    df["gross"] = df["平倉損益"].apply(to_float) + df["原權利金收付"].apply(to_float)
+    df["fee"] = df["手續費"].apply(to_float)
+    df["tax"] = df["交易稅"].apply(to_float)
     df["key"] = df.apply(
         lambda r: "TF|" + "|".join(str(r[c]) for c in
                                     ["沖銷日期", "成交日", "成交時間", "商品", "買賣", "成交價", "成交量", "淨損益(參考)"]),
         axis=1,
     )
-    return df[["key", "date", "signed"]].to_dict("records")
+    return df[["key", "date", "signed", "gross", "fee", "tax"]].to_dict("records")
 
 
 def parse_ovs_file(path):
@@ -70,12 +74,16 @@ def parse_ovs_file(path):
     df = df[df["平倉日期"].apply(is_valid_date)].copy()
     df["date"] = df["平倉日期"].apply(to_date_str)
     df["signed"] = df["淨損益(台幣)"].apply(to_float)
+    df["fee"] = df["手續費(台幣)"].apply(to_float)
+    df["tax"] = df["交易稅"].apply(to_float)
+    # 台幣損益欄有匯率捨入誤差，毛額用 淨損益 回推，確保 gross − fee − tax = 淨損益
+    df["gross"] = df["signed"] + df["fee"] + df["tax"]
     df["key"] = df.apply(
         lambda r: "OF|" + "|".join(str(r[c]) for c in
                                     ["平倉日期", "成交日期", "商品名稱", "商品年月", "買賣別", "口數", "成交價", "淨損益(台幣)"]),
         axis=1,
     )
-    return df[["key", "date", "signed"]].to_dict("records")
+    return df[["key", "date", "signed", "gross", "fee", "tax"]].to_dict("records")
 
 
 def load_log():
@@ -136,7 +144,7 @@ def main():
         rec = by_date.get(d)
         if rec is None:
             rec = {"date": d, "tf_float_pl": 0.0, "of_close_pl": 0.0, "of_float_pl": 0.0,
-                   "tf_equity": 0.0, "of_equity": 0.0, "of_currency": "NTD", "of_ref_rate": 1.0}
+                   "of_currency": "NTD", "of_ref_rate": 1.0}
             history.append(rec)
             by_date[d] = rec
             created += 1
@@ -149,7 +157,7 @@ def main():
         rec = by_date.get(d)
         if rec is None:
             rec = {"date": d, "tf_close_pl": 0.0, "tf_float_pl": 0.0, "of_float_pl": 0.0,
-                   "tf_equity": 0.0, "of_equity": 0.0, "of_currency": "NTD", "of_ref_rate": 1.0}
+                   "of_currency": "NTD", "of_ref_rate": 1.0}
             history.append(rec)
             by_date[d] = rec
             created += 1
@@ -164,7 +172,10 @@ def main():
 
     print(f"[完成] history.json 覆蓋/新增 close_pl 共 {updated + created} 個日期記錄"
           f"(更新 {updated}，新增 {created})，總計 {len(history)} 天")
-    print("[提醒] tf_close_pl/of_close_pl 已更新，記得重新執行 backfill_daily_pl.py 讓權益差額法用新數字重算")
+
+    # 平倉+費用+未平倉 損益(網頁主要顯示的數字)
+    import pl_calc
+    pl_calc.recompute_history_file()
 
 
 if __name__ == "__main__":
