@@ -218,6 +218,24 @@ def main():
 
     import pl_calc
     pl_calc.recompute_history_file()
+    git_push()
+
+
+def git_push():
+    """把重算後的 docs/history.json commit 並 push(沖銷明細本身在 .gitignore，不會上傳)"""
+    import subprocess
+    from datetime import datetime
+    hist = os.path.join("docs", "history.json")
+    try:
+        subprocess.run(["git", "add", hist], cwd=REPO_DIR, check=True)
+        r = subprocess.run(["git", "commit", "-m", f"import statements {datetime.now():%Y-%m-%d %H:%M}"],
+                           cwd=REPO_DIR, capture_output=True, text=True)
+        if r.returncode != 0:
+            print(f"[Git] commit 跳過：{(r.stdout or r.stderr).strip()}")
+        subprocess.run(["git", "push"], cwd=REPO_DIR, check=True)
+        print("[Git] push 完成，GitHub Pages 將在數分鐘內更新")
+    except subprocess.CalledProcessError as e:
+        print(f"[Git] 失敗: {e}")
 
 
 if __name__ == "__main__":
