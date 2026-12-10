@@ -1,22 +1,22 @@
 {
-  "updated_at": "2026-12-10 14:30:33",
+  "updated_at": "2026-12-11 05:30:33",
   "tf_rights": [
     {
       "account": "F0200006398037",
-      "account_balance": "978272",
-      "floating_pl": "760",
-      "futures_close_pl": "10510",
+      "account_balance": "992956",
+      "floating_pl": "21280",
+      "futures_close_pl": "0",
       "intraday_unrealized": "0",
-      "equity": "979032",
-      "excess_margin": "908932",
+      "equity": "1014236",
+      "excess_margin": "944136",
       "initial_margin": "70100",
       "maintenance_margin": "53800",
-      "risk_indicator": "1397",
+      "risk_indicator": "1447",
       "yesterday_balance": "1094798",
-      "realized_fee": "40",
-      "transaction_tax": "32",
-      "available_balance": "908932",
-      "deposit_withdrawal": "-126964"
+      "realized_fee": "0",
+      "transaction_tax": "0",
+      "available_balance": "944136",
+      "deposit_withdrawal": "0"
     }
   ],
   "of_rights": [
@@ -33,9 +33,9 @@
       "risk_indicator": "",
       "withdrawable_margin": "0",
       "realized_fee": "0",
-      "previous_day_balance": "323072",
+      "previous_day_balance": "322926",
       "reference_rate": "1",
-      "deposit_withdrawal": "-323072"
+      "deposit_withdrawal": "-322926"
     }
   ],
   "tf_positions": [
@@ -43,29 +43,29 @@
       "market_type": "TF",
       "account": "F0200006398037",
       "future_no": "TM12",
-      "buy_sell": "S",
+      "buy_sell": "B",
       "qty": "2",
       "qty_trade": "0",
-      "avg_price": "39006.00",
+      "avg_price": "37904.00",
       "fee": "",
       "tax": ""
     }
   ],
   "of_positions": [],
-  "tf_daily_pl": 8298.0,
+  "tf_daily_pl": 20520.0,
   "of_daily_pl": 0.0,
-  "daily_pl": 8298.0,
-  "tf_cum_pl": 661235.0,
+  "daily_pl": 20520.0,
+  "tf_cum_pl": 681755.0,
   "of_cum_pl": -367510.82,
-  "cum_pl": 293724.18,
+  "cum_pl": 314244.18,
   "tf_cum_close": 742980.0,
   "of_cum_close": -357227.0,
   "tf_cum_cost": 82505.0,
   "of_cum_cost": 10283.82,
-  "tf_close_gross": 10510.0,
+  "tf_close_gross": 0.0,
   "of_close_gross": 0.0,
-  "tf_fee": 40.0,
+  "tf_fee": 0.0,
   "of_fee": 0.0,
-  "tf_tax": 32.0,
+  "tf_tax": 0.0,
   "of_tax": 0.0
 }
