@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-12 05:30:32",
+  "updated_at": "2026-12-14 05:30:33",
   "tf_rights": [
     {
       "account": "F0200006398037",
       "account_balance": "1016656",
       "floating_pl": "3180",
-      "futures_close_pl": "39620",
+      "futures_close_pl": "0",
       "intraday_unrealized": "0",
       "equity": "1019836",
       "excess_margin": "949736",
       "initial_margin": "70100",
       "maintenance_margin": "53800",
-      "risk_indicator": "1450",
+      "risk_indicator": "1455",
       "yesterday_balance": "978272",
-      "realized_fee": "720",
-      "transaction_tax": "516",
+      "realized_fee": "0",
+      "transaction_tax": "0",
       "available_balance": "949736",
       "deposit_withdrawal": "0"
     }
@@ -52,9 +52,9 @@
     }
   ],
   "of_positions": [],
-  "tf_daily_pl": 2620.0,
+  "tf_daily_pl": 3180.0,
   "of_daily_pl": 0.0,
-  "daily_pl": 2620.0,
+  "daily_pl": 3180.0,
   "tf_cum_pl": 698387.0,
   "of_cum_pl": -367510.82,
   "cum_pl": 330876.18,
