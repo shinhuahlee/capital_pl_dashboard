@@ -5196,6 +5196,34 @@
     "tf_api_close": -3590.0,
     "tf_api_fee": 270.0,
     "tf_api_tax": 216.0,
-    "tf_api_prev_balance": 1176877.0
+    "tf_api_prev_balance": 1176877.0,
+    "of_api_close": 0.0,
+    "of_api_fee": 0.0,
+    "of_api_tax": 0.0
+  },
+  {
+    "date": "2026-12-23",
+    "tf_float_pl": 0.0,
+    "of_float_pl": 0.0,
+    "of_currency": "NTD(基幣)",
+    "of_ref_rate": 1.0,
+    "tf_close_gross": 0.0,
+    "tf_fee": 0.0,
+    "tf_tax": 0.0,
+    "tf_pl_source": "api",
+    "tf_daily_pl": 0.0,
+    "tf_cum_close": 940470.0,
+    "tf_cum_cost": 87376.0,
+    "tf_cum_pl": 853094.0,
+    "of_close_gross": 0.0,
+    "of_fee": 0.0,
+    "of_tax": 0.0,
+    "of_pl_source": "api",
+    "of_daily_pl": 0.0,
+    "of_cum_close": -357227.0,
+    "of_cum_cost": 10283.82,
+    "of_cum_pl": -367510.82,
+    "daily_pl": 0.0,
+    "cum_pl": 485583.18
   }
 ]

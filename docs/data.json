@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 14:30:33",
+  "updated_at": "2026-12-23 05:30:33",
   "tf_rights": [
     {
       "account": "F0200006398037",
@@ -40,9 +40,9 @@
   ],
   "tf_positions": [],
   "of_positions": [],
-  "tf_daily_pl": -66.0,
+  "tf_daily_pl": 0.0,
   "of_daily_pl": 0.0,
-  "daily_pl": -66.0,
+  "daily_pl": 0.0,
   "tf_cum_pl": 853094.0,
   "of_cum_pl": -367510.82,
   "cum_pl": 485583.18,
@@ -50,10 +50,10 @@
   "of_cum_close": -357227.0,
   "tf_cum_cost": 87376.0,
   "of_cum_cost": 10283.82,
-  "tf_close_gross": -3590.0,
+  "tf_close_gross": 0.0,
   "of_close_gross": 0.0,
-  "tf_fee": 270.0,
+  "tf_fee": 0.0,
   "of_fee": 0.0,
-  "tf_tax": 216.0,
+  "tf_tax": 0.0,
   "of_tax": 0.0
 }
