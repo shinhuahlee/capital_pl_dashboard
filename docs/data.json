@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-24 14:30:33",
+  "updated_at": "2026-12-25 05:30:32",
   "tf_rights": [
     {
       "account": "F0200006398037",
-      "account_balance": "1270340",
-      "floating_pl": "-370",
-      "futures_close_pl": "-4630",
+      "account_balance": "1269746",
+      "floating_pl": "0",
+      "futures_close_pl": "-5170",
       "intraday_unrealized": "0",
-      "equity": "1269970",
-      "excess_margin": "1164820",
-      "initial_margin": "105150",
-      "maintenance_margin": "80700",
-      "risk_indicator": "1208",
+      "equity": "1269746",
+      "excess_margin": "1269746",
+      "initial_margin": "0",
+      "maintenance_margin": "0",
+      "risk_indicator": "100",
       "yesterday_balance": "1275594",
-      "realized_fee": "350",
-      "transaction_tax": "274",
-      "available_balance": "1164820",
+      "realized_fee": "380",
+      "transaction_tax": "298",
+      "available_balance": "1269746",
       "deposit_withdrawal": "0"
     }
   ],
@@ -38,34 +38,22 @@
       "deposit_withdrawal": "0"
     }
   ],
-  "tf_positions": [
-    {
-      "market_type": "TF",
-      "account": "F0200006398037",
-      "future_no": "TM01",
-      "buy_sell": "B",
-      "qty": "3",
-      "qty_trade": "0",
-      "avg_price": "38299.33",
-      "fee": "",
-      "tax": ""
-    }
-  ],
+  "tf_positions": [],
   "of_positions": [],
-  "tf_daily_pl": -5624.0,
+  "tf_daily_pl": 370.0,
   "of_daily_pl": 0.0,
-  "daily_pl": -5624.0,
-  "tf_cum_pl": 950263.0,
+  "daily_pl": 370.0,
+  "tf_cum_pl": 950633.0,
   "of_cum_pl": -367510.82,
-  "cum_pl": 582752.18,
+  "cum_pl": 583122.18,
   "tf_cum_close": 1040510.0,
   "of_cum_close": -357227.0,
   "tf_cum_cost": 89877.0,
   "of_cum_cost": 10283.82,
-  "tf_close_gross": -4630.0,
+  "tf_close_gross": 0.0,
   "of_close_gross": 0.0,
-  "tf_fee": 350.0,
+  "tf_fee": 0.0,
   "of_fee": 0.0,
-  "tf_tax": 274.0,
+  "tf_tax": 0.0,
   "of_tax": 0.0
 }
