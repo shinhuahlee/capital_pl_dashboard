@@ -5274,7 +5274,7 @@
     "tf_close_gross": 0.0,
     "tf_fee": 0.0,
     "tf_tax": 0.0,
-    "tf_pl_source": "api",
+    "tf_pl_source": "api_dup",
     "tf_daily_pl": 370.0,
     "tf_cum_close": 1040510.0,
     "tf_cum_cost": 89877.0,
@@ -5288,6 +5288,10 @@
     "of_cum_cost": 10283.82,
     "of_cum_pl": -367510.82,
     "daily_pl": 370.0,
-    "cum_pl": 583122.18
+    "cum_pl": 583122.18,
+    "tf_api_close": -5170.0,
+    "tf_api_fee": 380.0,
+    "tf_api_tax": 298.0,
+    "tf_api_prev_balance": 1275594.0
   }
 ]
