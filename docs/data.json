@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-26 05:30:32",
+  "updated_at": "2026-12-28 05:30:32",
   "tf_rights": [
     {
       "account": "F0200006398037",
       "account_balance": "1269746",
       "floating_pl": "0",
-      "futures_close_pl": "-5170",
+      "futures_close_pl": "0",
       "intraday_unrealized": "0",
       "equity": "1269746",
       "excess_margin": "1269746",
@@ -13,8 +13,8 @@
       "maintenance_margin": "0",
       "risk_indicator": "100",
       "yesterday_balance": "1275594",
-      "realized_fee": "380",
-      "transaction_tax": "298",
+      "realized_fee": "0",
+      "transaction_tax": "0",
       "available_balance": "1269746",
       "deposit_withdrawal": "0"
     }
