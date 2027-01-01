@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 14:30:32",
+  "updated_at": "2027-01-02 05:30:32",
   "tf_rights": [
     {
       "account": "F0200006398037",
@@ -52,9 +52,9 @@
     }
   ],
   "of_positions": [],
-  "tf_daily_pl": 15290.0,
+  "tf_daily_pl": 0.0,
   "of_daily_pl": 0.0,
-  "daily_pl": 15290.0,
+  "daily_pl": 0.0,
   "tf_cum_pl": 849605.0,
   "of_cum_pl": -367510.82,
   "cum_pl": 482094.18,
